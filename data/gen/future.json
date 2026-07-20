@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "future-001",
+    "category": "Dreams & Future",
+    "title": "Our Five-Year Postcard",
+    "prompt": "Imagine we mail ourselves a postcard from five years in the future describing the life we're proudly living. What does it say, and what small thing would we have to start this year to make it true?",
+    "followups": [
+      "Which detail on that postcard feels most exciting to say out loud?",
+      "What would have to be false about today for that future to be real?"
+    ],
+    "spark": "In 'Designing Your Life,' Bill Burnett and Dave Evans argue there is no single 'right' life — they have people sketch three radically different 'Odyssey Plans' for the next five years.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett"
+      },
+      {
+        "type": "video",
+        "label": "Designing your life (TEDx)",
+        "url": "https://www.youtube.com/results?search_query=Bill+Burnett+designing+your+life+TED"
+      },
+      {
+        "type": "article",
+        "label": "Five-year plans for couples",
+        "url": "https://news.google.com/search?q=couples+five+year+plan+life+goals"
+      }
+    ]
+  },
+  {
+    "id": "future-002",
+    "category": "Dreams & Future",
+    "title": "Three Lives, One Us",
+    "prompt": "If we each drew three completely different versions of our next decade — the plan we're on, a bolder plan, and a wildcard plan we'd try if money and judgment didn't matter — where would those three lives overlap for us as a couple?",
+    "followups": [
+      "Which of your three lives surprised me most?",
+      "What's the smallest experiment that could test the wildcard plan?"
+    ],
+    "spark": "Burnett and Evans call this 'wayfinding' — you can't think your way into a new life, you have to prototype your way there.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett+Dave+Evans"
+      },
+      {
+        "type": "podcast",
+        "label": "Designing Your Life",
+        "url": "https://www.google.com/search?q=Designing+Your+Life+Bill+Burnett+podcast"
+      },
+      {
+        "type": "article",
+        "label": "Odyssey planning",
+        "url": "https://news.google.com/search?q=odyssey+plan+designing+your+life"
+      }
+    ]
+  },
+  {
+    "id": "future-003",
+    "category": "Dreams & Future",
+    "title": "The 4,000 Weeks Question",
+    "prompt": "The average human life is about four thousand weeks. Knowing our weeks are numbered, what would we stop pretending we'll 'get to someday,' and what would we choose to protect fiercely instead?",
+    "followups": [
+      "What are we currently treating as infinite that clearly isn't?",
+      "If we had a thousand weeks left, what changes today?"
+    ],
+    "spark": "Oliver Burkeman opens 'Four Thousand Weeks' by noting the absurd brevity of a life: assuming you live to 80, you get roughly four thousand weeks on Earth.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Oliver Burkeman on time",
+        "url": "https://www.youtube.com/results?search_query=Oliver+Burkeman+Four+Thousand+Weeks+talk"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Time management",
+        "url": "https://en.wikipedia.org/wiki/Time_management"
+      }
+    ]
+  },
+  {
+    "id": "future-004",
+    "category": "Dreams & Future",
+    "title": "Where We Wake Up",
+    "prompt": "Picture the window we most want to wake up to ten years from now — city rooftops, a quiet coast, mountains, a busy village square. Describe that morning in detail, from the light to the first thing we'd do.",
+    "followups": [
+      "What does that window say about what we're really chasing?",
+      "Could we rent that life for a month before betting on it?"
+    ],
+    "spark": "Research on residential satisfaction consistently finds that the 'feel' of a place — light, greenery, walkability — predicts daily happiness more than square footage.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#dreamhome",
+        "url": "https://www.instagram.com/explore/tags/dreamhome/"
+      },
+      {
+        "type": "video",
+        "label": "Choosing where to live",
+        "url": "https://www.youtube.com/results?search_query=how+to+choose+where+to+live+happiest+place"
+      },
+      {
+        "type": "article",
+        "label": "Best places to live",
+        "url": "https://news.google.com/search?q=best+places+to+live+happiness+location"
+      }
+    ]
+  },
+  {
+    "id": "future-005",
+    "category": "Dreams & Future",
+    "title": "The Bucket List We Share",
+    "prompt": "Let's build one shared bucket list right now — not your list and my list, but ours. What are three experiences that only feel complete if we do them together?",
+    "followups": [
+      "Which item have we been quietly waiting for 'the right time' to do?",
+      "What's one we could book within the next year?"
+    ],
+    "spark": "A famous line often credited to Mark Twain: 'Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did.'",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#couplesbucketlist",
+        "url": "https://www.instagram.com/explore/tags/couplesbucketlist/"
+      },
+      {
+        "type": "article",
+        "label": "Couples bucket list ideas",
+        "url": "https://news.google.com/search?q=shared+bucket+list+ideas+for+couples"
+      },
+      {
+        "type": "video",
+        "label": "Bucket list adventures",
+        "url": "https://www.youtube.com/results?search_query=couples+bucket+list+adventures"
+      }
+    ]
+  },
+  {
+    "id": "future-006",
+    "category": "Dreams & Future",
+    "title": "Retirement, Reimagined",
+    "prompt": "Forget the beach chair cliché — what would our ideal 'retirement' actually feel like on an ordinary Tuesday? Who's around us, what are we making or learning, and what finally has our full attention?",
+    "followups": [
+      "Which parts of that Tuesday could we start living now?",
+      "What would you never want to fully retire from?"
+    ],
+    "spark": "In 'The 100-Year Life,' Gratton and Scott argue the traditional three-stage life — education, work, retirement — is breaking down as longer lives demand more flexible, multi-stage journeys.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Lynda+Gratton+Andrew+Scott"
+      },
+      {
+        "type": "podcast",
+        "label": "Rethinking retirement",
+        "url": "https://www.google.com/search?q=rethinking+retirement+100+year+life+podcast"
+      },
+      {
+        "type": "article",
+        "label": "Future of retirement",
+        "url": "https://news.google.com/search?q=future+of+retirement+longevity+multi-stage+life"
+      }
+    ]
+  },
+  {
+    "id": "future-007",
+    "category": "Dreams & Future",
+    "title": "What Success Smells Like",
+    "prompt": "Beyond money and titles, describe a day that would prove to you we've 'made it.' What are the sounds, the people, the small rituals — the sensory evidence that we built a good life?",
+    "followups": [
+      "Whose definition of success have we been borrowing without noticing?",
+      "What's one thing on our current path that success does NOT require?"
+    ],
+    "spark": "Burnett and Evans warn against 'dysfunctional beliefs' — like 'success means a prestigious job' — that quietly design our lives for us if we don't question them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett"
+      },
+      {
+        "type": "video",
+        "label": "Redefining success",
+        "url": "https://www.youtube.com/results?search_query=redefining+success+what+a+good+life+means"
+      },
+      {
+        "type": "article",
+        "label": "What success really means",
+        "url": "https://news.google.com/search?q=what+success+really+means+beyond+money"
+      }
+    ]
+  },
+  {
+    "id": "future-008",
+    "category": "Dreams & Future",
+    "title": "The Adventure We Keep Postponing",
+    "prompt": "There's probably one big adventure we both light up about but keep saying 'not yet' to. Name it. What's the real reason we haven't started, and what would 'yes' cost us?",
+    "followups": [
+      "Is the obstacle money, time, fear, or permission?",
+      "What's the tiniest first step we could take this week?"
+    ],
+    "spark": "The Norwegian concept of 'friluftsliv' — open-air living — treats adventure not as an escape from life but as the point of it.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#adventurecouple",
+        "url": "https://www.instagram.com/explore/tags/adventurecouple/"
+      },
+      {
+        "type": "video",
+        "label": "Taking the leap on adventure",
+        "url": "https://www.youtube.com/results?search_query=couple+quit+jobs+to+travel+adventure"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Friluftsliv",
+        "url": "https://en.wikipedia.org/wiki/Friluftsliv"
+      }
+    ]
+  },
+  {
+    "id": "future-009",
+    "category": "Dreams & Future",
+    "title": "Our Odyssey Years",
+    "prompt": "'The 100-Year Life' predicts we'll each reinvent ourselves several times. Imagine one bold reinvention for each of us at 50 or 60 — a whole new chapter, skill, or identity. What would you try if it were never too late?",
+    "followups": [
+      "What would you need to learn now to keep that door open?",
+      "How would we support each other through a mid-life pivot?"
+    ],
+    "spark": "Gratton and Scott argue that in a 100-year life, your 'intangible assets' — skills, health, relationships, and capacity for change — matter more than your savings.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Lynda+Gratton"
+      },
+      {
+        "type": "video",
+        "label": "Living to 100",
+        "url": "https://www.youtube.com/results?search_query=Lynda+Gratton+100+year+life+talk"
+      },
+      {
+        "type": "article",
+        "label": "Career reinvention at 50",
+        "url": "https://news.google.com/search?q=career+reinvention+midlife+pivot"
+      }
+    ]
+  },
+  {
+    "id": "future-010",
+    "category": "Dreams & Future",
+    "title": "The House That Fits Our Life",
+    "prompt": "Design our dream home as a container for the life we want, not just a building. What rooms or spaces would we invent — a music room, a bread oven, a guest wing, a workshop — and what does each one reveal about us?",
+    "followups": [
+      "Which room would each of us fight hardest to keep?",
+      "What's one feature we could add to our current home right now?"
+    ],
+    "spark": "Architect Christopher Alexander argued in 'A Pattern Language' that the best homes are shaped around how people actually want to live, not around resale value.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "A Pattern Language",
+        "url": "https://www.goodreads.com/search?q=A+Pattern+Language+Christopher+Alexander"
+      },
+      {
+        "type": "instagram",
+        "label": "#dreamhomedesign",
+        "url": "https://www.instagram.com/explore/tags/dreamhomedesign/"
+      },
+      {
+        "type": "video",
+        "label": "Designing a home for your life",
+        "url": "https://www.youtube.com/results?search_query=designing+a+home+around+how+you+live"
+      }
+    ]
+  },
+  {
+    "id": "future-011",
+    "category": "Dreams & Future",
+    "title": "A Year Off, Somewhere",
+    "prompt": "If we could take one full 'gap year' together at any point in our lives, when would we take it and where would we go? What would we want to come home changed by?",
+    "followups": [
+      "Would we travel widely or root deeply in one place?",
+      "What would we need to arrange to make a real gap year possible?"
+    ],
+    "spark": "The idea of an adult 'gap year' or sabbatical is gaining ground as lives lengthen — a deliberate pause to explore before the next stage.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#gapyear",
+        "url": "https://www.instagram.com/explore/tags/gapyear/"
+      },
+      {
+        "type": "article",
+        "label": "Adult gap year",
+        "url": "https://news.google.com/search?q=adult+gap+year+sabbatical+couples"
+      },
+      {
+        "type": "video",
+        "label": "Taking a year off together",
+        "url": "https://www.youtube.com/results?search_query=couple+takes+a+gap+year+sabbatical"
+      }
+    ]
+  },
+  {
+    "id": "future-012",
+    "category": "Dreams & Future",
+    "title": "The Skills We'll Grow Old With",
+    "prompt": "Pick something we could start learning together now that would still delight us at 80 — a language, an instrument, a craft, a sport. What would it be like to be genuinely good at it decades from now?",
+    "followups": [
+      "Why that skill and not another?",
+      "Could we take our first lesson this month?"
+    ],
+    "spark": "Research on 'superagers' — people whose minds stay sharp into their 80s and beyond — points to lifelong, effortful learning as a key ingredient.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "SuperAgers",
+        "url": "https://en.wikipedia.org/wiki/SuperAger"
+      },
+      {
+        "type": "video",
+        "label": "Learning new skills as a couple",
+        "url": "https://www.youtube.com/results?search_query=learning+a+new+skill+together+as+a+couple"
+      },
+      {
+        "type": "article",
+        "label": "Lifelong learning benefits",
+        "url": "https://news.google.com/search?q=lifelong+learning+brain+health+aging"
+      }
+    ]
+  },
+  {
+    "id": "future-013",
+    "category": "Dreams & Future",
+    "title": "The Map on Our Wall",
+    "prompt": "If we hung a world map and put a pin in every place we dream of visiting together, which pins go in first — and which one, if we're honest, matters more than all the others?",
+    "followups": [
+      "What draws us to that one place above the rest?",
+      "What's stopping us from planning it for real?"
+    ],
+    "spark": "The travel writer Pico Iyer notes that we travel not to escape life, but so life doesn't escape us.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#travelcouple",
+        "url": "https://www.instagram.com/explore/tags/travelcouple/"
+      },
+      {
+        "type": "person",
+        "label": "Pico Iyer",
+        "url": "https://en.wikipedia.org/wiki/Pico_Iyer"
+      },
+      {
+        "type": "video",
+        "label": "Bucket list travel destinations",
+        "url": "https://www.youtube.com/results?search_query=bucket+list+travel+destinations+for+couples"
+      }
+    ]
+  },
+  {
+    "id": "future-014",
+    "category": "Dreams & Future",
+    "title": "Cosmic Insignificance, Happily",
+    "prompt": "Burkeman offers 'cosmic insignificance therapy': in the grand scheme, most of our worries won't matter at all — which is oddly freeing. If nothing we do has to matter cosmically, what would we do just because it delights us?",
+    "followups": [
+      "What worry would shrink if we really believed we're a blip?",
+      "What would we give ourselves permission to do 'just because'?"
+    ],
+    "spark": "Oliver Burkeman writes that facing your own smallness in the universe isn't depressing — it's a relief that frees you to live for what's in front of you.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Cosmic insignificance therapy",
+        "url": "https://www.youtube.com/results?search_query=Oliver+Burkeman+cosmic+insignificance+therapy"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Pale Blue Dot",
+        "url": "https://en.wikipedia.org/wiki/Pale_Blue_Dot"
+      }
+    ]
+  },
+  {
+    "id": "future-015",
+    "category": "Dreams & Future",
+    "title": "The Business We'd Build",
+    "prompt": "If we started something of our own together — a café, a farm, an app, a studio, a small shop — what would it be, and what would we want people to feel when they encountered it?",
+    "followups": [
+      "Which of us would do what, and where would we clash?",
+      "What's one weekend experiment that could test the idea?"
+    ],
+    "spark": "'Prototype' your dreams, say Burnett and Evans — a small, low-stakes experiment tells you more than months of daydreaming.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Company of One",
+        "url": "https://www.goodreads.com/search?q=Company+of+One+Paul+Jarvis"
+      },
+      {
+        "type": "podcast",
+        "label": "Starting a business together",
+        "url": "https://www.google.com/search?q=couple+starts+business+together+podcast"
+      },
+      {
+        "type": "instagram",
+        "label": "#couplebusiness",
+        "url": "https://www.instagram.com/explore/tags/couplebusiness/"
+      }
+    ]
+  },
+  {
+    "id": "future-016",
+    "category": "Dreams & Future",
+    "title": "Enough Money, Defined",
+    "prompt": "Instead of 'more,' let's define 'enough.' What number or lifestyle would make us feel genuinely free, and what are we currently sacrificing to chase a figure we've never actually named?",
+    "followups": [
+      "What would we do differently the day we hit 'enough'?",
+      "Is our idea of 'enough' ours, or inherited from someone?"
+    ],
+    "spark": "In 'Your Money or Your Life,' Vicki Robin frames money as 'life energy' — every purchase costs a slice of the finite hours we have.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "video",
+        "label": "How much is enough",
+        "url": "https://www.youtube.com/results?search_query=how+much+money+is+enough+financial+freedom"
+      },
+      {
+        "type": "article",
+        "label": "Defining enough",
+        "url": "https://news.google.com/search?q=defining+enough+money+financial+independence"
+      }
+    ]
+  },
+  {
+    "id": "future-017",
+    "category": "Dreams & Future",
+    "title": "The Legacy We'd Leave",
+    "prompt": "Long after we're gone, what do we hope still exists because we were here together — a family, a place, an idea, a way of treating people? What are we quietly building toward that?",
+    "followups": [
+      "Whose life do we most want to have changed?",
+      "What are we doing this year that serves that legacy?"
+    ],
+    "spark": "The Greek proverb goes: 'A society grows great when old men plant trees whose shade they know they shall never sit in.'",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Legacy",
+        "url": "https://en.wikipedia.org/wiki/Legacy"
+      },
+      {
+        "type": "video",
+        "label": "Living with legacy in mind",
+        "url": "https://www.youtube.com/results?search_query=living+with+legacy+in+mind+meaningful+life"
+      },
+      {
+        "type": "article",
+        "label": "Building a legacy",
+        "url": "https://news.google.com/search?q=building+a+family+legacy+meaning"
+      }
+    ]
+  },
+  {
+    "id": "future-018",
+    "category": "Dreams & Future",
+    "title": "Slow Mornings Forever",
+    "prompt": "Describe the perfect unhurried morning we'd want to repeat for the rest of our lives. What would it take to build a life where mornings like that are normal, not rare?",
+    "followups": [
+      "What currently steals our mornings?",
+      "Which piece of that morning could we install this week?"
+    ],
+    "spark": "Burkeman argues that the goal isn't to 'get through' your days efficiently, but to actually inhabit them — most of life IS the ordinary morning.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "instagram",
+        "label": "#slowliving",
+        "url": "https://www.instagram.com/explore/tags/slowliving/"
+      },
+      {
+        "type": "video",
+        "label": "The art of slow living",
+        "url": "https://www.youtube.com/results?search_query=slow+living+morning+routine+intentional+life"
+      }
+    ]
+  },
+  {
+    "id": "future-019",
+    "category": "Dreams & Future",
+    "title": "The Version of Us We're Becoming",
+    "prompt": "People change more than they expect over any given decade. Who do we each hope to become in ten years — softer, braver, calmer, wilder — and how can we help each other get there?",
+    "followups": [
+      "What quality do you hope I grow into?",
+      "What old version of yourself are you ready to leave behind?"
+    ],
+    "spark": "Psychologist Dan Gilbert calls it the 'end of history illusion' — at every age we assume we've finished changing, and we're always wrong.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Daniel Gilbert",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Gilbert_(psychologist)"
+      },
+      {
+        "type": "video",
+        "label": "The psychology of your future self",
+        "url": "https://www.youtube.com/results?search_query=Dan+Gilbert+psychology+of+your+future+self+TED"
+      },
+      {
+        "type": "article",
+        "label": "End of history illusion",
+        "url": "https://news.google.com/search?q=end+of+history+illusion+how+people+change"
+      }
+    ]
+  },
+  {
+    "id": "future-020",
+    "category": "Dreams & Future",
+    "title": "A Cause Worth Our Time",
+    "prompt": "Imagine we devoted real time — not just spare change — to one cause bigger than us. What would we fight for, build, or protect together, and why that one?",
+    "followups": [
+      "What injustice or need keeps tugging at you?",
+      "Could we give one weekend a month to it this year?"
+    ],
+    "spark": "Studies on volunteering find that giving time to others reliably boosts couples' sense of meaning and even their relationship satisfaction.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Finding a cause you care about",
+        "url": "https://www.youtube.com/results?search_query=how+to+find+a+cause+you+care+about+volunteering"
+      },
+      {
+        "type": "article",
+        "label": "Volunteering as a couple",
+        "url": "https://news.google.com/search?q=volunteering+together+as+a+couple+benefits"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Effective altruism",
+        "url": "https://en.wikipedia.org/wiki/Effective_altruism"
+      }
+    ]
+  },
+  {
+    "id": "future-021",
+    "category": "Dreams & Future",
+    "title": "The Trip of a Lifetime",
+    "prompt": "If we could take one no-limits journey — a month, a route, a mode of travel we've always romanticized — where would it go and what would we want it to change in us?",
+    "followups": [
+      "Train, sail, road trip, or wander with no plan?",
+      "What would we need to save or arrange to make it real?"
+    ],
+    "spark": "The Trans-Siberian Railway runs over 9,000 kilometers across eight time zones — proof that the journey itself can be the destination.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#tripofalifetime",
+        "url": "https://www.instagram.com/explore/tags/tripofalifetime/"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Trans-Siberian Railway",
+        "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+      },
+      {
+        "type": "video",
+        "label": "Epic couple journeys",
+        "url": "https://www.youtube.com/results?search_query=epic+couple+journey+trip+of+a+lifetime"
+      }
+    ]
+  },
+  {
+    "id": "future-022",
+    "category": "Dreams & Future",
+    "title": "If We Won the Time Lottery",
+    "prompt": "Forget money — imagine we each won ten free hours a week for the rest of our lives, no strings attached. How would you spend yours, and what would we choose to do together?",
+    "followups": [
+      "Would you protect that time or fill it?",
+      "What does your answer reveal about what you're starved for?"
+    ],
+    "spark": "Time-use researchers find that people consistently overestimate future free time and underspend the free time they already have.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Time Smart",
+        "url": "https://www.goodreads.com/search?q=Time+Smart+Ashley+Whillans"
+      },
+      {
+        "type": "video",
+        "label": "Buying back your time",
+        "url": "https://www.youtube.com/results?search_query=Ashley+Whillans+time+affluence+happiness"
+      },
+      {
+        "type": "article",
+        "label": "Time affluence",
+        "url": "https://news.google.com/search?q=time+affluence+happiness+money+vs+time"
+      }
+    ]
+  },
+  {
+    "id": "future-023",
+    "category": "Dreams & Future",
+    "title": "Our Kids' Someday, Or Not",
+    "prompt": "Whether or not children are part of our plan, let's talk honestly about the future family we imagine — its shape, its size, its openness. What kind of family do we most want to belong to?",
+    "followups": [
+      "What did you love or miss in the family you grew up in?",
+      "What would we do differently by design?"
+    ],
+    "spark": "The 'family we choose' — including deep friendships and found community — increasingly shapes people's futures as much as the family they're born into.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Deciding about kids",
+        "url": "https://www.youtube.com/results?search_query=deciding+whether+to+have+kids+couple+conversation"
+      },
+      {
+        "type": "article",
+        "label": "Chosen family",
+        "url": "https://news.google.com/search?q=chosen+family+community+future"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Family of choice",
+        "url": "https://en.wikipedia.org/wiki/Families_of_choice"
+      }
+    ]
+  },
+  {
+    "id": "future-024",
+    "category": "Dreams & Future",
+    "title": "The Fear Behind the Dream",
+    "prompt": "Every big dream has a fear guarding the door. Name one dream you hold and the fear that's kept you from chasing it — then let's decide together whether that fear still deserves the veto.",
+    "followups": [
+      "Is the fear protecting you or just limiting you?",
+      "What would I need to do to help you feel safe trying?"
+    ],
+    "spark": "Burnett and Evans call these 'gravity problems' — but real fears, unlike gravity, can often be renegotiated with a partner's support.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett+Dave+Evans"
+      },
+      {
+        "type": "video",
+        "label": "Facing fear of change",
+        "url": "https://www.youtube.com/results?search_query=overcoming+fear+of+pursuing+your+dreams"
+      },
+      {
+        "type": "article",
+        "label": "Fear and big decisions",
+        "url": "https://news.google.com/search?q=fear+holding+you+back+from+your+dreams"
+      }
+    ]
+  },
+  {
+    "id": "future-025",
+    "category": "Dreams & Future",
+    "title": "The Table We'll Set",
+    "prompt": "Picture the biggest, happiest gathering we host thirty years from now. Who's around the table, what are we celebrating, and what would it mean that all those people came?",
+    "followups": [
+      "Who do you most hope is still in our lives then?",
+      "What are we doing now to keep those people close?"
+    ],
+    "spark": "The longest-running study of adult happiness, Harvard's Grant Study, found one clear predictor of a good long life: the warmth of your relationships.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Good Life",
+        "url": "https://www.goodreads.com/search?q=The+Good+Life+Robert+Waldinger+Marc+Schulz"
+      },
+      {
+        "type": "video",
+        "label": "What makes a good life",
+        "url": "https://www.youtube.com/results?search_query=Robert+Waldinger+what+makes+a+good+life+TED"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Grant Study",
+        "url": "https://en.wikipedia.org/wiki/Grant_Study"
+      }
+    ]
+  },
+  {
+    "id": "future-026",
+    "category": "Dreams & Future",
+    "title": "City Us vs. Country Us",
+    "prompt": "There's probably a version of us that thrives in a buzzing city and a version that thrives with land and quiet. Argue for both — which one is the real us, and could we have chapters of each?",
+    "followups": [
+      "Which version feels more like who we're becoming?",
+      "What would we miss most about the road not taken?"
+    ],
+    "spark": "The '15-minute city' movement and the back-to-the-land movement are both booming at once — proof there's no single right way to live well.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#countryliving",
+        "url": "https://www.instagram.com/explore/tags/countryliving/"
+      },
+      {
+        "type": "video",
+        "label": "City vs country life",
+        "url": "https://www.youtube.com/results?search_query=city+life+vs+country+life+which+is+happier"
+      },
+      {
+        "type": "wikipedia",
+        "label": "15-minute city",
+        "url": "https://en.wikipedia.org/wiki/15-minute_city"
+      }
+    ]
+  },
+  {
+    "id": "future-027",
+    "category": "Dreams & Future",
+    "title": "The Thing We'd Regret Not Trying",
+    "prompt": "Fast-forward to the end and imagine one specific regret: 'I wish we had tried ______.' Fill in the blank honestly. What would it take to make sure that sentence never gets finished?",
+    "followups": [
+      "Why haven't we tried it yet?",
+      "What's the first move we could make within a month?"
+    ],
+    "spark": "In her book on the top regrets of the dying, nurse Bronnie Ware found the most common was: 'I wish I'd had the courage to live a life true to myself.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Top Five Regrets of the Dying",
+        "url": "https://www.goodreads.com/search?q=The+Top+Five+Regrets+of+the+Dying+Bronnie+Ware"
+      },
+      {
+        "type": "video",
+        "label": "Regrets of the dying",
+        "url": "https://www.youtube.com/results?search_query=Bronnie+Ware+top+five+regrets+of+the+dying"
+      },
+      {
+        "type": "article",
+        "label": "Living without regret",
+        "url": "https://news.google.com/search?q=how+to+live+a+life+without+regret"
+      }
+    ]
+  },
+  {
+    "id": "future-028",
+    "category": "Dreams & Future",
+    "title": "Our Personal Renaissance",
+    "prompt": "If we each had a season devoted purely to making something — art, music, a book, a garden, a film — what would you create, and what would you want it to say to the world?",
+    "followups": [
+      "What have you always wanted to make but talked yourself out of?",
+      "How could we carve out real time for it?"
+    ],
+    "spark": "'Four Thousand Weeks' argues that meaningful work often means embracing a project that will outlast your patience — and doing it anyway.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "instagram",
+        "label": "#makersgonnamake",
+        "url": "https://www.instagram.com/explore/tags/makersgonnamake/"
+      },
+      {
+        "type": "video",
+        "label": "Making time to create",
+        "url": "https://www.youtube.com/results?search_query=making+time+for+creative+projects+busy+life"
+      }
+    ]
+  },
+  {
+    "id": "future-029",
+    "category": "Dreams & Future",
+    "title": "The Retirement We'd Design From Scratch",
+    "prompt": "If nobody had ever invented 'retirement' and we got to design our own final third of life, what would we build? Would it even have an ending, or just keep evolving?",
+    "followups": [
+      "What would we keep working at, and what would we finally release?",
+      "How do we want to feel about our days at 75?"
+    ],
+    "spark": "Gratton and Scott predict the very word 'retirement' may fade, replaced by rolling transitions between work, learning, and rest across a longer life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Andrew+Scott+Lynda+Gratton"
+      },
+      {
+        "type": "podcast",
+        "label": "The new old age",
+        "url": "https://www.google.com/search?q=future+of+aging+longer+lives+work+podcast"
+      },
+      {
+        "type": "article",
+        "label": "Reinventing retirement",
+        "url": "https://news.google.com/search?q=reinventing+retirement+longer+working+lives"
+      }
+    ]
+  },
+  {
+    "id": "future-030",
+    "category": "Dreams & Future",
+    "title": "A Home for Others",
+    "prompt": "Some couples dream of a home that's always a little full — of guests, kids, strays, friends who need a place. Others dream of a sanctuary that's fully theirs. Which pulls at us more, and why?",
+    "followups": [
+      "When has an open door felt best to you?",
+      "How would we protect our own peace either way?"
+    ],
+    "spark": "The tradition of 'radical hospitality' — keeping a place at the table for whoever arrives — appears across cultures as a mark of a life well lived.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Hospitality",
+        "url": "https://en.wikipedia.org/wiki/Hospitality"
+      },
+      {
+        "type": "instagram",
+        "label": "#openhouse",
+        "url": "https://www.instagram.com/explore/tags/gatherings/"
+      },
+      {
+        "type": "video",
+        "label": "The joy of hosting",
+        "url": "https://www.youtube.com/results?search_query=the+joy+of+hosting+and+hospitality+at+home"
+      }
+    ]
+  },
+  {
+    "id": "future-031",
+    "category": "Dreams & Future",
+    "title": "What We'd Do With One More Zero",
+    "prompt": "Add a zero to whatever we have. Beyond the obvious, what would genuinely change about how we live — and what, tellingly, wouldn't change at all?",
+    "followups": [
+      "What would you refuse to change even with the money?",
+      "What does the 'wouldn't change' list say about us?"
+    ],
+    "spark": "Lottery-winner studies find people's happiness often returns to baseline within a year or two — the life you build matters more than the windfall.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Money and happiness",
+        "url": "https://www.youtube.com/results?search_query=does+more+money+make+you+happier+research"
+      },
+      {
+        "type": "article",
+        "label": "Wealth and wellbeing",
+        "url": "https://news.google.com/search?q=money+happiness+research+what+changes"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Hedonic treadmill",
+        "url": "https://en.wikipedia.org/wiki/Hedonic_treadmill"
+      }
+    ]
+  },
+  {
+    "id": "future-032",
+    "category": "Dreams & Future",
+    "title": "The Language We'll Learn",
+    "prompt": "Imagine we become fluent enough in a new language to live somewhere it's spoken. Which language, which country, and what part of ourselves would that unlock?",
+    "followups": [
+      "Why that language and not another?",
+      "Could we start with ten minutes a day this week?"
+    ],
+    "spark": "Bilingual studies suggest that learning a language can literally shift how you see the world — some concepts only exist in certain tongues.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#languagelearning",
+        "url": "https://www.instagram.com/explore/tags/languagelearning/"
+      },
+      {
+        "type": "video",
+        "label": "Learning a language as a couple",
+        "url": "https://www.youtube.com/results?search_query=learning+a+language+together+as+a+couple"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Linguistic relativity",
+        "url": "https://en.wikipedia.org/wiki/Linguistic_relativity"
+      }
+    ]
+  },
+  {
+    "id": "future-033",
+    "category": "Dreams & Future",
+    "title": "Our Ideal Ordinary Wednesday",
+    "prompt": "Dreams get all the attention, but life is mostly ordinary days. Design our ideal ordinary Wednesday five years out — nothing special, just deeply right. Walk me through it hour by hour.",
+    "followups": [
+      "Where does that Wednesday differ most from our real ones?",
+      "What's the cheapest change that would move us toward it?"
+    ],
+    "spark": "Annie Dillard wrote, 'How we spend our days is, of course, how we spend our lives.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Annie Dillard",
+        "url": "https://en.wikipedia.org/wiki/Annie_Dillard"
+      },
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Designing an ideal day",
+        "url": "https://www.youtube.com/results?search_query=how+to+design+your+ideal+ordinary+day"
+      }
+    ]
+  },
+  {
+    "id": "future-034",
+    "category": "Dreams & Future",
+    "title": "The Dream We're Scared to Say Out Loud",
+    "prompt": "Somewhere each of us holds a dream so big or strange we barely admit it, even to ourselves. Let's take turns saying one out loud — no judging, no fixing — just witnessing it.",
+    "followups": [
+      "What made it feel unsayable until now?",
+      "How does it feel to have it out in the open?"
+    ],
+    "spark": "Vulnerability researcher Brené Brown found that naming a dream to someone who won't shame you is often the first real step toward daring greatly.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Daring Greatly",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "The power of vulnerability",
+        "url": "https://www.youtube.com/results?search_query=Brene+Brown+power+of+vulnerability+TED"
+      }
+    ]
+  },
+  {
+    "id": "future-035",
+    "category": "Dreams & Future",
+    "title": "If We Could Live Anywhere for a Season",
+    "prompt": "Pick a place we'd move to for just one season of our lives — not forever, just long enough to be changed by it. Where, and what season of life would be the right time?",
+    "followups": [
+      "What do you imagine that place teaching us?",
+      "What would we bring home from the experience?"
+    ],
+    "spark": "The rise of remote work has made 'slowmadding' — living in one place for months at a time — a realistic dream for more couples than ever.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#slowtravel",
+        "url": "https://www.instagram.com/explore/tags/slowtravel/"
+      },
+      {
+        "type": "video",
+        "label": "Living abroad for a season",
+        "url": "https://www.youtube.com/results?search_query=living+abroad+for+a+few+months+as+a+couple"
+      },
+      {
+        "type": "article",
+        "label": "Slow travel movement",
+        "url": "https://news.google.com/search?q=slow+travel+living+abroad+remote+work+couples"
+      }
+    ]
+  },
+  {
+    "id": "future-036",
+    "category": "Dreams & Future",
+    "title": "The 30-Year Time Capsule",
+    "prompt": "We bury a time capsule to open in thirty years. What three objects and one letter would we put inside to tell our future selves who we were and what we hoped for?",
+    "followups": [
+      "What would you write in the letter?",
+      "What would you most want your future self to remember about now?"
+    ],
+    "spark": "Time capsules date back over a century; the 1939 Westinghouse capsule in New York isn't meant to be opened until the year 6939.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Time capsule",
+        "url": "https://en.wikipedia.org/wiki/Time_capsule"
+      },
+      {
+        "type": "video",
+        "label": "Making a time capsule",
+        "url": "https://www.youtube.com/results?search_query=how+to+make+a+time+capsule+meaningful"
+      },
+      {
+        "type": "article",
+        "label": "Letters to your future self",
+        "url": "https://news.google.com/search?q=writing+a+letter+to+your+future+self"
+      }
+    ]
+  },
+  {
+    "id": "future-037",
+    "category": "Dreams & Future",
+    "title": "Work We'd Do for Free",
+    "prompt": "If money were fully handled, what work would each of us still choose to do — the kind you'd do for free because it lights you up? How far is our current life from that work?",
+    "followups": [
+      "What did you love doing before anyone paid you for anything?",
+      "Could a sliver of that work fit into our life now?"
+    ],
+    "spark": "Burnett and Evans distinguish a 'job' from a 'calling' — and argue you can redesign toward the latter without blowing up your whole life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett"
+      },
+      {
+        "type": "video",
+        "label": "Finding work you love",
+        "url": "https://www.youtube.com/results?search_query=finding+work+you+would+do+for+free+ikigai"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Ikigai",
+        "url": "https://en.wikipedia.org/wiki/Ikigai"
+      }
+    ]
+  },
+  {
+    "id": "future-038",
+    "category": "Dreams & Future",
+    "title": "Our Wildest Reasonable Plan",
+    "prompt": "Not the safe plan, not the impossible plan — the wildest plan that's still actually doable if we committed. What is it, and what's the honest first domino that would have to fall?",
+    "followups": [
+      "What makes it feel wild but not crazy?",
+      "What would week one of committing look like?"
+    ],
+    "spark": "'You can't know it's right for you until you build it,' say Burnett and Evans — bias to action beats endless deliberation.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Dave+Evans+Bill+Burnett"
+      },
+      {
+        "type": "podcast",
+        "label": "Taking a big leap",
+        "url": "https://www.google.com/search?q=couple+takes+a+big+leap+life+change+podcast"
+      },
+      {
+        "type": "article",
+        "label": "Bias to action",
+        "url": "https://news.google.com/search?q=bias+to+action+making+big+life+changes"
+      }
+    ]
+  },
+  {
+    "id": "future-039",
+    "category": "Dreams & Future",
+    "title": "The Ritual We'll Keep for Life",
+    "prompt": "Imagine one small ritual — a Sunday walk, an anniversary trip, a yearly letter — that we start now and are still doing at 80. What ritual is worth that kind of loyalty?",
+    "followups": [
+      "Why would this one survive the decades?",
+      "Should we do the very first one this week?"
+    ],
+    "spark": "Rituals, researchers find, don't just mark time — they make relationships feel more meaningful and more stable across the years.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "The power of rituals",
+        "url": "https://www.youtube.com/results?search_query=power+of+rituals+in+relationships+couples"
+      },
+      {
+        "type": "article",
+        "label": "Couple rituals that last",
+        "url": "https://news.google.com/search?q=couple+rituals+traditions+that+strengthen+relationships"
+      },
+      {
+        "type": "instagram",
+        "label": "#couplerituals",
+        "url": "https://www.instagram.com/explore/tags/couplegoals/"
+      }
+    ]
+  },
+  {
+    "id": "future-040",
+    "category": "Dreams & Future",
+    "title": "How We Want to Grow Old",
+    "prompt": "Not IF we grow old, but HOW. Picture us at 80 — how we move, what we laugh about, how we treat each other. What kind of old couple do we want to become, starting now?",
+    "followups": [
+      "What habit today would that 80-year-old thank us for?",
+      "What do you never want us to lose, even then?"
+    ],
+    "spark": "In the world's 'Blue Zones,' where people routinely live past 100, the common threads are strong relationships, purpose, and daily movement — not miracle diets.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Blue Zones",
+        "url": "https://www.goodreads.com/search?q=The+Blue+Zones+Dan+Buettner"
+      },
+      {
+        "type": "video",
+        "label": "Secrets of the Blue Zones",
+        "url": "https://www.youtube.com/results?search_query=Blue+Zones+how+to+live+to+100+Dan+Buettner"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Blue zone",
+        "url": "https://en.wikipedia.org/wiki/Blue_zone"
+      }
+    ]
+  },
+  {
+    "id": "future-041",
+    "category": "Dreams & Future",
+    "title": "The Fork We're Approaching",
+    "prompt": "There's probably a real decision coming up that will shape years of our life — a move, a job, a leap. Name the fork we can see ahead. If we imagine both roads fully, which future are we more excited to live into?",
+    "followups": [
+      "What are we most afraid of getting wrong?",
+      "Which road can we 'prototype' before fully committing?"
+    ],
+    "spark": "Burnett and Evans insist there are no wrong choices, only different adventures — you design your way forward from wherever you land.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett+Dave+Evans"
+      },
+      {
+        "type": "video",
+        "label": "Making big life decisions",
+        "url": "https://www.youtube.com/results?search_query=how+to+make+big+life+decisions+together"
+      },
+      {
+        "type": "article",
+        "label": "Deciding without regret",
+        "url": "https://news.google.com/search?q=making+major+life+decisions+couples"
+      }
+    ]
+  },
+  {
+    "id": "future-042",
+    "category": "Dreams & Future",
+    "title": "A Boat, a Van, or a Cabin",
+    "prompt": "Some couples fantasize about a life stripped down to essentials — a sailboat, a camper van, a tiny cabin. Does any of those tug at us, and what would we be trying to leave behind or find?",
+    "followups": [
+      "What would we gain, and what would we sorely miss?",
+      "Could we rent that life for two weeks as a test?"
+    ],
+    "spark": "The tiny-house and vanlife movements exploded partly as a rebellion against the idea that a bigger life is a better one.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#vanlife",
+        "url": "https://www.instagram.com/explore/tags/vanlife/"
+      },
+      {
+        "type": "video",
+        "label": "Downsizing to a simpler life",
+        "url": "https://www.youtube.com/results?search_query=couple+downsizes+to+van+tiny+house+simple+life"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Tiny-house movement",
+        "url": "https://en.wikipedia.org/wiki/Tiny-house_movement"
+      }
+    ]
+  },
+  {
+    "id": "future-043",
+    "category": "Dreams & Future",
+    "title": "The Dream That Changed",
+    "prompt": "Every couple's dreams shift over time. Which future did we once want that we've quietly outgrown — and are we okay letting it go, or does part of us still ache for it?",
+    "followups": [
+      "What replaced that old dream?",
+      "Is there a piece of the old dream worth rescuing?"
+    ],
+    "spark": "Burkeman notes that every path we choose is also a thousand paths we sacrifice — and making peace with that is central to a settled life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Letting go of old dreams",
+        "url": "https://www.youtube.com/results?search_query=letting+go+of+old+dreams+and+expectations"
+      },
+      {
+        "type": "article",
+        "label": "When dreams change",
+        "url": "https://news.google.com/search?q=when+your+dreams+change+over+time+relationship"
+      }
+    ]
+  },
+  {
+    "id": "future-044",
+    "category": "Dreams & Future",
+    "title": "Adventure vs. Roots",
+    "prompt": "Some seasons of life call for adventure, others for roots. Where are we right now, and where do we each secretly want to be? How do we honor both the wanderer and the nest-builder in us?",
+    "followups": [
+      "Which are you craving more of at this moment?",
+      "How could our next year hold a little of both?"
+    ],
+    "spark": "Anthropologists note that humans are the only species that both builds permanent homes and compulsively wanders — we're wired for both.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Adventure vs stability",
+        "url": "https://www.youtube.com/results?search_query=adventure+vs+stability+in+a+relationship"
+      },
+      {
+        "type": "article",
+        "label": "Roots and wings",
+        "url": "https://news.google.com/search?q=balancing+adventure+and+stability+couples"
+      },
+      {
+        "type": "instagram",
+        "label": "#homeisus",
+        "url": "https://www.instagram.com/explore/tags/wanderlust/"
+      }
+    ]
+  },
+  {
+    "id": "future-045",
+    "category": "Dreams & Future",
+    "title": "The People We Want to Become to Each Other",
+    "prompt": "Thirty years in, what do we want to be able to say the other person has become for us — a safe harbor, a co-conspirator, a teacher, a best friend? What role do we most want to grow into?",
+    "followups": [
+      "Which of those roles feels strongest between us now?",
+      "Which one do we need to grow more deliberately?"
+    ],
+    "spark": "Esther Perel argues the modern couple asks one partner to be everything — and that thriving long-term means consciously choosing which roles matter most.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "podcast",
+        "label": "Where Should We Begin",
+        "url": "https://www.google.com/search?q=Esther+Perel+Where+Should+We+Begin+podcast"
+      },
+      {
+        "type": "video",
+        "label": "The modern relationship",
+        "url": "https://www.youtube.com/results?search_query=Esther+Perel+modern+relationship+expectations"
+      }
+    ]
+  },
+  {
+    "id": "future-046",
+    "category": "Dreams & Future",
+    "title": "Our Definition of Rich",
+    "prompt": "Let's ban the money definition for a minute. In terms of time, freedom, love, and experience — what would make us feel truly rich? And are we closer to that than we think?",
+    "followups": [
+      "Which kind of wealth are we shortest on right now?",
+      "What's one way to feel richer this month for free?"
+    ],
+    "spark": "The Stoic Seneca wrote that 'it is not the man who has too little, but the man who craves more, who is poor.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Seneca the Younger",
+        "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+      },
+      {
+        "type": "video",
+        "label": "What it means to be rich",
+        "url": "https://www.youtube.com/results?search_query=what+it+really+means+to+be+rich+in+life"
+      },
+      {
+        "type": "article",
+        "label": "Time wealth over money",
+        "url": "https://news.google.com/search?q=time+wealth+versus+money+rich+life"
+      }
+    ]
+  },
+  {
+    "id": "future-047",
+    "category": "Dreams & Future",
+    "title": "The Sabbatical We'd Take",
+    "prompt": "If each of us could take a three-month sabbatical, no career penalty, what would you do with yours — and what would we do together with the overlap? What are you starved for that a pause could feed?",
+    "followups": [
+      "Would you rest, learn, build, or wander?",
+      "What would we discover about ourselves by stepping out of the routine?"
+    ],
+    "spark": "In a 100-year life, Gratton and Scott argue, structured breaks for 'recreation' and 're-creation' become not a luxury but a necessity.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Lynda+Gratton+Andrew+Scott"
+      },
+      {
+        "type": "video",
+        "label": "The case for a sabbatical",
+        "url": "https://www.youtube.com/results?search_query=why+you+should+take+a+sabbatical+adult+break"
+      },
+      {
+        "type": "article",
+        "label": "Sabbaticals for couples",
+        "url": "https://news.google.com/search?q=taking+a+sabbatical+career+break+couples"
+      }
+    ]
+  },
+  {
+    "id": "future-048",
+    "category": "Dreams & Future",
+    "title": "The Garden We'd Tend",
+    "prompt": "Imagine we plant something meant to outlast us — a real garden, an orchard, a forest, a family recipe passed down. What would we grow, literally or figuratively, that keeps giving long after we plant it?",
+    "followups": [
+      "What do you want to nurture slowly over decades?",
+      "What could we plant this season to start?"
+    ],
+    "spark": "There's an old saying that the best time to plant a tree was twenty years ago — and the second best time is today.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#growyourown",
+        "url": "https://www.instagram.com/explore/tags/growyourown/"
+      },
+      {
+        "type": "video",
+        "label": "Planting for the future",
+        "url": "https://www.youtube.com/results?search_query=planting+an+orchard+garden+for+the+future"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Permaculture",
+        "url": "https://en.wikipedia.org/wiki/Permaculture"
+      }
+    ]
+  },
+  {
+    "id": "future-049",
+    "category": "Dreams & Future",
+    "title": "If This Year Were Our Last",
+    "prompt": "Not to be morbid — but if we somehow knew this was our last year together, how would we spend it? Now the real question: how much of that could we simply do anyway?",
+    "followups": [
+      "What would leap to the top of the list?",
+      "What would we finally stop wasting time on?"
+    ],
+    "spark": "Steve Jobs famously said he asked himself each morning whether, if today were his last, he'd want to do what he was about to do.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Steve Jobs",
+        "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+      },
+      {
+        "type": "video",
+        "label": "Live before you die",
+        "url": "https://www.youtube.com/results?search_query=Steve+Jobs+Stanford+commencement+live+before+you+die"
+      },
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      }
+    ]
+  },
+  {
+    "id": "future-050",
+    "category": "Dreams & Future",
+    "title": "The Reunion Tour of Our Life",
+    "prompt": "Imagine at 70 we revisit every place that ever mattered to us — where we met, where we married, where we struggled and grew. Which places make the itinerary, and what would we want to feel standing there again?",
+    "followups": [
+      "Which place are you most curious to see through older eyes?",
+      "What new place do we still need to add to that map?"
+    ],
+    "spark": "Psychologists find that revisiting meaningful places can powerfully reactivate memory and deepen a couple's shared sense of story.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Places that shaped us",
+        "url": "https://www.youtube.com/results?search_query=revisiting+meaningful+places+memories+couples"
+      },
+      {
+        "type": "article",
+        "label": "The psychology of place",
+        "url": "https://news.google.com/search?q=psychology+of+place+memory+meaning"
+      },
+      {
+        "type": "instagram",
+        "label": "#wherewestarted",
+        "url": "https://www.instagram.com/explore/tags/ourjourney/"
+      }
+    ]
+  },
+  {
+    "id": "future-051",
+    "category": "Dreams & Future",
+    "title": "A Skill That Scares Us",
+    "prompt": "Pick one dream skill that genuinely intimidates us — surfing, public speaking, coding, dancing, flying a plane. What would it feel like to be the kind of people who just did that? What's the fear really about?",
+    "followups": [
+      "Why does that one scare you specifically?",
+      "What's the smallest version we could try first?"
+    ],
+    "spark": "Psychologists call it the 'growth zone' — real confidence is built by doing the thing you're afraid you can't do.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Doing what scares you",
+        "url": "https://www.youtube.com/results?search_query=learning+a+scary+new+skill+as+an+adult"
+      },
+      {
+        "type": "article",
+        "label": "The growth mindset",
+        "url": "https://news.google.com/search?q=growth+mindset+learning+hard+skills+adults"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Comfort zone",
+        "url": "https://en.wikipedia.org/wiki/Comfort_zone"
+      }
+    ]
+  },
+  {
+    "id": "future-052",
+    "category": "Dreams & Future",
+    "title": "Our Manifesto",
+    "prompt": "Let's draft a one-paragraph manifesto for the life we're building — our values, our non-negotiables, the feeling we're aiming for. If our future had a mission statement, what would it say?",
+    "followups": [
+      "What word absolutely has to be in it?",
+      "Where does our current life contradict the manifesto?"
+    ],
+    "spark": "Designers use a 'compass' of Workview and Lifeview, say Burnett and Evans — knowing what you believe about a life well lived keeps you from drifting.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett"
+      },
+      {
+        "type": "video",
+        "label": "Writing a personal manifesto",
+        "url": "https://www.youtube.com/results?search_query=how+to+write+a+personal+life+manifesto"
+      },
+      {
+        "type": "article",
+        "label": "Family mission statement",
+        "url": "https://news.google.com/search?q=how+to+write+a+family+mission+statement"
+      }
+    ]
+  },
+  {
+    "id": "future-053",
+    "category": "Dreams & Future",
+    "title": "The Encore Career",
+    "prompt": "Imagine that after our 'main' careers, we each get one encore — a whole second act of work, chosen purely because it matters to us. What would your encore be, and what would mine be?",
+    "followups": [
+      "What problem would you love to spend a decade on?",
+      "What could we start learning now to prepare?"
+    ],
+    "spark": "The concept of the 'encore career' — meaningful, often purpose-driven work later in life — is central to how longer lives are being reimagined.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Andrew+Scott"
+      },
+      {
+        "type": "video",
+        "label": "Second-act careers",
+        "url": "https://www.youtube.com/results?search_query=encore+career+second+act+meaningful+work+later+life"
+      },
+      {
+        "type": "article",
+        "label": "Encore careers",
+        "url": "https://news.google.com/search?q=encore+career+second+act+purpose+later+in+life"
+      }
+    ]
+  },
+  {
+    "id": "future-054",
+    "category": "Dreams & Future",
+    "title": "The Dream Neighborhood",
+    "prompt": "Forget the house for a second — describe our dream neighborhood or community. Who are our neighbors, what's within walking distance, what's the vibe on a Saturday morning?",
+    "followups": [
+      "What matters more, the house or the community around it?",
+      "Does anywhere we've been match that feeling?"
+    ],
+    "spark": "'A Pattern Language' argues that a great life depends less on your house than on the web of small public places around it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "A Pattern Language",
+        "url": "https://www.goodreads.com/search?q=A+Pattern+Language+Christopher+Alexander"
+      },
+      {
+        "type": "video",
+        "label": "What makes a great neighborhood",
+        "url": "https://www.youtube.com/results?search_query=what+makes+a+great+neighborhood+to+live+in"
+      },
+      {
+        "type": "instagram",
+        "label": "#communityliving",
+        "url": "https://www.instagram.com/explore/tags/communityliving/"
+      }
+    ]
+  },
+  {
+    "id": "future-055",
+    "category": "Dreams & Future",
+    "title": "The Promise to Our Future Selves",
+    "prompt": "Let's each make one promise to the couple we'll be in twenty years — something we vow to protect, build, or never let slip. What promise would future-us most want us to keep?",
+    "followups": [
+      "What would future-us beg us not to neglect?",
+      "How will we hold each other to it?"
+    ],
+    "spark": "Research on 'future self-continuity' shows that people who feel connected to their future selves make wiser, more generous long-term choices.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Connecting to your future self",
+        "url": "https://www.youtube.com/results?search_query=future+self+continuity+better+decisions"
+      },
+      {
+        "type": "article",
+        "label": "Future self-continuity",
+        "url": "https://news.google.com/search?q=future+self+continuity+long+term+decisions"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Delayed gratification",
+        "url": "https://en.wikipedia.org/wiki/Delayed_gratification"
+      }
+    ]
+  },
+  {
+    "id": "future-056",
+    "category": "Dreams & Future",
+    "title": "Our Version of Wanderlust",
+    "prompt": "Some people dream of forty countries; others of knowing one place deeply. What's OUR real travel dream — collecting the world, or belonging to one corner of it? What would satisfy us most?",
+    "followups": [
+      "Breadth or depth — which actually feeds you?",
+      "What's the next trip that fits our true style?"
+    ],
+    "spark": "Travel psychologists distinguish 'depth' travelers from 'breadth' travelers — and couples often discover they're not the same type.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#wanderlust",
+        "url": "https://www.instagram.com/explore/tags/wanderlust/"
+      },
+      {
+        "type": "video",
+        "label": "Slow travel vs fast travel",
+        "url": "https://www.youtube.com/results?search_query=slow+travel+vs+fast+travel+which+is+better"
+      },
+      {
+        "type": "article",
+        "label": "How we really like to travel",
+        "url": "https://news.google.com/search?q=travel+styles+couples+depth+vs+breadth"
+      }
+    ]
+  },
+  {
+    "id": "future-057",
+    "category": "Dreams & Future",
+    "title": "What We'd Build With Our Hands",
+    "prompt": "Imagine we build something real together with our own hands — a house, a boat, a piece of furniture, a wall of a school. What would it be, and why would making it ourselves matter?",
+    "followups": [
+      "What draws you to building it rather than buying it?",
+      "What's a small build we could try this year?"
+    ],
+    "spark": "Matthew Crawford's 'Shop Class as Soulcraft' argues that making tangible things restores a sense of agency the modern world often strips away.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Shop Class as Soulcraft",
+        "url": "https://www.goodreads.com/search?q=Shop+Class+as+Soulcraft+Matthew+Crawford"
+      },
+      {
+        "type": "instagram",
+        "label": "#diybuild",
+        "url": "https://www.instagram.com/explore/tags/diyprojects/"
+      },
+      {
+        "type": "video",
+        "label": "Couples build together",
+        "url": "https://www.youtube.com/results?search_query=couple+builds+their+own+home+from+scratch"
+      }
+    ]
+  },
+  {
+    "id": "future-058",
+    "category": "Dreams & Future",
+    "title": "The Best Chapter Ahead",
+    "prompt": "A lot of people assume their best years are behind them. Let's refuse that. What could make a future chapter — ten, twenty years out — the best one yet? What would have to be true?",
+    "followups": [
+      "Why might the best chapter still be ahead?",
+      "What would we need to grow into to deserve it?"
+    ],
+    "spark": "Studies on the 'U-shaped happiness curve' show life satisfaction often dips in midlife then climbs again — for many, the later years really are happier.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Happiness gets better with age",
+        "url": "https://www.youtube.com/results?search_query=happiness+u+curve+gets+better+with+age"
+      },
+      {
+        "type": "article",
+        "label": "The happiness curve",
+        "url": "https://news.google.com/search?q=u+shaped+happiness+curve+older+happier"
+      },
+      {
+        "type": "book",
+        "label": "The Happiness Curve",
+        "url": "https://www.goodreads.com/search?q=The+Happiness+Curve+Jonathan+Rauch"
+      }
+    ]
+  },
+  {
+    "id": "future-059",
+    "category": "Dreams & Future",
+    "title": "Our Non-Negotiables",
+    "prompt": "Every good future is built around a few things we refuse to trade away. What are our three non-negotiables — the things any version of our life must include, no matter what else we sacrifice?",
+    "followups": [
+      "Which non-negotiable is most at risk right now?",
+      "Have we ever quietly traded one away without deciding to?"
+    ],
+    "spark": "Burnett and Evans warn that unexamined lives get designed by default — deciding your non-negotiables on purpose is how you take the pen back.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Dave+Evans+Bill+Burnett"
+      },
+      {
+        "type": "video",
+        "label": "Defining your non-negotiables",
+        "url": "https://www.youtube.com/results?search_query=defining+your+life+non-negotiables+values"
+      },
+      {
+        "type": "article",
+        "label": "Core values as a couple",
+        "url": "https://news.google.com/search?q=identifying+core+values+as+a+couple"
+      }
+    ]
+  },
+  {
+    "id": "future-060",
+    "category": "Dreams & Future",
+    "title": "The Someday Island",
+    "prompt": "There's a 'someday' place we've both mentally filed away — an island, a mountain town, a city we swear we'll live in one day. Let's actually interrogate it. Is 'someday' real, or is it code for 'never'?",
+    "followups": [
+      "What would it take to turn someday into a date?",
+      "What are we secretly afraid the real version might disappoint?"
+    ],
+    "spark": "Burkeman warns that 'someday' is where good intentions quietly go to die — the future is not a real place you'll ever arrive at, only a series of nows.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Stop waiting for someday",
+        "url": "https://www.youtube.com/results?search_query=stop+waiting+for+someday+live+your+dreams+now"
+      },
+      {
+        "type": "instagram",
+        "label": "#somedayisnow",
+        "url": "https://www.instagram.com/explore/tags/someday/"
+      }
+    ]
+  },
+  {
+    "id": "future-061",
+    "category": "Dreams & Future",
+    "title": "A Life With More Wonder",
+    "prompt": "What would a future with more awe and wonder in it look like for us — more nature, more art, more travel, more stargazing? Where has our life gone a little short on wonder, and how do we top it back up?",
+    "followups": [
+      "When did you last feel genuine awe?",
+      "What's one awe-filled thing we could plan this season?"
+    ],
+    "spark": "Researcher Dacher Keltner finds that regular experiences of awe measurably reduce stress and make people kinder and more connected.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Awe",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      },
+      {
+        "type": "person",
+        "label": "Dacher Keltner",
+        "url": "https://en.wikipedia.org/wiki/Dacher_Keltner"
+      },
+      {
+        "type": "video",
+        "label": "The science of awe",
+        "url": "https://www.youtube.com/results?search_query=Dacher+Keltner+science+of+awe+wonder"
+      }
+    ]
+  },
+  {
+    "id": "future-062",
+    "category": "Dreams & Future",
+    "title": "The Dinner Party Test",
+    "prompt": "Imagine describing our life to a stranger at a dinner party ten years from now. What do we want to be able to say — and what would we be a little embarrassed to admit we still hadn't done?",
+    "followups": [
+      "What answer would make you proudest to give?",
+      "What are we avoiding that the honest answer would expose?"
+    ],
+    "spark": "'What did you do with your one wild and precious life?' asks the poet Mary Oliver — a question worth rehearsing before you're asked for real.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Mary Oliver",
+        "url": "https://en.wikipedia.org/wiki/Mary_Oliver"
+      },
+      {
+        "type": "video",
+        "label": "Mary Oliver The Summer Day",
+        "url": "https://www.youtube.com/results?search_query=Mary+Oliver+The+Summer+Day+poem+one+wild+precious+life"
+      },
+      {
+        "type": "article",
+        "label": "Living an examined life",
+        "url": "https://news.google.com/search?q=living+a+meaningful+examined+life"
+      }
+    ]
+  },
+  {
+    "id": "future-063",
+    "category": "Dreams & Future",
+    "title": "Our Twin Careers, Recombined",
+    "prompt": "If we could blend both our talents into one shared venture or project — your strengths plus mine — what could we create together that neither of us could alone?",
+    "followups": [
+      "What's the superpower you bring that I'd build around?",
+      "What tiny joint project could test the combination?"
+    ],
+    "spark": "The most resilient partnerships, Gratton notes, treat two careers as a portfolio to be managed together, not two ladders climbed separately.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Lynda+Gratton"
+      },
+      {
+        "type": "video",
+        "label": "Couples who work together",
+        "url": "https://www.youtube.com/results?search_query=couples+who+build+a+business+together+strengths"
+      },
+      {
+        "type": "article",
+        "label": "Dual-career couples",
+        "url": "https://news.google.com/search?q=dual+career+couples+building+together"
+      }
+    ]
+  },
+  {
+    "id": "future-064",
+    "category": "Dreams & Future",
+    "title": "The Health Future",
+    "prompt": "A long life is only a gift if we're well enough to enjoy it. What kind of physically active, energetic older couple do we want to be — and what would we have to start doing now to earn that?",
+    "followups": [
+      "What habit would future-us most thank us for?",
+      "What could we do together, not just individually?"
+    ],
+    "spark": "'Health span' — the years you live in good health — is now seen as more important than lifespan; the two can differ by a decade or more.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Outlive",
+        "url": "https://www.goodreads.com/search?q=Outlive+Peter+Attia"
+      },
+      {
+        "type": "video",
+        "label": "Living longer better",
+        "url": "https://www.youtube.com/results?search_query=Peter+Attia+healthspan+how+to+live+longer+better"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Health span",
+        "url": "https://en.wikipedia.org/wiki/Life_expectancy"
+      }
+    ]
+  },
+  {
+    "id": "future-065",
+    "category": "Dreams & Future",
+    "title": "The Question of 'Enough Adventure'",
+    "prompt": "Some couples want a life of constant novelty; others find one big adventure lasts them years. How much adventure does OUR relationship actually need to feel alive — and are we currently over or under that line?",
+    "followups": [
+      "When did we last feel truly alive together?",
+      "How do we build in the right dose of new?"
+    ],
+    "spark": "Psychologist Arthur Aron found that couples who regularly do novel, exciting activities together report stronger, more passionate bonds.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Arthur Aron",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Aron"
+      },
+      {
+        "type": "video",
+        "label": "Novelty keeps love alive",
+        "url": "https://www.youtube.com/results?search_query=novelty+new+experiences+keep+relationships+passionate"
+      },
+      {
+        "type": "article",
+        "label": "Novelty and long-term love",
+        "url": "https://news.google.com/search?q=novelty+experiences+long+term+relationship+passion"
+      }
+    ]
+  },
+  {
+    "id": "future-066",
+    "category": "Dreams & Future",
+    "title": "Our Off-Grid Fantasy",
+    "prompt": "Fantasize with me about going partly off-grid — solar panels, our own vegetables, fewer screens, more self-reliance. What's genuinely appealing about it, and what would we honestly struggle to give up?",
+    "followups": [
+      "What's the pull — freedom, simplicity, or something deeper?",
+      "Could we try a low-tech week as a dry run?"
+    ],
+    "spark": "The self-sufficiency movement has surged as people crave more control and meaning — though most find the dream is best in moderate doses.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "#offgridliving",
+        "url": "https://www.instagram.com/explore/tags/offgridliving/"
+      },
+      {
+        "type": "video",
+        "label": "Going off grid",
+        "url": "https://www.youtube.com/results?search_query=couple+goes+off+grid+self+sufficient+living"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Self-sufficiency",
+        "url": "https://en.wikipedia.org/wiki/Self-sustainability"
+      }
+    ]
+  },
+  {
+    "id": "future-067",
+    "category": "Dreams & Future",
+    "title": "The Legacy Letter",
+    "prompt": "Imagine writing a letter to be read by people we love long after we're gone. What wisdom, hopes, or blessings would we most want to pass on? What life are we living now that would back up those words?",
+    "followups": [
+      "What's the one lesson you'd most want to leave behind?",
+      "Are we living in a way that letter could honestly describe?"
+    ],
+    "spark": "The tradition of the 'ethical will' — passing on values rather than valuables — dates back thousands of years across many cultures.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Ethical will",
+        "url": "https://en.wikipedia.org/wiki/Ethical_will"
+      },
+      {
+        "type": "video",
+        "label": "Writing a legacy letter",
+        "url": "https://www.youtube.com/results?search_query=how+to+write+a+legacy+letter+ethical+will"
+      },
+      {
+        "type": "article",
+        "label": "Passing on your values",
+        "url": "https://news.google.com/search?q=ethical+will+legacy+letter+passing+on+values"
+      }
+    ]
+  },
+  {
+    "id": "future-068",
+    "category": "Dreams & Future",
+    "title": "If We Reinvented Everything",
+    "prompt": "Play a game: we get to keep only three things from our current life — everything else is up for reinvention. What three do we keep, and what would we gleefully rebuild from scratch?",
+    "followups": [
+      "What did you instinctively protect?",
+      "What have you been secretly wanting to blow up and rebuild?"
+    ],
+    "spark": "Burnett and Evans' 'Odyssey Plan #3' is the life you'd live if money and image didn't matter — often the most revealing plan of all.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett+Dave+Evans"
+      },
+      {
+        "type": "video",
+        "label": "Reinventing your life",
+        "url": "https://www.youtube.com/results?search_query=how+to+reinvent+your+life+from+scratch"
+      },
+      {
+        "type": "article",
+        "label": "Life reinvention",
+        "url": "https://news.google.com/search?q=reinventing+your+life+starting+over"
+      }
+    ]
+  },
+  {
+    "id": "future-069",
+    "category": "Dreams & Future",
+    "title": "The Dream That Includes No One Else",
+    "prompt": "Beyond 'us,' each of us has a private dream that's just ours — a solo trip, a personal goal, a passion the other doesn't fully share. Let's honor those. What's yours, and how can I help you chase it?",
+    "followups": [
+      "What personal dream have you put on hold for the relationship?",
+      "How do we protect each other's solo dreams too?"
+    ],
+    "spark": "Esther Perel argues the healthiest couples give each other room to be separate people — desire needs a little distance to breathe.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Mating in Captivity",
+        "url": "https://www.goodreads.com/search?q=Mating+in+Captivity+Esther+Perel"
+      },
+      {
+        "type": "video",
+        "label": "Autonomy in relationships",
+        "url": "https://www.youtube.com/results?search_query=Esther+Perel+autonomy+independence+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "future-070",
+    "category": "Dreams & Future",
+    "title": "Our One Big Bet",
+    "prompt": "If we could make one big, all-in bet on a future we believe in — a move, a venture, a cause, a leap of faith — what would we bet on, and could we stomach the risk if it didn't pay off?",
+    "followups": [
+      "What's the worst realistic outcome, and could we survive it?",
+      "What's the regret if we never place the bet at all?"
+    ],
+    "spark": "Jeff Bezos described his 'regret minimization framework' — projecting to age 80 and choosing the path he'd least regret not trying.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Jeff Bezos",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      },
+      {
+        "type": "video",
+        "label": "Regret minimization framework",
+        "url": "https://www.youtube.com/results?search_query=Jeff+Bezos+regret+minimization+framework"
+      },
+      {
+        "type": "article",
+        "label": "Taking a calculated risk",
+        "url": "https://news.google.com/search?q=taking+a+calculated+life+risk+regret+framework"
+      }
+    ]
+  },
+  {
+    "id": "future-071",
+    "category": "Dreams & Future",
+    "title": "The World We Want to Hand Over",
+    "prompt": "Beyond our own comfort, what kind of world do we hope exists in fifty years — and is there anything we want to have personally contributed to making it that way?",
+    "followups": [
+      "What future problem do you most want solved?",
+      "What small part could we play in it, starting now?"
+    ],
+    "spark": "The 'seventh-generation principle,' rooted in Haudenosaunee tradition, asks us to weigh decisions by their impact seven generations ahead.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Seven generation sustainability",
+        "url": "https://en.wikipedia.org/wiki/Seven_generation_sustainability"
+      },
+      {
+        "type": "video",
+        "label": "Thinking long term",
+        "url": "https://www.youtube.com/results?search_query=long+term+thinking+future+generations+good+ancestor"
+      },
+      {
+        "type": "book",
+        "label": "The Good Ancestor",
+        "url": "https://www.goodreads.com/search?q=The+Good+Ancestor+Roman+Krznaric"
+      }
+    ]
+  },
+  {
+    "id": "future-072",
+    "category": "Dreams & Future",
+    "title": "Our Perfect Weekend, Times a Thousand",
+    "prompt": "Describe our perfect weekend in vivid detail. Now imagine a future where most weekends feel like that. What would our life have to look like for that to be normal instead of rare?",
+    "followups": [
+      "What's the one ingredient that makes it perfect?",
+      "What's blocking most of our weekends from feeling this way?"
+    ],
+    "spark": "Burkeman argues that most people defer joy to a mythical future when the calendar clears — but the calendar never clears; the weekend is now.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Designing your ideal weekend",
+        "url": "https://www.youtube.com/results?search_query=how+to+design+your+ideal+weekend+intentional"
+      },
+      {
+        "type": "instagram",
+        "label": "#weekendvibes",
+        "url": "https://www.instagram.com/explore/tags/weekendvibes/"
+      }
+    ]
+  },
+  {
+    "id": "future-073",
+    "category": "Dreams & Future",
+    "title": "The Comeback Plan",
+    "prompt": "Life will knock us down at some point — a setback, a loss, a failure. Let's dream about resilience: what kind of couple do we want to be on the other side of a hard time? What's our comeback look like?",
+    "followups": [
+      "What's our track record of bouncing back so far?",
+      "What would help us come back stronger, not just intact?"
+    ],
+    "spark": "Psychologists find that couples who craft a shared 'story of us' that includes overcoming hardship together are far more resilient.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Building resilience as a couple",
+        "url": "https://www.youtube.com/results?search_query=building+resilience+as+a+couple+through+hard+times"
+      },
+      {
+        "type": "article",
+        "label": "Relationship resilience",
+        "url": "https://news.google.com/search?q=relationship+resilience+overcoming+hardship+together"
+      },
+      {
+        "type": "book",
+        "label": "Option B",
+        "url": "https://www.goodreads.com/search?q=Option+B+Sheryl+Sandberg+Adam+Grant"
+      }
+    ]
+  },
+  {
+    "id": "future-074",
+    "category": "Dreams & Future",
+    "title": "Two Passports, One Dream",
+    "prompt": "If we could split our year between two very different places — a home base and a wild card — where would the two poles of our life be? What would each place give us that the other couldn't?",
+    "followups": [
+      "Which place is the anchor, which is the escape?",
+      "What would we need to arrange to actually try it?"
+    ],
+    "spark": "The rise of remote and portfolio work is making the 'two-base life' — long imagined only for the wealthy — accessible to more couples.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 100-Year Life",
+        "url": "https://www.goodreads.com/search?q=The+100-Year+Life+Lynda+Gratton+Andrew+Scott"
+      },
+      {
+        "type": "video",
+        "label": "Living in two places",
+        "url": "https://www.youtube.com/results?search_query=living+in+two+countries+part+of+the+year+couple"
+      },
+      {
+        "type": "instagram",
+        "label": "#twohomes",
+        "url": "https://www.instagram.com/explore/tags/digitalnomadcouple/"
+      }
+    ]
+  },
+  {
+    "id": "future-075",
+    "category": "Dreams & Future",
+    "title": "The Dream Worth Sacrificing For",
+    "prompt": "Big dreams cost something. Is there a future we want badly enough to sacrifice comfort, security, or years of ease for? Name it — and let's be honest about whether we'd really pay the price.",
+    "followups": [
+      "What are you actually willing to give up for it?",
+      "Is the sacrifice romantic in theory but scary in practice?"
+    ],
+    "spark": "Burkeman reframes sacrifice as a gift: choosing one path is what gives your finite life shape and weight, rather than draining it of meaning.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Sacrificing for a dream",
+        "url": "https://www.youtube.com/results?search_query=what+are+you+willing+to+sacrifice+for+your+dreams"
+      },
+      {
+        "type": "article",
+        "label": "Trade-offs and big dreams",
+        "url": "https://news.google.com/search?q=trade+offs+sacrifice+pursuing+big+dreams"
+      }
+    ]
+  },
+  {
+    "id": "future-076",
+    "category": "Dreams & Future",
+    "title": "Our Growing-Old Playlist",
+    "prompt": "Imagine the soundtrack of our next fifty years — the songs we'll dance to in the kitchen at 70, the music of the road trips still to come. What's on our growing-old-together playlist, and what does it say we're hoping for?",
+    "followups": [
+      "What song do you want playing when we're old and grey?",
+      "What kind of memories do we want to attach to it?"
+    ],
+    "spark": "Music-memory research shows songs from meaningful moments become powerful anchors — couples who share a 'soundtrack' report stronger bonds.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Songs to grow old to",
+        "url": "https://www.youtube.com/results?search_query=songs+to+grow+old+together+love+playlist"
+      },
+      {
+        "type": "article",
+        "label": "Music and memory in love",
+        "url": "https://news.google.com/search?q=music+memory+couples+shared+songs+relationship"
+      },
+      {
+        "type": "instagram",
+        "label": "#growingoldtogether",
+        "url": "https://www.instagram.com/explore/tags/growingoldtogether/"
+      }
+    ]
+  },
+  {
+    "id": "future-077",
+    "category": "Dreams & Future",
+    "title": "The Fear of a Life Too Small",
+    "prompt": "Some people fear a life that's too risky; others fear a life that's too small and safe. Which fear speaks louder to each of us — and is our current path drifting toward the one we fear most?",
+    "followups": [
+      "Which regret would haunt you more: too bold or too safe?",
+      "What would a slightly braver next year look like?"
+    ],
+    "spark": "The writer Anaïs Nin observed that 'life shrinks or expands in proportion to one's courage.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Anaïs Nin",
+        "url": "https://en.wikipedia.org/wiki/Anaïs_Nin"
+      },
+      {
+        "type": "video",
+        "label": "Living a bigger life",
+        "url": "https://www.youtube.com/results?search_query=how+to+live+a+bigger+braver+life"
+      },
+      {
+        "type": "article",
+        "label": "Playing it too safe",
+        "url": "https://news.google.com/search?q=playing+it+too+safe+in+life+regret+courage"
+      }
+    ]
+  },
+  {
+    "id": "future-078",
+    "category": "Dreams & Future",
+    "title": "Our Family Tradition to Invent",
+    "prompt": "Let's invent a brand-new tradition we'll carry forward for decades — a yearly ritual, an annual trip, a holiday we make up entirely. What would it celebrate, and what would we want it to feel like every single year?",
+    "followups": [
+      "What do we want to celebrate that nothing currently marks?",
+      "When would we hold the very first one?"
+    ],
+    "spark": "Anthropologists note that invented traditions can become as meaningful as ancient ones within a generation — the ritual makes the meaning.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Creating new family traditions",
+        "url": "https://www.youtube.com/results?search_query=creating+new+family+traditions+couples"
+      },
+      {
+        "type": "article",
+        "label": "Inventing your own traditions",
+        "url": "https://news.google.com/search?q=inventing+new+family+traditions+rituals"
+      },
+      {
+        "type": "instagram",
+        "label": "#familytraditions",
+        "url": "https://www.instagram.com/explore/tags/familytraditions/"
+      }
+    ]
+  },
+  {
+    "id": "future-079",
+    "category": "Dreams & Future",
+    "title": "The Question We'll Ask at the End",
+    "prompt": "Imagine us, very old, looking back over the whole sweep of our shared life. What's the one question we hope to be able to answer 'yes' to? And what would we need to do, starting now, to earn that yes?",
+    "followups": [
+      "What would make you say 'we lived it well'?",
+      "What are we doing this year that serves that final yes?"
+    ],
+    "spark": "Viktor Frankl argued that meaning comes not from asking what we expect from life, but from answering what life asks of us.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Viktor Frankl",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "type": "book",
+        "label": "Man's Search for Meaning",
+        "url": "https://www.goodreads.com/search?q=Man's+Search+for+Meaning+Viktor+Frankl"
+      },
+      {
+        "type": "video",
+        "label": "Finding meaning in life",
+        "url": "https://www.youtube.com/results?search_query=Viktor+Frankl+mans+search+for+meaning+purpose"
+      }
+    ]
+  },
+  {
+    "id": "future-080",
+    "category": "Dreams & Future",
+    "title": "Start the Future Tonight",
+    "prompt": "Of everything we've dreamed about, pick the ONE thing we could take a real first step toward this very week. Not someday — this week. What is it, and what's the tiny action we'll actually do?",
+    "followups": [
+      "Why this one first?",
+      "What's the exact next step, and when will we do it?"
+    ],
+    "spark": "Burnett and Evans insist a designed life is built through action, not analysis — 'you cannot know what you want until you make something and try it.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Designing Your Life",
+        "url": "https://www.goodreads.com/search?q=Designing+Your+Life+Bill+Burnett+Dave+Evans"
+      },
+      {
+        "type": "video",
+        "label": "Take the first step",
+        "url": "https://www.youtube.com/results?search_query=take+the+first+small+step+toward+your+dreams"
+      },
+      {
+        "type": "article",
+        "label": "Turning dreams into action",
+        "url": "https://news.google.com/search?q=turning+dreams+into+action+first+step"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "hard-001",
+    "category": "Hard Conversations",
+    "title": "The Thing Unsaid",
+    "prompt": "Is there something you've been carrying but haven't said out loud to me, not because you want to hurt me, but because you're afraid of how it will land? What would help you feel safe enough to say it now?",
+    "followups": [
+      "What do you imagine my reaction would be, and where does that fear come from?",
+      "What's the cost to you of keeping it inside?",
+      "How can I make this a soft place to land?"
+    ],
+    "spark": "Stone, Patton and Heen write in 'Difficult Conversations' that every hard conversation is really three conversations at once: what happened, how we feel, and what it says about who we are.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "podcast",
+        "label": "Where Should We Begin — Esther Perel",
+        "url": "https://www.google.com/search?q=Where+Should+We+Begin+Esther+Perel+podcast"
+      }
+    ]
+  },
+  {
+    "id": "hard-002",
+    "category": "Hard Conversations",
+    "title": "Where I Need a Line",
+    "prompt": "Is there a boundary you've wanted to set with me but haven't, maybe because you feared it would sound like rejection? Can you name it now, knowing a boundary is a bridge, not a wall?",
+    "followups": [
+      "What made it hard to say until now?",
+      "How can I respond so a boundary feels like closeness, not distance?",
+      "What boundary of mine do you wish I'd hold more firmly?"
+    ],
+    "spark": "Nedra Glover Tawwab writes that boundaries are the distance at which I can love you and me simultaneously.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "instagram",
+        "label": "Boundary reminders",
+        "url": "https://www.instagram.com/explore/tags/boundaries/"
+      }
+    ]
+  },
+  {
+    "id": "hard-003",
+    "category": "Hard Conversations",
+    "title": "The Ghost of an Ex",
+    "prompt": "Is there anything about my past relationships, or yours, that still quietly bothers you? Let's open that door gently and look at what's really underneath the feeling.",
+    "followups": [
+      "What specifically stirs the feeling — a story, a name, a photo?",
+      "What reassurance would actually help, versus what you think you should just get over?",
+      "What did a past relationship teach you that protects us now?"
+    ],
+    "spark": "Esther Perel notes that jealousy is often less about the rival and more about the story we tell ourselves about our own worth.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "podcast",
+        "label": "Where Should We Begin",
+        "url": "https://www.google.com/search?q=Where+Should+We+Begin+Esther+Perel+podcast"
+      }
+    ]
+  },
+  {
+    "id": "hard-004",
+    "category": "Hard Conversations",
+    "title": "My Quiet Insecurity",
+    "prompt": "What's an insecurity you carry into our relationship that I might not fully see? When it flares up, what does it make you believe about us that isn't actually true?",
+    "followups": [
+      "When did you first feel this way, long before we met?",
+      "What do I do that accidentally feeds it?",
+      "What could I say in those moments that would reach you?"
+    ],
+    "spark": "Sue Johnson says beneath most conflict is one primal question: 'Are you there for me? Can I count on you?'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-005",
+    "category": "Hard Conversations",
+    "title": "A Deal-Breaker, Honestly",
+    "prompt": "If you're honest with yourself, is there something that would genuinely be a deal-breaker for you in a relationship? Naming it isn't a threat — it's a way of showing me the shape of your heart.",
+    "followups": [
+      "Is that line about the act itself, or what it would mean about us?",
+      "Has anything ever come close to it?",
+      "What's the difference for you between a deal-breaker and a hard bruise we could heal?"
+    ],
+    "spark": "Knowing your non-negotiables, Nedra Glover Tawwab argues, is not rigidity — it's self-respect that makes real intimacy possible.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      }
+    ]
+  },
+  {
+    "id": "hard-006",
+    "category": "Hard Conversations",
+    "title": "When Trust Cracked",
+    "prompt": "Has there been a moment, big or small, when your trust in me was shaken and you never told me? What happened inside you in that moment?",
+    "followups": [
+      "What did you need from me then that you didn't get?",
+      "What would help rebuild that particular crack?",
+      "How do you know when trust is returning?"
+    ],
+    "spark": "John Gottman found that trust is built in the smallest moments — the 'sliding door' choices to turn toward each other rather than away.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Science of Trust — Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Science+of+Trust+John+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "article",
+        "label": "rebuilding trust in relationships",
+        "url": "https://news.google.com/search?q=rebuilding+trust+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-007",
+    "category": "Hard Conversations",
+    "title": "The Need I Can't Ask For",
+    "prompt": "What's something you deeply need from me but find almost impossible to ask for out loud? Let's figure out together why the asking feels so risky.",
+    "followups": [
+      "What do you fear would happen if you asked and I said no?",
+      "Who taught you that this need was too much?",
+      "How could I make it safer to ask?"
+    ],
+    "spark": "Harriet Lerner writes that the hardest thing is not saying what we feel, but knowing what we feel — and then daring to want it out loud.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "hard-008",
+    "category": "Hard Conversations",
+    "title": "Secrets Versus Privacy",
+    "prompt": "Where's the line for you between a private inner world you're entitled to and a secret that would hurt us? How do we honor each other's separateness without hiding?",
+    "followups": [
+      "Is there something you keep private that you worry I'd read as a secret?",
+      "What do you need to feel is yours alone?",
+      "When does privacy start to feel like distance to you?"
+    ],
+    "spark": "Esther Perel distinguishes secrecy from privacy: privacy is the room of one's own; secrecy is what actively excludes the other.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "article",
+        "label": "secrecy vs privacy relationships",
+        "url": "https://news.google.com/search?q=secrecy+vs+privacy+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-009",
+    "category": "Hard Conversations",
+    "title": "My Fear About Us",
+    "prompt": "What's a fear you have about our future together that you've never spoken aloud? Sometimes naming a fear in the light shrinks it — can we try?",
+    "followups": [
+      "Is this a fear about me, about you, or about life?",
+      "What would reassure you without me having to promise the impossible?",
+      "How does this fear change how you act with me?"
+    ],
+    "spark": "Brené Brown calls vulnerability 'the birthplace of connection' — and the very thing we most want to avoid in the people we love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-010",
+    "category": "Hard Conversations",
+    "title": "The Jealousy I Hide",
+    "prompt": "When you feel a flash of jealousy, whether about a person, my attention, or my freedom, what do you usually do with it? What if we could look at it together instead of hiding it?",
+    "followups": [
+      "What's the jealousy actually trying to protect?",
+      "What triggers it most reliably?",
+      "What would you rather I do when I notice you're feeling it?"
+    ],
+    "spark": "Perel writes that jealousy is 'the shadow of love' — proof that we are still capable of losing what we care about.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "article",
+        "label": "understanding jealousy",
+        "url": "https://news.google.com/search?q=understanding+jealousy+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-011",
+    "category": "Hard Conversations",
+    "title": "A Difficult Truth",
+    "prompt": "Is there a difficult truth about our relationship you think we've both been avoiding? Let's name it kindly, not to blame, but because unnamed things grow in the dark.",
+    "followups": [
+      "Why do you think we've both stepped around it?",
+      "What's the fear underneath avoiding it?",
+      "What might change if we finally said it plainly?"
+    ],
+    "spark": "In 'Difficult Conversations,' the authors note we avoid hard talks to protect ourselves — but the avoidance itself becomes the wound.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      },
+      {
+        "type": "podcast",
+        "label": "Esther Perel on hard talks",
+        "url": "https://www.google.com/search?q=Esther+Perel+difficult+conversations+podcast"
+      }
+    ]
+  },
+  {
+    "id": "hard-012",
+    "category": "Hard Conversations",
+    "title": "The Boundary I Crossed",
+    "prompt": "Have I ever crossed a line of yours without realizing it? I want to hear it, even if it's uncomfortable, so I can do better by you.",
+    "followups": [
+      "How did it feel in the moment, and did you say anything?",
+      "What would repair look like now?",
+      "How can you tell me in real time when it happens?"
+    ],
+    "spark": "Tawwab reminds us that people can only respect a boundary they know exists — silence is not consent, it's just silence.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  },
+  {
+    "id": "hard-013",
+    "category": "Hard Conversations",
+    "title": "What I Compare Us To",
+    "prompt": "Do you ever quietly compare us to other couples, to a past love, or to some ideal in your head? What does the comparison make you long for or fear?",
+    "followups": [
+      "Where do these images of 'better' come from?",
+      "What does the comparison hide about what we actually have?",
+      "What would you miss about us if we were more like them?"
+    ],
+    "spark": "Alain de Botton argues we're taught to expect a 'soulmate' who never disappoints — a romantic myth that quietly poisons real love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Course of Love — Alain de Botton",
+        "url": "https://www.goodreads.com/search?q=The+Course+of+Love+Alain+de+Botton"
+      },
+      {
+        "type": "person",
+        "label": "Alain de Botton",
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Botton"
+      },
+      {
+        "type": "article",
+        "label": "comparison in relationships",
+        "url": "https://news.google.com/search?q=comparison+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-014",
+    "category": "Hard Conversations",
+    "title": "The Reassurance I Crave",
+    "prompt": "What reassurance do you find yourself wanting from me again and again? Instead of me guessing, can you tell me exactly what words or actions land for you?",
+    "followups": [
+      "Does asking for reassurance ever make you feel weak — and why?",
+      "What happens inside when you get it, versus when you don't?",
+      "How can I offer it before you have to ask?"
+    ],
+    "spark": "Sue Johnson's research shows that reaching for reassurance isn't neediness — it's the healthy attachment instinct that keeps love secure.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-015",
+    "category": "Hard Conversations",
+    "title": "My Loneliest Moment With You",
+    "prompt": "Has there been a time you felt lonely even while we were together? What was happening, and what did you wish I had understood?",
+    "followups": [
+      "What does connection look like to you in those moments?",
+      "Did you reach for me, or pull away?",
+      "How can we catch that loneliness earlier next time?"
+    ],
+    "spark": "Johnson calls the panic of feeling emotionally alone in a relationship a 'primal panic' — a threat the nervous system treats like danger.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "article",
+        "label": "loneliness in relationships",
+        "url": "https://news.google.com/search?q=loneliness+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-016",
+    "category": "Hard Conversations",
+    "title": "The Apology I'm Still Waiting For",
+    "prompt": "Is there something from our past you're still quietly waiting for me to acknowledge or apologize for? I'd rather hear it than have it sit between us.",
+    "followups": [
+      "What would a real apology from me include?",
+      "Has holding it changed how you trust me?",
+      "What do you need to be able to set it down?"
+    ],
+    "spark": "Harriet Lerner writes that a true apology centers the hurt person's experience, not the apologizer's guilt.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize? — Lerner",
+        "url": "https://www.goodreads.com/search?q=Why+Wont+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  },
+  {
+    "id": "hard-017",
+    "category": "Hard Conversations",
+    "title": "What I'm Afraid You'll Change",
+    "prompt": "Is there a way you fear I might change over the years that quietly worries you? Let's talk about it honestly, without pretending people stay the same forever.",
+    "followups": [
+      "Is the fear about me changing, or about us drifting apart?",
+      "What in you do you hope never changes?",
+      "How do we grow without growing away from each other?"
+    ],
+    "spark": "Perel asks how we can desire what we already have — and how we let our partner change without feeling abandoned by who they become.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mating in Captivity — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=Mating+in+Captivity+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      }
+    ]
+  },
+  {
+    "id": "hard-018",
+    "category": "Hard Conversations",
+    "title": "The Story I Tell About You",
+    "prompt": "When you're upset with me, what's the story you tell yourself about my intentions? Let's check whether the story matches what's actually true.",
+    "followups": [
+      "Where does that story come from — us, or before me?",
+      "What would it mean to assume I'm on your side?",
+      "How can I help interrupt the story when it starts?"
+    ],
+    "spark": "'Difficult Conversations' warns that we judge ourselves by our intentions but others by their impact — a gap that manufactures conflict.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+van+der+Kolk"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-019",
+    "category": "Hard Conversations",
+    "title": "What Feels Like Too Much",
+    "prompt": "Is there something about my needs or emotions that sometimes feels like 'too much' to you? I want to know the truth so we can find a way to hold it together.",
+    "followups": [
+      "When does it feel heaviest, and what do you do with it?",
+      "Have you ever felt 'too much' yourself?",
+      "What would help you tell me before it builds up?"
+    ],
+    "spark": "Terry Real argues that the goal isn't self-sufficiency but 'fierce intimacy' — the courage to be fully known, needs and all.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "article",
+        "label": "emotional needs relationships",
+        "url": "https://news.google.com/search?q=emotional+needs+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-020",
+    "category": "Hard Conversations",
+    "title": "The Trust You're Rebuilding",
+    "prompt": "Is there a trust between us that's still healing? What has helped it mend, and what still feels tender when you press on it?",
+    "followups": [
+      "What tells you we're moving in the right direction?",
+      "What might set the healing back?",
+      "What do you need from me on the hard days?"
+    ],
+    "spark": "Gottman found that betrayal isn't only affairs — it's every small moment a partner chooses themselves over the relationship's trust.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Science of Trust — Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Science+of+Trust+John+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-021",
+    "category": "Hard Conversations",
+    "title": "The Version of Me You Miss",
+    "prompt": "Is there a version of me, from early on or from a certain season, that you sometimes miss? I won't take it as criticism — I want to understand what you're longing for.",
+    "followups": [
+      "What did that version give you that you want back?",
+      "Is it me you miss, or how we were together then?",
+      "How could we invite some of that back now?"
+    ],
+    "spark": "de Botton writes that long love asks us to mourn the fantasy partner so we can cherish the real, changing one beside us.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Course of Love — de Botton",
+        "url": "https://www.goodreads.com/search?q=The+Course+of+Love+Alain+de+Botton"
+      },
+      {
+        "type": "person",
+        "label": "Alain de Botton",
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Botton"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      }
+    ]
+  },
+  {
+    "id": "hard-022",
+    "category": "Hard Conversations",
+    "title": "When I Shut Down",
+    "prompt": "When one of us goes quiet or shuts down mid-conflict, what's happening inside you in that moment? Let's decode the silence together.",
+    "followups": [
+      "Is the silence protection, punishment, or overwhelm?",
+      "What do you wish I'd do when you go quiet?",
+      "How can we signal 'I need a pause, not an exit'?"
+    ],
+    "spark": "Gottman calls emotional shutdown 'stonewalling' — often not coldness but a flooded nervous system trying to survive the moment.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Gottman four horsemen",
+        "url": "https://www.youtube.com/results?search_query=Gottman+four+horsemen+stonewalling"
+      }
+    ]
+  },
+  {
+    "id": "hard-023",
+    "category": "Hard Conversations",
+    "title": "The Freedom I Need",
+    "prompt": "What kind of freedom or space do you need to feel like yourself inside our relationship? How can we honor that without either of us feeling shut out?",
+    "followups": [
+      "When have you felt your freedom respected here?",
+      "When have you felt it quietly discouraged?",
+      "How do we tell togetherness from losing ourselves?"
+    ],
+    "spark": "Perel argues that closeness and autonomy aren't opposites — desire needs a little distance, and love needs a little air.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mating in Captivity — Perel",
+        "url": "https://www.goodreads.com/search?q=Mating+in+Captivity+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      }
+    ]
+  },
+  {
+    "id": "hard-024",
+    "category": "Hard Conversations",
+    "title": "What I Can't Forgive Myself For",
+    "prompt": "Is there something in how you've treated me, or us, that you haven't forgiven yourself for? I'd like to hold that with you rather than let you carry it alone.",
+    "followups": [
+      "What would self-forgiveness require?",
+      "What do you fear I think of you because of it?",
+      "How can I help you set it down?"
+    ],
+    "spark": "Brené Brown distinguishes guilt ('I did something bad') from shame ('I am bad') — and shame, she warns, corrodes connection.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "I Thought It Was Just Me — Brown",
+        "url": "https://www.goodreads.com/search?q=I+Thought+It+Was+Just+Me+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "hard-025",
+    "category": "Hard Conversations",
+    "title": "The Topic We Avoid",
+    "prompt": "Is there a subject we both seem to steer around — money, family, sex, the future? Let's name the one we avoid most and ask why it feels dangerous.",
+    "followups": [
+      "What do you imagine would happen if we went there?",
+      "What's the worst version and the best version of that talk?",
+      "What small step could make it safer to begin?"
+    ],
+    "spark": "The authors of 'Difficult Conversations' note that the conversation we most dread is usually the one we most need.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "podcast",
+        "label": "hard conversations couples",
+        "url": "https://www.google.com/search?q=hard+conversations+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "hard-026",
+    "category": "Hard Conversations",
+    "title": "My Attachment Wound",
+    "prompt": "What did you learn about love and safety long before you met me? How do those early lessons still whisper to you when we're close or in conflict?",
+    "followups": [
+      "Do you lean toward clinging or toward distance when scared?",
+      "How can I love you in a way that heals rather than repeats the old wound?",
+      "What did you need as a child that you still need now?"
+    ],
+    "spark": "Attachment research shows our earliest bonds become a template — but Sue Johnson insists secure love can rewrite even an anxious script.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "hard-027",
+    "category": "Hard Conversations",
+    "title": "The Boundary With Others",
+    "prompt": "Is there a boundary you wish we held more firmly with the outside world — family, friends, work, phones at dinner? Where does our 'us' need more protection?",
+    "followups": [
+      "Whose intrusion is hardest to push back on?",
+      "When have you felt I chose someone else over us?",
+      "What would a united front look like to you?"
+    ],
+    "spark": "Tawwab writes that protecting the couple sometimes means disappointing the people around it — and that's an act of loyalty, not cruelty.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-028",
+    "category": "Hard Conversations",
+    "title": "What Jealousy Reveals",
+    "prompt": "If your jealousy could speak plainly instead of through irritation or withdrawal, what would it say it's really afraid of losing?",
+    "followups": [
+      "Is it me you fear losing, or your sense of being enough?",
+      "What would make you feel more secure day to day?",
+      "How can we build a private world only we share?"
+    ],
+    "spark": "Perel reframes jealousy not as a character flaw but as information about where we feel most vulnerable in love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "article",
+        "label": "what jealousy reveals",
+        "url": "https://news.google.com/search?q=what+jealousy+reveals"
+      }
+    ]
+  },
+  {
+    "id": "hard-029",
+    "category": "Hard Conversations",
+    "title": "The Feedback I Flinch From",
+    "prompt": "Is there a piece of feedback about me you've held back because you feared I couldn't hear it? I'd rather receive it from you than never grow.",
+    "followups": [
+      "What makes you predict I'll get defensive?",
+      "How would you want me to respond so you'd feel safe being honest?",
+      "What feedback do you wish I'd give you?"
+    ],
+    "spark": "'Difficult Conversations' teaches that feedback fails when it feels like a verdict on identity rather than an invitation to change.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Thanks for the Feedback — Stone & Heen",
+        "url": "https://www.goodreads.com/search?q=Thanks+for+the+Feedback+Stone+Heen"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-030",
+    "category": "Hard Conversations",
+    "title": "The Fear of Being Left",
+    "prompt": "Do you ever quietly fear that I might leave, even when things are good? What feeds that fear, and what would help settle it?",
+    "followups": [
+      "When is the fear loudest?",
+      "Is it about me, or an old abandonment?",
+      "What ritual of reassurance would help you feel my staying?"
+    ],
+    "spark": "Johnson describes 'separation distress' — the deep alarm of possible abandonment — as one of love's most primal and shared fears.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-031",
+    "category": "Hard Conversations",
+    "title": "What I Pretend Is Fine",
+    "prompt": "What's something you say you're fine with but secretly aren't? Let's gently pull it into the open before the quiet resentment grows roots.",
+    "followups": [
+      "Why did it feel easier to say 'it's fine'?",
+      "How long has it been sitting there?",
+      "What would you actually prefer?"
+    ],
+    "spark": "Lerner warns that swallowed anger doesn't disappear — it leaks out sideways as distance, criticism, or quiet withdrawal.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  },
+  {
+    "id": "hard-032",
+    "category": "Hard Conversations",
+    "title": "The Insecurity I Trigger",
+    "prompt": "Is there something I do — maybe without meaning to — that touches an old insecurity in you? Help me see it so I can be gentler right there.",
+    "followups": [
+      "What story does it activate about your worth?",
+      "What would you want me to do differently?",
+      "How can you tell me in the moment without it becoming a fight?"
+    ],
+    "spark": "Gottman's research shows partners who understand each other's 'enduring vulnerabilities' fight less and repair faster.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      }
+    ]
+  },
+  {
+    "id": "hard-033",
+    "category": "Hard Conversations",
+    "title": "The Grudge I'm Holding",
+    "prompt": "Is there a small grudge you're still holding onto that you've never fully voiced? Naming it isn't attacking me — it's giving us a chance to finally release it.",
+    "followups": [
+      "What has holding it protected you from?",
+      "What would you need to let it go?",
+      "Is there a grudge you sense I'm holding too?"
+    ],
+    "spark": "Gottman found that unresolved hurts become 'gridlock' — the same fight replayed forever until the deeper dream beneath it is heard.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Seven Principles — Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  },
+  {
+    "id": "hard-034",
+    "category": "Hard Conversations",
+    "title": "My Line Around Exes",
+    "prompt": "How do we want to handle exes — contact, friendships, the past showing up? Let's build a shared understanding instead of assuming we agree.",
+    "followups": [
+      "What kind of contact feels okay to you, and what doesn't?",
+      "What's the fear underneath your preference?",
+      "How do we honor history without it threatening us?"
+    ],
+    "spark": "Perel notes that how a couple treats the ghosts of past loves says a great deal about how safe they feel in the present one.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      }
+    ]
+  },
+  {
+    "id": "hard-035",
+    "category": "Hard Conversations",
+    "title": "The Help I Don't Ask For",
+    "prompt": "Where do you struggle silently instead of asking me for help? What makes reaching out feel harder than just carrying it alone?",
+    "followups": [
+      "Who modeled 'handle it yourself' for you?",
+      "What would you need to believe to let me help?",
+      "How does it feel when I offer without being asked?"
+    ],
+    "spark": "Brené Brown found that people who struggle to ask for help often quietly judge those who do — a sign of how deep the shame runs.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gifts of Imperfection — Brown",
+        "url": "https://www.goodreads.com/search?q=The+Gifts+of+Imperfection+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-036",
+    "category": "Hard Conversations",
+    "title": "What Feels Like Rejection",
+    "prompt": "What small things do I do that can accidentally feel like rejection to you? I want to learn your tender spots so I stop pressing them by accident.",
+    "followups": [
+      "Does the feeling match the moment, or is it amplified?",
+      "What would a quick repair look like?",
+      "What do I do that feels most like acceptance?"
+    ],
+    "spark": "Johnson explains that to an attached partner, a turned-away moment can register as real danger — the brain barely distinguishes it from physical threat.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-037",
+    "category": "Hard Conversations",
+    "title": "The Truth About My Past",
+    "prompt": "Is there a piece of your history you've kept in the shadows with me, not to deceive but because it felt too heavy or too soon? Would sharing it bring us closer?",
+    "followups": [
+      "What have you feared I'd think of you?",
+      "What would you need from me to feel safe telling it?",
+      "How has carrying it alone affected you?"
+    ],
+    "spark": "Perel writes that in intimacy, 'the quality of our secrets' shapes the quality of our closeness — what we hide, and why, matters.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+van+der+Kolk"
+      }
+    ]
+  },
+  {
+    "id": "hard-038",
+    "category": "Hard Conversations",
+    "title": "When I Feel Controlled",
+    "prompt": "Is there any way our relationship feels controlling or constricting to you, even in small ways? Let's look at it honestly, without either of us getting defensive.",
+    "followups": [
+      "When do you feel most free here, and least?",
+      "Is the constriction from me, or from an old dynamic?",
+      "What would more trust and less control look like?"
+    ],
+    "spark": "Tawwab distinguishes healthy influence from control: one respects the other's autonomy, the other slowly erases it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "article",
+        "label": "control vs care relationships",
+        "url": "https://news.google.com/search?q=control+vs+care+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-039",
+    "category": "Hard Conversations",
+    "title": "The Resentment Underneath",
+    "prompt": "Is there a low hum of resentment you've been carrying about something in our life together? Let's find its source before it hardens into contempt.",
+    "followups": [
+      "What need of yours has gone unmet long enough to sour?",
+      "What would help you feel it's finally being taken seriously?",
+      "Where might I be carrying quiet resentment too?"
+    ],
+    "spark": "Gottman calls contempt the single greatest predictor of divorce — and it usually begins as resentment nobody addressed in time.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Gottman contempt antidote",
+        "url": "https://www.youtube.com/results?search_query=Gottman+contempt+relationships"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "hard-040",
+    "category": "Hard Conversations",
+    "title": "What I Need to Feel Safe",
+    "prompt": "What does emotional safety actually mean to you, and where in our relationship do you feel it most, and least? Let's build more of it on purpose.",
+    "followups": [
+      "What breaks your sense of safety fastest?",
+      "What restores it?",
+      "What's one thing I could do this week to deepen it?"
+    ],
+    "spark": "Sue Johnson's Emotionally Focused Therapy rests on one idea: a felt sense of safety is the soil in which all other intimacy grows.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-041",
+    "category": "Hard Conversations",
+    "title": "The Comparison to My Family",
+    "prompt": "Do you ever fear becoming like a parent or repeating a pattern from your family in how you love me? Let's name it so we can choose differently together.",
+    "followups": [
+      "Which pattern scares you most?",
+      "Have you seen it show up here?",
+      "How can I help you break it rather than reinforce it?"
+    ],
+    "spark": "Terry Real writes that we tend to marry our unfinished business — and that awareness is the first step to not passing it on.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      },
+      {
+        "type": "book",
+        "label": "It Didn't Start With You — Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didnt+Start+With+You+Mark+Wolynn"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      }
+    ]
+  },
+  {
+    "id": "hard-042",
+    "category": "Hard Conversations",
+    "title": "The Words I Swallow",
+    "prompt": "In the heat of a hard moment, what words do you almost say but swallow to keep the peace? What might change if you trusted me to hear them?",
+    "followups": [
+      "What do you fear those words would do?",
+      "Is keeping the peace worth the cost of not being known?",
+      "How can I make it safer to say the hard thing?"
+    ],
+    "spark": "Lerner argues that 'de-selfing' — silencing yourself to preserve a relationship — slowly hollows out the very love it means to protect.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-043",
+    "category": "Hard Conversations",
+    "title": "The Trust I Extend Blindly",
+    "prompt": "Where do you trust me most completely, and is there anywhere that trust feels more like hope than certainty? Let's be honest about both.",
+    "followups": [
+      "What have I done to earn the deep trust?",
+      "What would help firm up the uncertain places?",
+      "How do you rebuild trust once it wavers?"
+    ],
+    "spark": "Gottman defines trust as knowing your partner 'has your back' — that they'll act for the relationship even when you're not watching.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Science of Trust — Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Science+of+Trust+John+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-044",
+    "category": "Hard Conversations",
+    "title": "What I Hide to Be Loved",
+    "prompt": "Is there a part of yourself you dim or hide because you fear it would make you less lovable to me? I want to love the whole of you, not the edited version.",
+    "followups": [
+      "When did you learn to hide that part?",
+      "What would it feel like to show it here?",
+      "How can I signal that all of you is welcome?"
+    ],
+    "spark": "Brené Brown writes that we can't selectively numb — hiding our shadow also mutes our joy, our creativity, and our capacity to be truly loved.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-045",
+    "category": "Hard Conversations",
+    "title": "The Fear of Being a Burden",
+    "prompt": "Do you ever hold back your needs because you're afraid of being a burden to me? Where does that fear come from, and how can we soften it?",
+    "followups": [
+      "What would it mean to you to be 'a lot' for someone?",
+      "How do you know I'd rather carry it with you?",
+      "What need have you minimized lately?"
+    ],
+    "spark": "Attachment researchers note that fear of being 'too needy' often masks a deeper, unmet longing to simply be held.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "hard-046",
+    "category": "Hard Conversations",
+    "title": "The Line I Won't Cross",
+    "prompt": "Is there a personal value or line you'd never cross, even for me or for our relationship? I want to know what you stand on so I never accidentally ask you to abandon it.",
+    "followups": [
+      "Where did that value take root?",
+      "Have you ever felt pressured to bend it?",
+      "How can I support you in holding it?"
+    ],
+    "spark": "Nedra Glover Tawwab teaches that self-betrayal to keep someone happy is a boundary violation we commit against ourselves.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "book",
+        "label": "The Untethered Soul — Singer",
+        "url": "https://www.goodreads.com/search?q=The+Untethered+Soul+Michael+Singer"
+      }
+    ]
+  },
+  {
+    "id": "hard-047",
+    "category": "Hard Conversations",
+    "title": "When You Seem Far Away",
+    "prompt": "When I feel distant from you, I sometimes don't know if you're overwhelmed, hurt, or just tired. Can we agree on how to tell each other 'I'm here, just quiet' versus 'something's wrong'?",
+    "followups": [
+      "What does your distance usually mean?",
+      "How would you like me to check in?",
+      "What pulls you back toward me fastest?"
+    ],
+    "spark": "Johnson maps a common trap: one partner pursues, the other withdraws — and each move makes the other's worse until they name the dance.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "video",
+        "label": "pursue withdraw cycle EFT",
+        "url": "https://www.youtube.com/results?search_query=pursuer+withdrawer+cycle+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-048",
+    "category": "Hard Conversations",
+    "title": "The Insecurity About My Body",
+    "prompt": "Do insecurities about your body ever get in the way of feeling close or desired with me? Let's talk about it tenderly, because I want you to feel safe in your own skin here.",
+    "followups": [
+      "When are those feelings loudest?",
+      "What do I do that helps, and what unintentionally hurts?",
+      "What would help you feel more at home in your body with me?"
+    ],
+    "spark": "Research on intimacy finds that feeling desired matters more to connection than any particular appearance — safety, not perfection, fuels closeness.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Come As You Are — Emily Nagoski",
+        "url": "https://www.goodreads.com/search?q=Come+As+You+Are+Emily+Nagoski"
+      },
+      {
+        "type": "person",
+        "label": "Emily Nagoski",
+        "url": "https://en.wikipedia.org/wiki/Emily_Nagoski"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      }
+    ]
+  },
+  {
+    "id": "hard-049",
+    "category": "Hard Conversations",
+    "title": "The Promise I'm Unsure Of",
+    "prompt": "Is there a promise we've made, or that I've made, that you're quietly unsure I can keep? I'd rather face that doubt honestly than pretend it away.",
+    "followups": [
+      "What would rebuild your confidence in it?",
+      "Is the doubt about the promise or the person?",
+      "What promise do you most need from me right now?"
+    ],
+    "spark": "de Botton writes that mature love replaces the grand promise of never failing with the humbler vow to keep repairing when we do.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Course of Love — de Botton",
+        "url": "https://www.goodreads.com/search?q=The+Course+of+Love+Alain+de+Botton"
+      },
+      {
+        "type": "person",
+        "label": "Alain de Botton",
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Botton"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-050",
+    "category": "Hard Conversations",
+    "title": "What I Envy in You",
+    "prompt": "Is there something about me — my freedom, my friendships, my ease with something — that you sometimes envy? Envy inside love is human; let's look at it without shame.",
+    "followups": [
+      "What does the envy point to that you want more of?",
+      "Does it ever turn into resentment?",
+      "How can I share what I have rather than guard it?"
+    ],
+    "spark": "Psychoanalysts distinguish envy (wanting to spoil what another has) from admiration (wanting to grow toward it) — naming which we feel changes everything.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "article",
+        "label": "envy in relationships",
+        "url": "https://news.google.com/search?q=envy+in+relationships"
+      },
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      }
+    ]
+  },
+  {
+    "id": "hard-051",
+    "category": "Hard Conversations",
+    "title": "The Conflict We Never Finish",
+    "prompt": "Is there one recurring fight we keep having that never really resolves? Let's stop debating the surface and ask what deeper need each of us is defending.",
+    "followups": [
+      "What do you think this fight is really about?",
+      "What dream or fear of yours lives underneath it?",
+      "What would 'winning' it together look like?"
+    ],
+    "spark": "Gottman found that 69% of relationship conflicts are 'perpetual' — never solved, only managed, unless the deeper meaning beneath them is heard.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Seven Principles — Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  },
+  {
+    "id": "hard-052",
+    "category": "Hard Conversations",
+    "title": "The Privacy of My Phone",
+    "prompt": "How do we each feel about phones, passwords, and digital privacy between us? Let's define together where healthy privacy ends and secrecy begins, before it becomes a wound.",
+    "followups": [
+      "What would make you feel a boundary had been crossed?",
+      "Does transparency build trust for you, or does surveillance erode it?",
+      "What do you need to feel secure without feeling policed?"
+    ],
+    "spark": "Perel observes that in the digital age, the affair often lives less in the act than in the hidden phone — secrecy is the new betrayal.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "article",
+        "label": "phones privacy relationships",
+        "url": "https://news.google.com/search?q=phones+privacy+trust+relationships"
+      }
+    ]
+  },
+  {
+    "id": "hard-053",
+    "category": "Hard Conversations",
+    "title": "The Approval I Chase",
+    "prompt": "Do you ever find yourself chasing my approval instead of trusting your own sense of things? Let's untangle where my opinion has more weight than it should.",
+    "followups": [
+      "When do you most look to me before deciding?",
+      "What would trusting yourself more feel like?",
+      "How can I encourage your voice rather than override it?"
+    ],
+    "spark": "Lerner writes that a self that constantly seeks approval eventually loses the very center that made it worth approving of.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "hard-054",
+    "category": "Hard Conversations",
+    "title": "The Boundary I Struggle to Hold",
+    "prompt": "Is there a boundary you've tried to set with me but keep letting slide? What makes it so hard to hold, and how can I make it easier to respect?",
+    "followups": [
+      "What happens inside when you let it slide?",
+      "Do you fear my reaction, or feel guilty holding it?",
+      "How can we make it stick together?"
+    ],
+    "spark": "Tawwab reminds us that a boundary without a consequence is merely a suggestion — and that holding it is our job, not the other person's.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "hard-055",
+    "category": "Hard Conversations",
+    "title": "The Desire I'm Shy to Voice",
+    "prompt": "Is there a desire — emotional or physical — you've been shy to voice to me? Let's create room for it, because unspoken longing rarely fulfills itself.",
+    "followups": [
+      "What makes voicing it feel vulnerable?",
+      "How would you want me to respond?",
+      "What desire do you sense I've been shy to share?"
+    ],
+    "spark": "Perel writes that eroticism thrives on the courage to want, and to be seen wanting — the opposite of the safe silence of routine.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mating in Captivity — Perel",
+        "url": "https://www.goodreads.com/search?q=Mating+in+Captivity+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Come As You Are — Nagoski",
+        "url": "https://www.goodreads.com/search?q=Come+As+You+Are+Emily+Nagoski"
+      }
+    ]
+  },
+  {
+    "id": "hard-056",
+    "category": "Hard Conversations",
+    "title": "When My Trust Was Betrayed Before",
+    "prompt": "Was your trust badly broken by someone before me? How does that old betrayal still shape what you expect, or brace for, with me?",
+    "followups": [
+      "What does the old wound make you watch for?",
+      "How can I show you I'm not them?",
+      "What has already helped you trust again?"
+    ],
+    "spark": "Johnson notes that past betrayals leave the attachment system on high alert — so a new partner sometimes pays for an old wound.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-057",
+    "category": "Hard Conversations",
+    "title": "The Truth About Money",
+    "prompt": "Is there something about money — how we earn, spend, save, or hide it — that we've been avoiding? Money talks are rarely about money; let's find what's really underneath.",
+    "followups": [
+      "What did money mean in the home you grew up in?",
+      "Is there financial fear or shame you haven't shared?",
+      "What would financial honesty and safety look like for us?"
+    ],
+    "spark": "Studies consistently rank money among the top sources of conflict — largely because it carries our deepest stories about security, power, and worth.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "money conflict couples",
+        "url": "https://news.google.com/search?q=money+conflict+couples"
+      }
+    ]
+  },
+  {
+    "id": "hard-058",
+    "category": "Hard Conversations",
+    "title": "The Way I Guard My Heart",
+    "prompt": "Is there a wall you keep up with me, some way you protect your heart from being fully open? What would it take to lower it just an inch?",
+    "followups": [
+      "What is the wall protecting you from?",
+      "When did you build it?",
+      "What would help you feel safe enough to soften it?"
+    ],
+    "spark": "Brené Brown: 'Vulnerability is not weakness; it's our most accurate measure of courage.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-059",
+    "category": "Hard Conversations",
+    "title": "What Feels Unfair Between Us",
+    "prompt": "Is there an imbalance in our relationship — of effort, care, or attention — that feels quietly unfair to you? Let's name it so it can be rebalanced, not resented.",
+    "followups": [
+      "Where do you feel you give more than you receive?",
+      "Is there anywhere I feel that too?",
+      "What would fairness look like to you?"
+    ],
+    "spark": "Sociologists call it the 'mental load' — the invisible labor of remembering and managing that, unshared, breeds a deep and silent fatigue.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fair Play — Eve Rodsky",
+        "url": "https://www.goodreads.com/search?q=Fair+Play+Eve+Rodsky"
+      },
+      {
+        "type": "article",
+        "label": "mental load relationships",
+        "url": "https://news.google.com/search?q=mental+load+in+relationships"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-060",
+    "category": "Hard Conversations",
+    "title": "The Fear of Not Being Enough",
+    "prompt": "Do you ever fear you're not enough for me — not interesting, successful, or attractive enough? Let's bring that fear into the open where I can meet it with the truth.",
+    "followups": [
+      "Whose voice does 'not enough' sound like?",
+      "When does it get loudest?",
+      "What would help you feel you're exactly enough?"
+    ],
+    "spark": "Brené Brown calls it 'the never enough' culture — a scarcity mindset that convinces us we're always falling short of some invisible bar.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-061",
+    "category": "Hard Conversations",
+    "title": "The Secret I Almost Told",
+    "prompt": "Has there been a moment you nearly told me something important, then pulled back? What stopped you, and would this be the moment to finish the sentence?",
+    "followups": [
+      "What did you imagine my reaction would be?",
+      "What's the cost of the unfinished sentence?",
+      "What would help you say it now?"
+    ],
+    "spark": "Stone, Patton and Heen note that the conversations we rehearse and abandon are usually the ones carrying the most meaning.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      }
+    ]
+  },
+  {
+    "id": "hard-062",
+    "category": "Hard Conversations",
+    "title": "How We Handle My Anger",
+    "prompt": "When one of us gets angry, does it feel safe or scary to you? Let's talk honestly about how anger moves between us and how we'd like it to.",
+    "followups": [
+      "What did anger look like in your childhood home?",
+      "What do you need from me when you're angry?",
+      "What do you need when I am?"
+    ],
+    "spark": "Harriet Lerner reframes anger as a signal, not a sin — a message that something important to us needs attention.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-063",
+    "category": "Hard Conversations",
+    "title": "The Loyalty I Question",
+    "prompt": "Is there any situation where you've wondered whether I'd truly choose you — over family, friends, work, or comfort? Let's talk about what loyalty means to each of us.",
+    "followups": [
+      "When have you felt most chosen by me?",
+      "When have you doubted it?",
+      "What would unmistakable loyalty look like to you?"
+    ],
+    "spark": "Gottman found that couples thrive when they build a shared 'we' — a felt sense that, whatever comes, they're on the same team.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "book",
+        "label": "Us — Terry Real",
+        "url": "https://www.goodreads.com/search?q=Us+Terry+Real"
+      }
+    ]
+  },
+  {
+    "id": "hard-064",
+    "category": "Hard Conversations",
+    "title": "What I'm Afraid to Want",
+    "prompt": "Is there something you want from life or from us that you're almost afraid to admit you want, because wanting it feels dangerous? Let's say it out loud together.",
+    "followups": [
+      "What makes the wanting feel risky?",
+      "What would it mean if you let yourself want it fully?",
+      "How can I support that desire?"
+    ],
+    "spark": "Perel writes that to desire is to risk — and many of us learned to shrink our wanting to avoid the ache of not getting.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mating in Captivity — Perel",
+        "url": "https://www.goodreads.com/search?q=Mating+in+Captivity+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "hard-065",
+    "category": "Hard Conversations",
+    "title": "The Way I Keep Score",
+    "prompt": "Do you ever catch yourself keeping a quiet tally of who did what, who owes whom? Let's look at the scorekeeping honestly — usually it's a sign a need went unseen.",
+    "followups": [
+      "What does the scorekeeping protect you from feeling?",
+      "What unmet need is behind the tally?",
+      "How could we replace scoring with asking?"
+    ],
+    "spark": "Gottman contrasts scorekeeping with a 'culture of appreciation' — couples who notice what's given, not what's owed, stay far closer.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "hard-066",
+    "category": "Hard Conversations",
+    "title": "The Insecurity About Us Lasting",
+    "prompt": "Do you ever quietly wonder whether we'll make it for the long haul? Let's not treat that question as taboo — let's face it with tenderness and honesty.",
+    "followups": [
+      "What feeds the doubt, and what feeds your faith?",
+      "What would help you feel more certain of us?",
+      "What do we most need to tend so we last?"
+    ],
+    "spark": "Johnson found that couples who can talk openly about their fears of losing each other are, paradoxically, far less likely to.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-067",
+    "category": "Hard Conversations",
+    "title": "The Comfort I Don't Know How to Give",
+    "prompt": "When you're hurting, what kind of comfort actually helps you — and where have I been getting it wrong? Teach me how to be there the way you need.",
+    "followups": [
+      "Do you want solutions, presence, or space when you hurt?",
+      "When have I comforted you well?",
+      "What did I misread as help that wasn't?"
+    ],
+    "spark": "Research on 'responsiveness' shows it's not the amount of support that matters, but whether it matches what the person actually needs.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-068",
+    "category": "Hard Conversations",
+    "title": "What I Haven't Forgiven You For",
+    "prompt": "Is there something I did that you say you've forgiven but haven't fully let go of? I'd rather we finish the forgiveness than let it quietly leak into us.",
+    "followups": [
+      "What's still unresolved about it for you?",
+      "What do you need from me to truly close it?",
+      "What does real forgiveness feel like versus just moving on?"
+    ],
+    "spark": "Lerner writes that forgiveness can't be rushed or demanded — it's a process the hurt person owns, on their own timeline.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize? — Lerner",
+        "url": "https://www.goodreads.com/search?q=Why+Wont+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-069",
+    "category": "Hard Conversations",
+    "title": "The Part of Me You Don't Know",
+    "prompt": "Is there a part of your inner world I've never really been let into — a fear, a fantasy, a grief? What's kept that door closed, and would you open it a crack?",
+    "followups": [
+      "What have you feared I'd do with it?",
+      "What would it feel like to be fully known there?",
+      "How can I be worthy of that trust?"
+    ],
+    "spark": "Perel: 'The quality of our relationships determines the quality of our lives' — and quality grows only where we dare to be truly seen.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-070",
+    "category": "Hard Conversations",
+    "title": "When I Feel Taken for Granted",
+    "prompt": "Is there a way you feel taken for granted by me — some effort or love of yours that goes unnoticed? I want to see what I've been missing.",
+    "followups": [
+      "What do you do for us that you wish I noticed more?",
+      "How does it feel when it goes unseen?",
+      "What kind of acknowledgment lands best for you?"
+    ],
+    "spark": "Gottman's 'magic ratio' found thriving couples offer five positive moments — noticing, thanking, turning toward — for every negative one.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "The Seven Principles — Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+Gottman"
+      },
+      {
+        "type": "book",
+        "label": "The Dance of Anger — Harriet Lerner",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "hard-071",
+    "category": "Hard Conversations",
+    "title": "The Fear of Repeating History",
+    "prompt": "Is there a way your last relationship ended, or a pattern in your past loves, that you're afraid of repeating with me? Let's name it so we can watch for it together.",
+    "followups": [
+      "What early warning signs would you want us to catch?",
+      "What's different about us that gives you hope?",
+      "How can I help you not brace for the old ending?"
+    ],
+    "spark": "Perel observes that we don't just fear a partner's betrayal — we fear becoming the person we were in a relationship that failed us.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-072",
+    "category": "Hard Conversations",
+    "title": "What Vulnerability Costs You",
+    "prompt": "When you open up to me, what does it actually cost you inside? I want to understand the price of your honesty so I can honor it every time.",
+    "followups": [
+      "What happens in your body when you're vulnerable?",
+      "When has opening up gone badly before?",
+      "How can I make the cost feel worth it?"
+    ],
+    "spark": "Brené Brown's research shows vulnerability is the birthplace not only of connection but of every emotion we most want — joy, love, belonging.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Brené Brown vulnerability TED",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+power+of+vulnerability+TED"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "hard-073",
+    "category": "Hard Conversations",
+    "title": "The Hard Truth I Owe You",
+    "prompt": "Is there a hard truth I need to hear from you — something you've softened or withheld to spare me? I'd rather have your honesty than your protection.",
+    "followups": [
+      "What made you hold it back?",
+      "How can I receive it without making you regret telling me?",
+      "What truth do you sense I've been withholding?"
+    ],
+    "spark": "'Difficult Conversations' teaches that honesty delivered with care is a gift — and that protecting someone from the truth often protects only our own comfort.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      },
+      {
+        "type": "book",
+        "label": "Radical Candor — Kim Scott",
+        "url": "https://www.goodreads.com/search?q=Radical+Candor+Kim+Scott"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-074",
+    "category": "Hard Conversations",
+    "title": "The Boundary Around My Time",
+    "prompt": "Do you feel you have enough time that's truly your own inside our life together? Where do you need more space, and where do you wish we had more shared time?",
+    "followups": [
+      "When do you feel your time is respected here?",
+      "When do you feel it's assumed away?",
+      "What balance of together and apart would nourish you?"
+    ],
+    "spark": "Tawwab lists time as one of the most commonly violated boundaries — and one of the most quietly resented when it's not protected.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      }
+    ]
+  },
+  {
+    "id": "hard-075",
+    "category": "Hard Conversations",
+    "title": "What I Fear Losing Myself To",
+    "prompt": "Is there a way you fear losing yourself in our relationship — your dreams, identity, or edges dissolving into 'us'? Let's make sure loving me never means disappearing.",
+    "followups": [
+      "Where have you felt most like yourself with me?",
+      "Where have you felt yourself fading?",
+      "What do you need to stay whole while we're close?"
+    ],
+    "spark": "de Botton writes that the healthiest love holds two whole people, not two halves — 'I need you' should never mean 'I have vanished into you.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Course of Love — de Botton",
+        "url": "https://www.goodreads.com/search?q=The+Course+of+Love+Alain+de+Botton"
+      },
+      {
+        "type": "person",
+        "label": "Alain de Botton",
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Botton"
+      },
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      }
+    ]
+  },
+  {
+    "id": "hard-076",
+    "category": "Hard Conversations",
+    "title": "The Trust We're Testing",
+    "prompt": "Is there a way you're quietly testing whether you can trust me, rather than asking directly? Let's replace the test with an honest conversation about what you need.",
+    "followups": [
+      "What are you really trying to find out?",
+      "What would a direct ask sound like?",
+      "How can I prove trustworthy without you having to test me?"
+    ],
+    "spark": "Johnson observes that anxious partners often 'test' rather than ask — and the test, though understandable, rarely delivers the reassurance they crave.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Levine & Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "hard-077",
+    "category": "Hard Conversations",
+    "title": "The Difficult Truth I Live With",
+    "prompt": "Is there a difficult truth about yourself you've made peace with but never fully shared with me — a limitation, a wound, a way you're still healing? Would you let me in?",
+    "followups": [
+      "What made you keep it private until now?",
+      "How would being known there change things for you?",
+      "How can I honor it well?"
+    ],
+    "spark": "Perel: intimacy comes from 'into-me-see' — the willingness to let another witness the truths we usually keep to ourselves.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The State of Affairs — Esther Perel",
+        "url": "https://www.goodreads.com/search?q=The+State+of+Affairs+Esther+Perel"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "hard-078",
+    "category": "Hard Conversations",
+    "title": "When I Need You to Fight For Us",
+    "prompt": "Is there a moment you needed me to fight for us — to pursue you, to not let go — and I didn't? What did that absence feel like, and what would you need next time?",
+    "followups": [
+      "What would 'fighting for us' look like to you?",
+      "When have you felt me choose us hard?",
+      "How do we make sure neither of us gives up too soon?"
+    ],
+    "spark": "Johnson found that the deepest reassurance is a partner who reaches back — who, when you pull away, comes toward you rather than letting you drift.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "person",
+        "label": "Dr. John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "hard-079",
+    "category": "Hard Conversations",
+    "title": "The Thing I Need You to Stop",
+    "prompt": "Is there something I do that genuinely hurts you that you've been too kind, or too scared, to ask me to stop? Please tell me — I want to change it.",
+    "followups": [
+      "How long has it been bothering you?",
+      "What made it hard to ask before?",
+      "What would you like me to do instead?"
+    ],
+    "spark": "Tawwab writes that asking someone to stop a hurtful behavior isn't controlling them — it's teaching them how to love you well.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "person",
+        "label": "Nedra Glover Tawwab",
+        "url": "https://en.wikipedia.org/wiki/Nedra_Glover_Tawwab"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  },
+  {
+    "id": "hard-080",
+    "category": "Hard Conversations",
+    "title": "Our Bravest Conversation",
+    "prompt": "Of all the hard things we could talk about, which one would take the most courage — and would we be brave enough to open it right now, gently, together?",
+    "followups": [
+      "Why is that the scariest one?",
+      "What would make it safe to begin?",
+      "What might we gain on the other side of it?"
+    ],
+    "spark": "Sue Johnson writes that the couples who last aren't the ones who never struggle, but the ones brave enough to turn toward each other in the struggle.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Dr. Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      },
+      {
+        "type": "book",
+        "label": "Difficult Conversations",
+        "url": "https://www.goodreads.com/search?q=Difficult+Conversations+Stone+Patton+Heen"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "family-001",
+    "category": "Family & Roots",
+    "title": "The House You Grew Up In",
+    "prompt": "Describe the home you grew up in as if you're walking me through the front door — what did it sound like, smell like, and feel like on an ordinary evening?",
+    "followups": [
+      "Which room in that house held the most tension, and which felt safest?",
+      "What would a stranger have guessed about your family just by standing in the living room?"
+    ],
+    "spark": "Researchers in the field of environmental psychology find that our earliest home spaces shape our lifelong sense of what 'safe' and 'normal' feel like.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Environmental psychology",
+        "url": "https://en.wikipedia.org/wiki/Environmental_psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Home and belonging",
+        "url": "https://www.google.com/search?q=childhood+home+emotional+memory+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-002",
+    "category": "Family & Roots",
+    "title": "Your Parents' Marriage",
+    "prompt": "What did your parents' relationship teach you about love — both the lessons you want to keep and the ones you're determined to unlearn?",
+    "followups": [
+      "When they argued, what did you learn about how conflict is supposed to go?",
+      "Did they show affection openly, and how does that shape what you expect from us?"
+    ],
+    "spark": "Tolstoy opened Anna Karenina with: 'Happy families are all alike; every unhappy family is unhappy in its own way.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Leo Tolstoy",
+        "url": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+      },
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "article",
+        "label": "What we learn from our parents' marriage",
+        "url": "https://news.google.com/search?q=how+parents+marriage+shapes+children+relationships"
+      }
+    ]
+  },
+  {
+    "id": "family-003",
+    "category": "Family & Roots",
+    "title": "The Family You'll Build",
+    "prompt": "If you could design the emotional climate of the family we make together, what three feelings would you want a child of ours to grow up soaking in?",
+    "followups": [
+      "What's one thing from your family of origin you'd fight to recreate?",
+      "What's one pattern you'd refuse to pass on, no matter what?"
+    ],
+    "spark": "Family therapist Murray Bowen argued that the family we build is quietly shaped by the emotional patterns of the one we came from — unless we make them conscious.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Murray Bowen",
+        "url": "https://en.wikipedia.org/wiki/Murray_Bowen"
+      },
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "podcast",
+        "label": "Building a new family culture",
+        "url": "https://www.google.com/search?q=creating+your+own+family+culture+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-004",
+    "category": "Family & Roots",
+    "title": "Inherited Wounds",
+    "prompt": "Mark Wolynn says some of our deepest fears didn't start with us. What's an anxiety or reaction you carry that might actually belong to a parent or grandparent?",
+    "followups": [
+      "Whose voice do you hear in your head when you're hardest on yourself?",
+      "What painful family story keeps echoing across the generations?"
+    ],
+    "spark": "In 'It Didn't Start with You,' Mark Wolynn writes that inherited family trauma can shape our anxieties, depressions, and fears long before we're old enough to name them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Transgenerational trauma",
+        "url": "https://en.wikipedia.org/wiki/Transgenerational_trauma"
+      },
+      {
+        "type": "video",
+        "label": "Mark Wolynn on inherited trauma",
+        "url": "https://www.youtube.com/results?search_query=Mark+Wolynn+inherited+family+trauma"
+      }
+    ]
+  },
+  {
+    "id": "family-005",
+    "category": "Family & Roots",
+    "title": "Emotionally Immature Parents",
+    "prompt": "Lindsay Gibson describes parents who are physically present but emotionally unavailable. Did you ever feel emotionally lonely inside your own family, even with people right there?",
+    "followups": [
+      "How did you learn to get attention or comfort when direct asking didn't work?",
+      "In what ways do you still brace for disappointment from people you love?"
+    ],
+    "spark": "Lindsay Gibson writes that children of emotionally immature parents often become either 'internalizers' who over-function or 'externalizers' who act out.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "article",
+        "label": "Emotionally immature parents",
+        "url": "https://news.google.com/search?q=emotionally+immature+parents+adult+children"
+      },
+      {
+        "type": "podcast",
+        "label": "Emotional immaturity in parents",
+        "url": "https://www.google.com/search?q=adult+children+emotionally+immature+parents+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-006",
+    "category": "Family & Roots",
+    "title": "Siblings, Rivals, Allies",
+    "prompt": "Tell me about your siblings — or the sibling-shaped hole if you had none. How did those early alliances and rivalries shape who you became?",
+    "followups": [
+      "What role did you play among your siblings: the responsible one, the rebel, the peacemaker?",
+      "Is there a sibling relationship you wish were different today?"
+    ],
+    "spark": "Studies of birth order and sibling dynamics suggest our brothers and sisters are among the longest relationships most of us will ever have.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Sibling Effect — Jeffrey Kluger",
+        "url": "https://www.goodreads.com/search?q=The+Sibling+Effect+Jeffrey+Kluger"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Sibling",
+        "url": "https://en.wikipedia.org/wiki/Sibling"
+      },
+      {
+        "type": "podcast",
+        "label": "Sibling relationships in adulthood",
+        "url": "https://www.google.com/search?q=adult+sibling+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-007",
+    "category": "Family & Roots",
+    "title": "The Family Role You Played",
+    "prompt": "Every family assigns roles — the hero, the scapegoat, the caretaker, the clown. Which role did you get cast in, and are you still playing it?",
+    "followups": [
+      "What happened when you tried to step out of that role?",
+      "Which role do you slip back into the moment you walk into your parents' house?"
+    ],
+    "spark": "In 'The Family Crucible,' therapists Napier and Whitaker describe how families unconsciously assign one member to carry the family's pain — often a child labeled the 'problem.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Family therapy",
+        "url": "https://en.wikipedia.org/wiki/Family_therapy"
+      },
+      {
+        "type": "article",
+        "label": "Family roles and the scapegoat",
+        "url": "https://news.google.com/search?q=family+scapegoat+role+psychology"
+      }
+    ]
+  },
+  {
+    "id": "family-008",
+    "category": "Family & Roots",
+    "title": "Meeting the In-Laws",
+    "prompt": "What did you feel the first time you were absorbed into each other's families — welcomed, judged, confused, or all three at once?",
+    "followups": [
+      "What unspoken family rules did you have to decode as an outsider?",
+      "Whose approval in the other's family matters most to you, and why?"
+    ],
+    "spark": "Anthropologists note that nearly every culture has rituals for integrating in-laws, because merging two family systems is one of the oldest human negotiations.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The In-Law Relationship — Deborah Merrill",
+        "url": "https://www.goodreads.com/search?q=The+In-Law+Relationship+Deborah+Merrill"
+      },
+      {
+        "type": "podcast",
+        "label": "Navigating in-laws as a couple",
+        "url": "https://www.google.com/search?q=dealing+with+in-laws+couples+podcast"
+      },
+      {
+        "type": "article",
+        "label": "The in-law challenge",
+        "url": "https://news.google.com/search?q=in+laws+marriage+boundaries+research"
+      }
+    ]
+  },
+  {
+    "id": "family-009",
+    "category": "Family & Roots",
+    "title": "Holidays and Whose House",
+    "prompt": "Holidays force a quiet negotiation: whose family, whose traditions, whose expectations win? How do we want to handle that without either of us feeling erased?",
+    "followups": [
+      "Which holiday tradition from your family is non-negotiable for you?",
+      "When has a holiday visit left you feeling more drained than filled?"
+    ],
+    "spark": "Surveys of couples routinely rank holiday logistics with extended family among the most common recurring sources of conflict.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Holiday stress and family expectations",
+        "url": "https://news.google.com/search?q=holiday+family+conflict+couples"
+      },
+      {
+        "type": "podcast",
+        "label": "Splitting holidays between families",
+        "url": "https://www.google.com/search?q=how+couples+split+holidays+families+podcast"
+      },
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      }
+    ]
+  },
+  {
+    "id": "family-010",
+    "category": "Family & Roots",
+    "title": "The Traditions Worth Keeping",
+    "prompt": "Of all the traditions your family had — big holidays or tiny weekly rituals — which ones do you want to carry forward and make ours?",
+    "followups": [
+      "What small ritual meant more to you than the grand celebrations?",
+      "What brand-new tradition could we invent that belongs only to us?"
+    ],
+    "spark": "Researchers who study family rituals find that consistent, meaningful traditions are strong predictors of children's sense of identity and belonging.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Secrets of Happy Families — Bruce Feiler",
+        "url": "https://www.goodreads.com/search?q=The+Secrets+of+Happy+Families+Bruce+Feiler"
+      },
+      {
+        "type": "instagram",
+        "label": "Family traditions",
+        "url": "https://www.instagram.com/explore/tags/familytraditions/"
+      },
+      {
+        "type": "podcast",
+        "label": "Why family rituals matter",
+        "url": "https://www.google.com/search?q=family+rituals+identity+research+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-011",
+    "category": "Family & Roots",
+    "title": "Roots and Heritage",
+    "prompt": "How connected do you feel to where your family came from — the country, language, food, or faith of your ancestors? Is that a source of pride, distance, or something more complicated?",
+    "followups": [
+      "What part of your cultural heritage do you most want to pass on?",
+      "Is there a part of your roots you've felt pressure to hide or downplay?"
+    ],
+    "spark": "The genealogy boom and rise of DNA testing reflect a deep human hunger to know where — and whom — we come from.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Genealogy",
+        "url": "https://en.wikipedia.org/wiki/Genealogy"
+      },
+      {
+        "type": "article",
+        "label": "Reconnecting with cultural heritage",
+        "url": "https://news.google.com/search?q=reconnecting+cultural+heritage+identity"
+      },
+      {
+        "type": "podcast",
+        "label": "Ancestry and identity",
+        "url": "https://www.google.com/search?q=ancestry+heritage+belonging+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-012",
+    "category": "Family & Roots",
+    "title": "To Have Children, Or Not",
+    "prompt": "Where are each of us, honestly, on the question of having children — and how much of that answer comes from desire versus fear, expectation, or timing?",
+    "followups": [
+      "What's the story you tell yourself about the kind of parent you'd be?",
+      "If we couldn't have biological children, how would you feel about the alternatives?"
+    ],
+    "spark": "Demographers note that for the first time in history, large numbers of adults are choosing childlessness openly and by design, not by circumstance.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Baby Decision — Merle Bombardieri",
+        "url": "https://www.goodreads.com/search?q=The+Baby+Decision+Merle+Bombardieri"
+      },
+      {
+        "type": "podcast",
+        "label": "Deciding whether to have kids",
+        "url": "https://www.google.com/search?q=deciding+whether+to+have+children+couples+podcast"
+      },
+      {
+        "type": "article",
+        "label": "The choice to have children",
+        "url": "https://news.google.com/search?q=choosing+to+have+children+or+not"
+      }
+    ]
+  },
+  {
+    "id": "family-013",
+    "category": "Family & Roots",
+    "title": "The Parent You Want To Be",
+    "prompt": "Picture yourself as a parent on a hard day — the kid is melting down, you're exhausted. Who do you become in that moment, and who do you want to be instead?",
+    "followups": [
+      "Whose parenting instincts do you feel rising up in you — and do you trust them?",
+      "What would you need from me to be the parent you hope to be?"
+    ],
+    "spark": "Attachment researchers find that the single best predictor of a child's security isn't perfect parenting, but a parent who has made sense of their own childhood.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Parenting from the Inside Out — Daniel Siegel Mary Hartzell",
+        "url": "https://www.goodreads.com/search?q=Parenting+from+the+Inside+Out+Daniel+Siegel+Mary+Hartzell"
+      },
+      {
+        "type": "person",
+        "label": "Daniel J. Siegel",
+        "url": "https://en.wikipedia.org/wiki/Daniel_J._Siegel"
+      },
+      {
+        "type": "podcast",
+        "label": "How your childhood shapes your parenting",
+        "url": "https://www.google.com/search?q=childhood+shapes+your+parenting+attachment+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-014",
+    "category": "Family & Roots",
+    "title": "Breaking the Cycle",
+    "prompt": "What generational pattern — around anger, silence, addiction, control, or love — do you feel personally responsible for ending with you?",
+    "followups": [
+      "What has it cost you to try to break that pattern?",
+      "How would you know you'd truly succeeded in ending it?"
+    ],
+    "spark": "Mark Wolynn calls the conscious ending of an inherited pattern the moment a person becomes a 'cycle breaker' for every generation that follows.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Intergenerational trauma",
+        "url": "https://en.wikipedia.org/wiki/Intergenerational_trauma"
+      },
+      {
+        "type": "article",
+        "label": "Being the cycle breaker in your family",
+        "url": "https://news.google.com/search?q=breaking+generational+trauma+cycle"
+      }
+    ]
+  },
+  {
+    "id": "family-015",
+    "category": "Family & Roots",
+    "title": "Family Secrets",
+    "prompt": "Every family has things that are known but never spoken. What secret or unspoken truth shaped your family's silence, and what did that silence teach you?",
+    "followups": [
+      "Who guarded that secret, and what were they protecting?",
+      "What's something you've never fully told your own family?"
+    ],
+    "spark": "Family systems research suggests that secrets don't disappear — the emotional weight of what's unspoken often gets carried by the next generation.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "book",
+        "label": "The Secret Life of Families — Evan Imber-Black",
+        "url": "https://www.goodreads.com/search?q=The+Secret+Life+of+Families+Evan+Imber-Black"
+      },
+      {
+        "type": "podcast",
+        "label": "Family secrets and their impact",
+        "url": "https://www.google.com/search?q=family+secrets+psychology+impact+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-016",
+    "category": "Family & Roots",
+    "title": "The Way We Fought",
+    "prompt": "How did conflict work in the home you grew up in — slammed doors, icy silence, loud storms that blew over, or problems that were never named at all?",
+    "followups": [
+      "What did you decide, as a kid, that conflict 'means' about a relationship?",
+      "How is our way of fighting different from what you grew up with?"
+    ],
+    "spark": "John Gottman's research shows that couples don't need to avoid conflict — they need to repair well after it, a skill most of us either learned or missed at home.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "book",
+        "label": "The Seven Principles for Making Marriage Work — John Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "podcast",
+        "label": "How your family taught you to fight",
+        "url": "https://www.google.com/search?q=family+of+origin+conflict+style+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-017",
+    "category": "Family & Roots",
+    "title": "Grandparents' Shadows",
+    "prompt": "Tell me about a grandparent who shaped your family, even if you never met them. What of them still lives in you?",
+    "followups": [
+      "What did your parents inherit from them — for better or worse?",
+      "What would you want to ask that grandparent if you had one hour?"
+    ],
+    "spark": "Mark Wolynn traces how the fears and losses of grandparents can echo forward, showing up as unexplained anxieties in grandchildren who never knew them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Grandparent",
+        "url": "https://en.wikipedia.org/wiki/Grandparent"
+      },
+      {
+        "type": "article",
+        "label": "The legacy of grandparents",
+        "url": "https://news.google.com/search?q=grandparents+legacy+family+identity"
+      }
+    ]
+  },
+  {
+    "id": "family-018",
+    "category": "Family & Roots",
+    "title": "Boundaries With Relatives",
+    "prompt": "Where do we need clearer boundaries with our families — and what makes drawing them feel so much like betrayal?",
+    "followups": [
+      "Which relative tests your limits most, and how do you usually respond?",
+      "What would a loving, firm boundary sound like in your own voice?"
+    ],
+    "spark": "Therapist Nedra Tawwab argues that boundaries aren't walls against family — they're the conditions that make a real relationship possible.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Nedra Glover Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries,+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "podcast",
+        "label": "Setting boundaries with family",
+        "url": "https://www.google.com/search?q=setting+boundaries+with+family+members+podcast"
+      },
+      {
+        "type": "instagram",
+        "label": "Boundaries",
+        "url": "https://www.instagram.com/explore/tags/boundaries/"
+      }
+    ]
+  },
+  {
+    "id": "family-019",
+    "category": "Family & Roots",
+    "title": "The Peacemaker's Burden",
+    "prompt": "Were you ever the one who kept the family calm — reading moods, smoothing tension, managing everyone's feelings? What did that job do to you?",
+    "followups": [
+      "How young were you when you started managing the adults' emotions?",
+      "Do you still feel responsible for keeping everyone around you okay?"
+    ],
+    "spark": "Lindsay Gibson notes that children who become emotional caretakers often grow into adults who struggle to know what they themselves actually need.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Parentification",
+        "url": "https://en.wikipedia.org/wiki/Parentification"
+      },
+      {
+        "type": "podcast",
+        "label": "The parentified child",
+        "url": "https://www.google.com/search?q=parentified+child+healing+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-020",
+    "category": "Family & Roots",
+    "title": "Money and Family",
+    "prompt": "What did your family teach you about money — through what they said, and more powerfully through what they did?",
+    "followups": [
+      "Was money a source of security, shame, control, or fear in your home?",
+      "How do those early money lessons show up in how we handle finances now?"
+    ],
+    "spark": "Financial therapists find that most of our money beliefs are locked in by around age seven, absorbed silently from how our family lived.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Family money scripts",
+        "url": "https://news.google.com/search?q=money+scripts+family+childhood+beliefs"
+      },
+      {
+        "type": "podcast",
+        "label": "How family shapes your money mindset",
+        "url": "https://www.google.com/search?q=family+money+beliefs+psychology+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-021",
+    "category": "Family & Roots",
+    "title": "The Black Sheep",
+    "prompt": "Was there a black sheep in your family — someone cast out, whispered about, or quietly disowned? What was their real crime?",
+    "followups": [
+      "Did you ever fear becoming the black sheep yourself?",
+      "Looking back, do you see that person differently now than your family did?"
+    ],
+    "spark": "Family therapists say the 'black sheep' is often the member most willing to tell the truth the rest of the family has agreed not to see.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "article",
+        "label": "The family scapegoat",
+        "url": "https://news.google.com/search?q=family+black+sheep+scapegoat+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Being the black sheep",
+        "url": "https://www.google.com/search?q=black+sheep+of+the+family+healing+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-022",
+    "category": "Family & Roots",
+    "title": "Chosen Family",
+    "prompt": "Beyond blood, who has become family to you by choice — the people who showed up when it counted? What makes them family?",
+    "followups": [
+      "What did chosen family give you that your birth family couldn't?",
+      "How do we keep building our own circle of chosen family together?"
+    ],
+    "spark": "The concept of 'chosen family' emerged powerfully in communities where people were rejected by their families of origin and built belonging on their own terms.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Family of choice",
+        "url": "https://en.wikipedia.org/wiki/Family_of_choice"
+      },
+      {
+        "type": "instagram",
+        "label": "Chosen family",
+        "url": "https://www.instagram.com/explore/tags/chosenfamily/"
+      },
+      {
+        "type": "podcast",
+        "label": "The power of chosen family",
+        "url": "https://www.google.com/search?q=chosen+family+belonging+community+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-023",
+    "category": "Family & Roots",
+    "title": "Your Mother's Story",
+    "prompt": "Tell me your mother's story as a whole person — not just as your mom, but as a woman with her own dreams, disappointments, and inner life.",
+    "followups": [
+      "What did she give up, and did she ever seem to grieve it?",
+      "What do you understand about her now that you couldn't as a child?"
+    ],
+    "spark": "Mark Wolynn suggests that understanding a parent's own unhealed history is often the key that unlocks our own patterns.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "article",
+        "label": "Seeing your mother as a person",
+        "url": "https://news.google.com/search?q=understanding+your+mother+as+a+person+adult"
+      },
+      {
+        "type": "podcast",
+        "label": "Mothers and daughters, mothers and sons",
+        "url": "https://www.google.com/search?q=understanding+your+mother+adulthood+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-024",
+    "category": "Family & Roots",
+    "title": "Your Father's Story",
+    "prompt": "Who was your father before he was your father? What shaped him, what did he carry silently, and how did that reach you?",
+    "followups": [
+      "What did he teach you about being a man or a partner — by example, not words?",
+      "Is there something you're still waiting to hear him say?"
+    ],
+    "spark": "Researchers on 'father hunger' describe the lasting ache many adults feel from a father who was distant, absent, or emotionally unreachable.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Iron John — Robert Bly",
+        "url": "https://www.goodreads.com/search?q=Iron+John+Robert+Bly"
+      },
+      {
+        "type": "article",
+        "label": "The absent father wound",
+        "url": "https://news.google.com/search?q=father+wound+emotional+distance+adults"
+      },
+      {
+        "type": "podcast",
+        "label": "Fathers and their children",
+        "url": "https://www.google.com/search?q=father+child+relationship+emotional+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-025",
+    "category": "Family & Roots",
+    "title": "The Apology You're Owed",
+    "prompt": "Is there an apology you're still quietly waiting for from someone in your family? What would it mean to finally receive it — or to let go of needing it?",
+    "followups": [
+      "What would you need to hear to feel truly seen about that wound?",
+      "Could you find peace even if the apology never comes?"
+    ],
+    "spark": "Lindsay Gibson observes that emotionally immature parents rarely offer the acknowledgment we crave, which is why healing often means grieving the apology that won't arrive.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "podcast",
+        "label": "The apology that never comes",
+        "url": "https://www.google.com/search?q=grieving+apology+you+will+never+get+parents+podcast"
+      },
+      {
+        "type": "article",
+        "label": "Making peace without an apology",
+        "url": "https://news.google.com/search?q=healing+without+an+apology+from+parents"
+      }
+    ]
+  },
+  {
+    "id": "family-026",
+    "category": "Family & Roots",
+    "title": "Discipline and Consequences",
+    "prompt": "How were you disciplined as a child, and what did it teach you about power, fear, and love? What would you keep or throw out for our own kids?",
+    "followups": [
+      "Where's the line for you between discipline and harm?",
+      "How do you want a child to feel after being corrected by us?"
+    ],
+    "spark": "Decades of research now link harsh physical discipline to worse outcomes, shifting expert consensus toward connection-based approaches to guiding children.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "No-Drama Discipline — Daniel Siegel Tina Payne Bryson",
+        "url": "https://www.goodreads.com/search?q=No-Drama+Discipline+Daniel+Siegel+Tina+Payne+Bryson"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Child discipline",
+        "url": "https://en.wikipedia.org/wiki/Child_discipline"
+      },
+      {
+        "type": "podcast",
+        "label": "Discipline without fear",
+        "url": "https://www.google.com/search?q=gentle+discipline+vs+punishment+research+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-027",
+    "category": "Family & Roots",
+    "title": "The Family Table",
+    "prompt": "What happened at the dinner table in your childhood — was it warm and loud, tense and quiet, or did the family even eat together at all?",
+    "followups": [
+      "What conversations were allowed at the table, and which were forbidden?",
+      "What do we want mealtimes to feel like in our own home?"
+    ],
+    "spark": "Studies consistently link regular family meals to better emotional well-being in children — the ritual matters as much as the food.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Secrets of Happy Families — Bruce Feiler",
+        "url": "https://www.goodreads.com/search?q=The+Secrets+of+Happy+Families+Bruce+Feiler"
+      },
+      {
+        "type": "article",
+        "label": "The power of family dinners",
+        "url": "https://news.google.com/search?q=family+dinner+benefits+research"
+      },
+      {
+        "type": "instagram",
+        "label": "Family dinner",
+        "url": "https://www.instagram.com/explore/tags/familydinner/"
+      }
+    ]
+  },
+  {
+    "id": "family-028",
+    "category": "Family & Roots",
+    "title": "When Home Wasn't Safe",
+    "prompt": "Was there a time home felt unsafe — physically or emotionally? You can share as much or as little as feels right; I want to understand what you carried.",
+    "followups": [
+      "Where did you go, inside yourself, when things got hard at home?",
+      "How does that history shape what safety means to you now, with me?"
+    ],
+    "spark": "Trauma researcher Bessel van der Kolk writes that the body keeps the score of early unsafety long after the mind tries to move on.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "person",
+        "label": "Bessel van der Kolk",
+        "url": "https://en.wikipedia.org/wiki/Bessel_van_der_Kolk"
+      },
+      {
+        "type": "podcast",
+        "label": "Healing from an unsafe childhood",
+        "url": "https://www.google.com/search?q=healing+unsafe+childhood+adults+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-029",
+    "category": "Family & Roots",
+    "title": "The Golden Child",
+    "prompt": "Was anyone in your family the favorite — the golden child who could do no wrong? How did that shape the ones who weren't?",
+    "followups": [
+      "If it was you, what pressure came with being the favorite?",
+      "How does favoritism from childhood still echo among your siblings today?"
+    ],
+    "spark": "Research on parental favoritism finds that even perceived favoritism — whether or not it was 'real' — leaves lasting marks on adult siblings.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Parental favoritism effects",
+        "url": "https://news.google.com/search?q=parental+favoritism+siblings+adult+effects"
+      },
+      {
+        "type": "podcast",
+        "label": "The golden child and the scapegoat",
+        "url": "https://www.google.com/search?q=golden+child+scapegoat+family+roles+podcast"
+      },
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      }
+    ]
+  },
+  {
+    "id": "family-030",
+    "category": "Family & Roots",
+    "title": "Faith, Doubt, and Family",
+    "prompt": "What role did religion or spirituality play in your upbringing, and how do you feel about that inheritance now — embraced, rejected, or renegotiated?",
+    "followups": [
+      "What did faith give your family, and what did it cost?",
+      "How do we want to handle belief and meaning if we raise children?"
+    ],
+    "spark": "Sociologists find that how families transmit — or lose — religious belief across generations is one of the strongest predictors of a child's future worldview.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Religious upbringing",
+        "url": "https://en.wikipedia.org/wiki/Religious_education"
+      },
+      {
+        "type": "article",
+        "label": "Leaving or keeping your family's faith",
+        "url": "https://news.google.com/search?q=leaving+family+religion+adults"
+      },
+      {
+        "type": "podcast",
+        "label": "Faith across generations",
+        "url": "https://www.google.com/search?q=passing+faith+to+children+family+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-031",
+    "category": "Family & Roots",
+    "title": "The Move That Changed Everything",
+    "prompt": "Was there a move, migration, or upheaval that reshaped your family? How did leaving one place for another mark the people you come from?",
+    "followups": [
+      "What was gained and what was quietly lost in that change?",
+      "How does that history of movement or roots live in you now?"
+    ],
+    "spark": "Immigration researchers describe how the sacrifices of one generation often become the invisible expectations carried by the next.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Immigrant generations",
+        "url": "https://en.wikipedia.org/wiki/Immigrant_generations"
+      },
+      {
+        "type": "article",
+        "label": "Children of immigrants and family expectations",
+        "url": "https://news.google.com/search?q=children+of+immigrants+family+sacrifice+expectations"
+      },
+      {
+        "type": "podcast",
+        "label": "Migration and family identity",
+        "url": "https://www.google.com/search?q=immigration+family+identity+generations+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-032",
+    "category": "Family & Roots",
+    "title": "Enmeshment vs Independence",
+    "prompt": "How close is too close in a family? Where's the line for each of us between healthy closeness and losing yourself inside your family's needs?",
+    "followups": [
+      "Do you ever feel guilty for wanting space from your family?",
+      "How did your family respond when you tried to become your own separate person?"
+    ],
+    "spark": "Murray Bowen called the capacity to stay connected to family while remaining your own person 'differentiation of self' — the quiet work of a lifetime.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Murray Bowen",
+        "url": "https://en.wikipedia.org/wiki/Murray_Bowen"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Differentiation of self",
+        "url": "https://en.wikipedia.org/wiki/Differentiation_of_self"
+      },
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      }
+    ]
+  },
+  {
+    "id": "family-033",
+    "category": "Family & Roots",
+    "title": "Naming a Child",
+    "prompt": "If we named a child together, what would we want that name to carry — a heritage, an ancestor, a fresh start, a sound we simply love?",
+    "followups": [
+      "Is there a family name you'd feel pressure to use, and how do you feel about that?",
+      "What name would you never choose, because of who wore it before?"
+    ],
+    "spark": "Across cultures, naming a child after an ancestor is one of the oldest ways families reach a hand from the past into the future.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Naming ceremony",
+        "url": "https://en.wikipedia.org/wiki/Naming_ceremony"
+      },
+      {
+        "type": "article",
+        "label": "How couples choose baby names",
+        "url": "https://news.google.com/search?q=how+couples+choose+baby+names+family"
+      },
+      {
+        "type": "podcast",
+        "label": "The meaning behind names",
+        "url": "https://www.google.com/search?q=baby+name+meaning+family+heritage+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-034",
+    "category": "Family & Roots",
+    "title": "The Comparison Trap",
+    "prompt": "Were you ever measured against a sibling, cousin, or the neighbor's kid? How did that comparison shape your sense of being enough?",
+    "followups": [
+      "Whose achievements were you quietly told to match?",
+      "Do you still compare yourself to that person today?"
+    ],
+    "spark": "Lindsay Gibson notes that emotionally immature parents often relate through comparison and performance rather than genuine emotional connection.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "article",
+        "label": "The damage of sibling comparison",
+        "url": "https://news.google.com/search?q=sibling+comparison+damage+self+worth"
+      },
+      {
+        "type": "podcast",
+        "label": "Growing up compared",
+        "url": "https://www.google.com/search?q=childhood+comparison+self+esteem+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-035",
+    "category": "Family & Roots",
+    "title": "When Family Cuts Off",
+    "prompt": "Have you — or anyone in your family — ever gone no-contact or nearly so? What do you believe about when cutting off family is necessary versus a wound?",
+    "followups": [
+      "What would have to happen for you to walk away from a family member?",
+      "Is there a rupture in your family you secretly wish could be repaired?"
+    ],
+    "spark": "Sociologist Karl Pillemer found that roughly one in four Americans is estranged from a relative — a far more common experience than most families admit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fault Lines — Karl Pillemer",
+        "url": "https://www.goodreads.com/search?q=Fault+Lines+Karl+Pillemer"
+      },
+      {
+        "type": "person",
+        "label": "Karl Pillemer",
+        "url": "https://en.wikipedia.org/wiki/Karl_Pillemer"
+      },
+      {
+        "type": "podcast",
+        "label": "Family estrangement",
+        "url": "https://www.google.com/search?q=family+estrangement+no+contact+research+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-036",
+    "category": "Family & Roots",
+    "title": "What They Couldn't Give",
+    "prompt": "Every parent gives what they can. What is something yours simply weren't able to give you — and have you been able to forgive them for the limit?",
+    "followups": [
+      "What did they give that you only appreciated much later?",
+      "How do you make peace with loving people who also fell short?"
+    ],
+    "spark": "Lindsay Gibson writes that healing often begins when we stop expecting emotional maturity from parents who never had it to give.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "podcast",
+        "label": "Accepting your parents' limits",
+        "url": "https://www.google.com/search?q=accepting+parents+limitations+forgiveness+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-037",
+    "category": "Family & Roots",
+    "title": "Two Cultures, One Home",
+    "prompt": "If we come from different cultures, backgrounds, or traditions, how do we honor both without one quietly dissolving into the other?",
+    "followups": [
+      "What tradition from your side do you most fear losing?",
+      "Where have our two backgrounds surprised you by fitting together?"
+    ],
+    "spark": "Studies of intercultural couples find that those who actively blend — rather than pick a 'winner' between — their traditions report the strongest sense of shared identity.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Intercultural Couples — Jill Bystydzienski",
+        "url": "https://www.goodreads.com/search?q=Intercultural+Couples+Jill+Bystydzienski"
+      },
+      {
+        "type": "article",
+        "label": "Blending two cultures in a family",
+        "url": "https://news.google.com/search?q=intercultural+couples+blending+traditions"
+      },
+      {
+        "type": "podcast",
+        "label": "Love across cultures",
+        "url": "https://www.google.com/search?q=intercultural+relationships+blending+families+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-038",
+    "category": "Family & Roots",
+    "title": "The Family Motto",
+    "prompt": "If your family had an unspoken motto — the rule everyone lived by without ever saying it — what would it be? 'Don't make a fuss'? 'We don't talk about that'? 'Blood is everything'?",
+    "followups": [
+      "How has that hidden rule helped or limited you as an adult?",
+      "What motto do you want our family to live by instead?"
+    ],
+    "spark": "Family systems theorists say every family runs on invisible rules — and naming them out loud is often the first step to choosing which ones to keep.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "article",
+        "label": "Unspoken family rules",
+        "url": "https://news.google.com/search?q=unspoken+family+rules+systems+theory"
+      }
+    ]
+  },
+  {
+    "id": "family-039",
+    "category": "Family & Roots",
+    "title": "The Weight of Expectations",
+    "prompt": "What did your family expect you to become — a profession, a role, a kind of person — and how much of your life has been spent meeting or resisting that expectation?",
+    "followups": [
+      "Whose dream were you living before you found your own?",
+      "What would disappoint your family most about the life you actually want?"
+    ],
+    "spark": "Psychologists describe how 'the family project' — the unspoken destiny assigned to a child — can quietly steer a whole life until it's made conscious.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "article",
+        "label": "Living up to family expectations",
+        "url": "https://news.google.com/search?q=family+expectations+career+life+pressure"
+      },
+      {
+        "type": "podcast",
+        "label": "Breaking free from family expectations",
+        "url": "https://www.google.com/search?q=family+expectations+identity+adults+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-040",
+    "category": "Family & Roots",
+    "title": "Caring for Aging Parents",
+    "prompt": "As our parents age, how do we want to handle caring for them — the time, the money, the emotional toll — especially with the ones who weren't easy to love?",
+    "followups": [
+      "What do you feel you owe your parents, and what do you not?",
+      "How do we protect our own relationship while showing up for them?"
+    ],
+    "spark": "The 'sandwich generation' — adults caring for both children and aging parents at once — is one of the fastest-growing and most quietly exhausting roles in modern life.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Sandwich generation",
+        "url": "https://en.wikipedia.org/wiki/Sandwich_generation"
+      },
+      {
+        "type": "article",
+        "label": "Caring for aging parents",
+        "url": "https://news.google.com/search?q=caring+for+aging+parents+caregiver+burden"
+      },
+      {
+        "type": "podcast",
+        "label": "The sandwich generation",
+        "url": "https://www.google.com/search?q=sandwich+generation+caregiving+parents+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-041",
+    "category": "Family & Roots",
+    "title": "The Stories They Told",
+    "prompt": "What family legend or story was told over and over at gatherings? What was that story secretly teaching everyone about who your family was?",
+    "followups": [
+      "Which family story do you now suspect was exaggerated or untrue?",
+      "What story do you want to be told about us someday?"
+    ],
+    "spark": "Narrative researchers find that the family stories we inherit — especially the 'we've been through hard things and survived' kind — build resilience in children.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Secrets of Happy Families — Bruce Feiler",
+        "url": "https://www.goodreads.com/search?q=The+Secrets+of+Happy+Families+Bruce+Feiler"
+      },
+      {
+        "type": "article",
+        "label": "Family stories and resilience",
+        "url": "https://news.google.com/search?q=family+stories+resilience+children+research"
+      },
+      {
+        "type": "podcast",
+        "label": "The narratives families pass down",
+        "url": "https://www.google.com/search?q=family+narrative+identity+storytelling+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-042",
+    "category": "Family & Roots",
+    "title": "Affection and Touch",
+    "prompt": "Was your family physically affectionate — hugs, hands held, easy warmth — or more reserved? How did that shape how you give and receive love now?",
+    "followups": [
+      "When did you last feel truly held by a family member?",
+      "What kind of physical affection do you wish you'd gotten more of?"
+    ],
+    "spark": "Research on touch shows that warm physical affection in childhood is linked to lower stress and greater emotional security throughout adulthood.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Childhood affection and adult attachment",
+        "url": "https://news.google.com/search?q=childhood+physical+affection+adult+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "The language of touch in families",
+        "url": "https://www.google.com/search?q=physical+affection+family+attachment+podcast"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      }
+    ]
+  },
+  {
+    "id": "family-043",
+    "category": "Family & Roots",
+    "title": "The Perfectionist's Origin",
+    "prompt": "If you're hard on yourself, where did that inner critic first learn its lines? Whose standards are you still trying to meet?",
+    "followups": [
+      "What happened in your family when you weren't perfect?",
+      "Could you imagine relating to yourself the way you'd relate to our child?"
+    ],
+    "spark": "Mark Wolynn describes how a harsh inner voice is often an inherited one — the internalized fear or criticism of a parent passed quietly down.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "book",
+        "label": "The Gifts of Imperfection — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=The+Gifts+of+Imperfection+Brené+Brown"
+      },
+      {
+        "type": "podcast",
+        "label": "Where perfectionism comes from",
+        "url": "https://www.google.com/search?q=perfectionism+origins+childhood+family+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-044",
+    "category": "Family & Roots",
+    "title": "Divorce and Its Echoes",
+    "prompt": "If your parents divorced — or should have — what did that teach you about commitment, staying, and leaving? If they stayed unhappily, what did that teach you?",
+    "followups": [
+      "What did you promise yourself about your own future relationships?",
+      "How does that history sit between us now?"
+    ],
+    "spark": "Longitudinal studies find it's not divorce itself but the level of conflict children witness that most shapes their future views on love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Unexpected Legacy of Divorce — Judith Wallerstein",
+        "url": "https://www.goodreads.com/search?q=The+Unexpected+Legacy+of+Divorce+Judith+Wallerstein"
+      },
+      {
+        "type": "article",
+        "label": "How parental divorce shapes children",
+        "url": "https://news.google.com/search?q=parental+divorce+effect+adult+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "Children of divorce grown up",
+        "url": "https://www.google.com/search?q=adult+children+of+divorce+commitment+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-045",
+    "category": "Family & Roots",
+    "title": "The Language of Home",
+    "prompt": "Was there a language, dialect, or way of speaking in your family that felt like home? What's lost or kept when that language fades or lives on?",
+    "followups": [
+      "Are there words that only make sense in your family's tongue?",
+      "Would you want a child of ours to speak that language too?"
+    ],
+    "spark": "Linguists note that when a family language is lost across a generation, it often takes with it jokes, endearments, and whole ways of seeing the world.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Heritage language",
+        "url": "https://en.wikipedia.org/wiki/Heritage_language"
+      },
+      {
+        "type": "article",
+        "label": "Keeping a heritage language alive",
+        "url": "https://news.google.com/search?q=heritage+language+family+generations"
+      },
+      {
+        "type": "podcast",
+        "label": "Language and belonging",
+        "url": "https://www.google.com/search?q=family+language+heritage+identity+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-046",
+    "category": "Family & Roots",
+    "title": "The Empty Chair",
+    "prompt": "Is there someone missing from your family — through death, distance, or estrangement — whose absence still shapes every gathering? Tell me about that empty chair.",
+    "followups": [
+      "How does your family talk, or not talk, about that person?",
+      "What would you want them to know if they could sit at our table?"
+    ],
+    "spark": "Grief therapists describe how the loss of a family member reorganizes the entire family system — an absence that keeps speaking long after the funeral.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It's OK That You're Not OK — Megan Devine",
+        "url": "https://www.goodreads.com/search?q=It's+OK+That+You're+Not+OK+Megan+Devine"
+      },
+      {
+        "type": "article",
+        "label": "Grief within families",
+        "url": "https://news.google.com/search?q=family+grief+loss+reorganization"
+      },
+      {
+        "type": "podcast",
+        "label": "The empty chair at the table",
+        "url": "https://www.google.com/search?q=family+grief+loss+holidays+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-047",
+    "category": "Family & Roots",
+    "title": "Gender Roles at Home",
+    "prompt": "Who did what in your childhood home — who earned, who cooked, who was expected to be strong or soft? How did that script get written into you?",
+    "followups": [
+      "What did your family teach you it means to be a man or a woman?",
+      "Which of those roles do you want to keep, flip, or throw out entirely?"
+    ],
+    "spark": "Sociologists find that the division of labor children witness at home strongly predicts the expectations they carry into their own partnerships.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Gender roles learned in childhood",
+        "url": "https://news.google.com/search?q=gender+roles+childhood+home+division+labor"
+      },
+      {
+        "type": "podcast",
+        "label": "Unlearning family gender roles",
+        "url": "https://www.google.com/search?q=unlearning+gender+roles+family+couples+podcast"
+      },
+      {
+        "type": "book",
+        "label": "Fair Play — Eve Rodsky",
+        "url": "https://www.goodreads.com/search?q=Fair+Play+Eve+Rodsky"
+      }
+    ]
+  },
+  {
+    "id": "family-048",
+    "category": "Family & Roots",
+    "title": "The Parent Who Left",
+    "prompt": "If a parent left — physically or by checking out emotionally — what did their absence teach you about your own worth and about being chosen?",
+    "followups": [
+      "What did you tell yourself about why they went?",
+      "How does that early lesson show up in how you trust me?"
+    ],
+    "spark": "Attachment researchers find that early experiences of abandonment can shape an adult's deepest fears about being left — often without them realizing the source.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      },
+      {
+        "type": "article",
+        "label": "The impact of an absent parent",
+        "url": "https://news.google.com/search?q=absent+parent+abandonment+adult+attachment"
+      },
+      {
+        "type": "podcast",
+        "label": "Healing an abandonment wound",
+        "url": "https://www.google.com/search?q=abandonment+wound+healing+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-049",
+    "category": "Family & Roots",
+    "title": "What We'll Never Do",
+    "prompt": "Let's each name one thing our parents did that we swear we'll never do — and then be honest about how hard that promise actually is to keep.",
+    "followups": [
+      "Have you ever caught yourself doing the exact thing you swore against?",
+      "What would help us hold each other to these promises with kindness?"
+    ],
+    "spark": "Psychologists note that the behaviors we most fiercely reject in our parents are often the ones most likely to resurface in us under stress — unless we stay awake to them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "podcast",
+        "label": "Becoming your parents",
+        "url": "https://www.google.com/search?q=becoming+your+parents+patterns+awareness+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-050",
+    "category": "Family & Roots",
+    "title": "The Overprotective Nest",
+    "prompt": "Were you sheltered, hovered over, or held tight? What did being protected — or over-protected — teach you about the world and your own capability?",
+    "followups": [
+      "What were you afraid of because your family was afraid of it?",
+      "How do we avoid passing our own fears onto a child?"
+    ],
+    "spark": "Child development researchers warn that over-protection can quietly communicate a message opposite to its intent: 'the world is dangerous and you can't handle it.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Anxious Generation — Jonathan Haidt",
+        "url": "https://www.goodreads.com/search?q=The+Anxious+Generation+Jonathan+Haidt"
+      },
+      {
+        "type": "article",
+        "label": "Overprotective parenting effects",
+        "url": "https://news.google.com/search?q=overprotective+parenting+anxiety+children"
+      },
+      {
+        "type": "podcast",
+        "label": "Raising capable, not fearful, kids",
+        "url": "https://www.google.com/search?q=overprotective+parenting+independence+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-051",
+    "category": "Family & Roots",
+    "title": "The Long Road Back",
+    "prompt": "Is there a broken family relationship you long to repair? What's the first small, honest step toward reconciliation — and what's holding you back?",
+    "followups": [
+      "What would you need to feel safe reaching out?",
+      "What's the difference, for you, between reconciling and simply reopening a wound?"
+    ],
+    "spark": "Karl Pillemer's research on estrangement finds that reconciliation is possible more often than people expect — but usually requires letting go of the demand for a full apology.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fault Lines — Karl Pillemer",
+        "url": "https://www.goodreads.com/search?q=Fault+Lines+Karl+Pillemer"
+      },
+      {
+        "type": "article",
+        "label": "Reconciling with estranged family",
+        "url": "https://news.google.com/search?q=reconciling+estranged+family+members"
+      },
+      {
+        "type": "podcast",
+        "label": "The path to family reconciliation",
+        "url": "https://www.google.com/search?q=family+reconciliation+estrangement+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-052",
+    "category": "Family & Roots",
+    "title": "The Family Business of Feelings",
+    "prompt": "In your family, which emotions were allowed and which were forbidden? Could you be angry, sad, needy, joyful — or did some feelings get you in trouble?",
+    "followups": [
+      "Which emotion do you still struggle to feel or show today?",
+      "What emotions do we want to make room for in our own home?"
+    ],
+    "spark": "Lindsay Gibson describes how emotionally immature families teach children to suppress feelings that make the adults uncomfortable, leaving them out of touch with their own inner lives.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "article",
+        "label": "Emotions allowed in families",
+        "url": "https://news.google.com/search?q=families+emotional+suppression+childhood"
+      },
+      {
+        "type": "podcast",
+        "label": "Learning to feel again",
+        "url": "https://www.google.com/search?q=emotional+suppression+childhood+healing+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-053",
+    "category": "Family & Roots",
+    "title": "Grandparenting Dreams",
+    "prompt": "What kind of grandparents would we want our parents to be — and what kind of grandparents do we imagine becoming ourselves one day?",
+    "followups": [
+      "Which of our parents would you trust most with a grandchild, and why?",
+      "What would you want a grandchild to remember about you?"
+    ],
+    "spark": "Research suggests warm grandparent relationships are linked to better emotional well-being in grandchildren — a second chance at family love.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The grandparent-grandchild bond",
+        "url": "https://news.google.com/search?q=grandparents+grandchildren+wellbeing+research"
+      },
+      {
+        "type": "podcast",
+        "label": "Becoming a grandparent",
+        "url": "https://www.google.com/search?q=grandparenting+relationships+family+podcast"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Grandparent",
+        "url": "https://en.wikipedia.org/wiki/Grandparent"
+      }
+    ]
+  },
+  {
+    "id": "family-054",
+    "category": "Family & Roots",
+    "title": "The Overworked Parent",
+    "prompt": "If a parent was always working — providing but rarely present — how do you weigh the love in their sacrifice against the ache of their absence?",
+    "followups": [
+      "Did you understand their reasons as a child, or only later?",
+      "How do we want to balance work and presence for our own family?"
+    ],
+    "spark": "Studies of adult children find that many struggle to hold two truths at once: gratitude for a parent's provision and grief for their absence.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Iron John — Robert Bly",
+        "url": "https://www.goodreads.com/search?q=Iron+John+Robert+Bly"
+      },
+      {
+        "type": "article",
+        "label": "The provider parent and emotional absence",
+        "url": "https://news.google.com/search?q=hardworking+parent+emotional+absence+children"
+      },
+      {
+        "type": "podcast",
+        "label": "Provision versus presence",
+        "url": "https://www.google.com/search?q=working+parents+presence+children+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-055",
+    "category": "Family & Roots",
+    "title": "Inherited Gifts",
+    "prompt": "Beyond the wounds, what did your family give you that you're genuinely grateful for — a talent, a value, a way of loving, a strength?",
+    "followups": [
+      "Whose gift are you carrying forward without even trying?",
+      "What's the best of your family that you hope lives on in our children?"
+    ],
+    "spark": "Mark Wolynn reminds us that we inherit resilience, love, and strength across generations too — not only pain.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "article",
+        "label": "The strengths we inherit from family",
+        "url": "https://news.google.com/search?q=positive+intergenerational+inheritance+strengths"
+      },
+      {
+        "type": "podcast",
+        "label": "The gifts our families give us",
+        "url": "https://www.google.com/search?q=family+strengths+gratitude+inheritance+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-056",
+    "category": "Family & Roots",
+    "title": "Only Child, Big Family",
+    "prompt": "Whether you grew up an only child or one of many, how did the size and shape of your family form your idea of what 'a family' even is?",
+    "followups": [
+      "What did you envy about families that looked different from yours?",
+      "What size and shape of family do we imagine for ourselves?"
+    ],
+    "spark": "Research has steadily dismantled old stereotypes about only children, finding them no more lonely or spoiled than children with siblings.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Only child myths and research",
+        "url": "https://news.google.com/search?q=only+child+stereotypes+research"
+      },
+      {
+        "type": "podcast",
+        "label": "Family size and identity",
+        "url": "https://www.google.com/search?q=family+size+only+child+siblings+podcast"
+      },
+      {
+        "type": "book",
+        "label": "The Sibling Effect — Jeffrey Kluger",
+        "url": "https://www.goodreads.com/search?q=The+Sibling+Effect+Jeffrey+Kluger"
+      }
+    ]
+  },
+  {
+    "id": "family-057",
+    "category": "Family & Roots",
+    "title": "The Family You Married Into",
+    "prompt": "When you look at each other's families, what do you admire, what worries you, and what do you quietly hope we'll do differently?",
+    "followups": [
+      "What have you learned about me by knowing my family?",
+      "What's one thing my family does that you'd love us to adopt?"
+    ],
+    "spark": "Bowen family systems theory holds that when two people marry, they don't just join each other — they merge two entire multigenerational emotional systems.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Murray Bowen",
+        "url": "https://en.wikipedia.org/wiki/Murray_Bowen"
+      },
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "podcast",
+        "label": "Marrying into a family",
+        "url": "https://www.google.com/search?q=marrying+into+a+family+systems+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-058",
+    "category": "Family & Roots",
+    "title": "Silence as Language",
+    "prompt": "In some families, silence says everything — the cold shoulder, the unspoken disappointment, the topics no one touches. What did silence communicate in yours?",
+    "followups": [
+      "How long could a silence last in your family before someone broke it?",
+      "How do we make sure silence doesn't become a weapon between us?"
+    ],
+    "spark": "Therapists describe the 'silent treatment' as a form of emotional control that many people absorb from their families and unknowingly repeat.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The silent treatment in families",
+        "url": "https://news.google.com/search?q=silent+treatment+family+emotional+control"
+      },
+      {
+        "type": "podcast",
+        "label": "When silence is punishment",
+        "url": "https://www.google.com/search?q=silent+treatment+relationships+family+podcast"
+      },
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      }
+    ]
+  },
+  {
+    "id": "family-059",
+    "category": "Family & Roots",
+    "title": "The Holidays That Hurt",
+    "prompt": "For many people the holidays carry as much grief as joy. What's the hardest part of the season for you, and how can I help carry it?",
+    "followups": [
+      "What are you secretly relieved to skip about the holidays?",
+      "What new holiday memory would you love for us to create?"
+    ],
+    "spark": "Mental health data consistently shows spikes in loneliness and stress around major holidays, when the gap between the ideal family and the real one feels widest.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Why holidays are hard",
+        "url": "https://news.google.com/search?q=holiday+grief+loneliness+family+expectations"
+      },
+      {
+        "type": "podcast",
+        "label": "Coping with hard holidays",
+        "url": "https://www.google.com/search?q=coping+difficult+holidays+family+grief+podcast"
+      },
+      {
+        "type": "book",
+        "label": "It's OK That You're Not OK — Megan Devine",
+        "url": "https://www.goodreads.com/search?q=It's+OK+That+You're+Not+OK+Megan+Devine"
+      }
+    ]
+  },
+  {
+    "id": "family-060",
+    "category": "Family & Roots",
+    "title": "What 'Family First' Really Means",
+    "prompt": "Some families preach 'family first' as loyalty — and sometimes as control. Where's the line for you between devotion to family and losing yourself to it?",
+    "followups": [
+      "When has family loyalty asked too much of you?",
+      "What does healthy loyalty to our own family look like?"
+    ],
+    "spark": "Family systems research distinguishes healthy loyalty from 'enmeshment,' where a person's individuality is sacrificed to keep the family fused together.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Enmeshment",
+        "url": "https://en.wikipedia.org/wiki/Enmeshment"
+      },
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "podcast",
+        "label": "Loyalty versus enmeshment",
+        "url": "https://www.google.com/search?q=family+loyalty+enmeshment+boundaries+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-061",
+    "category": "Family & Roots",
+    "title": "The Child You Were",
+    "prompt": "If you could sit down with yourself at seven years old, what would you want that child to know — and what does that child still need from you today?",
+    "followups": [
+      "What did that kid love that you've lost touch with?",
+      "How can I help you protect that younger part of you?"
+    ],
+    "spark": "Inner-child work, popularized by thinkers like John Bradshaw, holds that healing often means re-parenting the wounded child still living within the adult.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homecoming — John Bradshaw",
+        "url": "https://www.goodreads.com/search?q=Homecoming+John+Bradshaw"
+      },
+      {
+        "type": "person",
+        "label": "John Bradshaw (author)",
+        "url": "https://en.wikipedia.org/wiki/John_Bradshaw_(author)"
+      },
+      {
+        "type": "podcast",
+        "label": "Healing the inner child",
+        "url": "https://www.google.com/search?q=inner+child+healing+reparenting+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-062",
+    "category": "Family & Roots",
+    "title": "Adoption and Belonging",
+    "prompt": "Whether or not adoption is part of your story, how do you think about what makes someone truly family — blood, choice, love, or something else?",
+    "followups": [
+      "Would you ever consider adoption or fostering, and what draws or scares you?",
+      "What does 'belonging' in a family actually require, in your view?"
+    ],
+    "spark": "Adoption researchers emphasize that belonging in a family is built far more by daily love and commitment than by shared genetics.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Adoption",
+        "url": "https://en.wikipedia.org/wiki/Adoption"
+      },
+      {
+        "type": "article",
+        "label": "What makes a family",
+        "url": "https://news.google.com/search?q=adoption+belonging+what+makes+a+family"
+      },
+      {
+        "type": "podcast",
+        "label": "Adoption and belonging",
+        "url": "https://www.google.com/search?q=adoption+family+belonging+stories+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-063",
+    "category": "Family & Roots",
+    "title": "The Weight of Being the Eldest",
+    "prompt": "If you were the oldest, what responsibility got placed on your shoulders young? If you weren't, how did you see the eldest carry it?",
+    "followups": [
+      "When did childhood end for the oldest in your family?",
+      "How does that early responsibility show up in how you show up for others now?"
+    ],
+    "spark": "Studies of birth order suggest eldest children often internalize a caretaking, high-achieving role — sometimes at the cost of their own childhood.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Birth order",
+        "url": "https://en.wikipedia.org/wiki/Birth_order"
+      },
+      {
+        "type": "article",
+        "label": "The burden of the eldest child",
+        "url": "https://news.google.com/search?q=eldest+child+responsibility+caretaking"
+      },
+      {
+        "type": "podcast",
+        "label": "Oldest child syndrome",
+        "url": "https://www.google.com/search?q=eldest+child+role+responsibility+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-064",
+    "category": "Family & Roots",
+    "title": "Ghosts at the Wedding",
+    "prompt": "Imagine our wedding or a big family day: whose absence would you feel most, and whose presence would you most want to make proud?",
+    "followups": [
+      "What would that missing person have said to you on that day?",
+      "How do we honor the people who can't be there for our biggest moments?"
+    ],
+    "spark": "Family therapists use the phrase 'ghosts in the nursery' to describe how absent or lost family members quietly attend every major life event.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "article",
+        "label": "Honoring absent family at milestones",
+        "url": "https://news.google.com/search?q=honoring+deceased+family+members+weddings"
+      },
+      {
+        "type": "podcast",
+        "label": "The ones who can't be there",
+        "url": "https://www.google.com/search?q=remembering+loved+ones+milestones+family+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-065",
+    "category": "Family & Roots",
+    "title": "Money, Inheritance, and Fairness",
+    "prompt": "How does your family handle inheritance, gifts, and 'who gets what' — and what feelings of fairness, guilt, or resentment does that stir up?",
+    "followups": [
+      "Has money ever divided your family or tested a relationship?",
+      "How do we want to handle money and generosity across our own family?"
+    ],
+    "spark": "Estate researchers find that inheritance disputes are less about money than about love — who felt valued, and who felt overlooked.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Inheritance and family conflict",
+        "url": "https://news.google.com/search?q=inheritance+disputes+family+conflict+emotions"
+      },
+      {
+        "type": "podcast",
+        "label": "When inheritance divides families",
+        "url": "https://www.google.com/search?q=family+inheritance+conflict+fairness+podcast"
+      },
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      }
+    ]
+  },
+  {
+    "id": "family-066",
+    "category": "Family & Roots",
+    "title": "Raising Kids Differently",
+    "prompt": "If we raise children, on what parenting question do we most need to get on the same page — screens, discipline, faith, independence, or something else?",
+    "followups": [
+      "Where might our different upbringings put us at odds as parents?",
+      "How will we resolve it when we disagree in front of a child?"
+    ],
+    "spark": "Parenting researchers find that consistency between partners matters more to a child's security than which specific parenting philosophy the couple chooses.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "How to Talk So Kids Will Listen — Adele Faber Elaine Mazlish",
+        "url": "https://www.goodreads.com/search?q=How+to+Talk+So+Kids+Will+Listen+Adele+Faber+Elaine+Mazlish"
+      },
+      {
+        "type": "article",
+        "label": "Co-parenting on the same page",
+        "url": "https://news.google.com/search?q=coparenting+agreement+parenting+differences"
+      },
+      {
+        "type": "podcast",
+        "label": "United parenting front",
+        "url": "https://www.google.com/search?q=parents+disagree+parenting+styles+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-067",
+    "category": "Family & Roots",
+    "title": "The Comfort Foods of Home",
+    "prompt": "What food instantly transports you back to your family's kitchen? Tell me the dish, the person who made it, and the feeling it brings back.",
+    "followups": [
+      "Is there a recipe you'd be heartbroken to lose?",
+      "What dish should we learn to make together and pass down?"
+    ],
+    "spark": "Neuroscientists note that food and smell are wired directly to memory and emotion, which is why a family recipe can summon a whole childhood in one bite.",
+    "resources": [
+      {
+        "type": "instagram",
+        "label": "Family recipes",
+        "url": "https://www.instagram.com/explore/tags/familyrecipes/"
+      },
+      {
+        "type": "article",
+        "label": "Food memory and family",
+        "url": "https://news.google.com/search?q=comfort+food+family+memory+emotion"
+      },
+      {
+        "type": "podcast",
+        "label": "The recipes families pass down",
+        "url": "https://www.google.com/search?q=family+recipes+heritage+memory+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-068",
+    "category": "Family & Roots",
+    "title": "When Parents Disapprove",
+    "prompt": "Has a family member ever disapproved of a choice you made — a partner, a path, a belief? How did you hold your ground, or did you bend?",
+    "followups": [
+      "Whose approval is hardest for you to live without?",
+      "What would it take to fully choose your own life over their approval?"
+    ],
+    "spark": "Bowen's concept of differentiation describes the hard-won ability to stay close to your family while still making choices they may not approve of.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Murray Bowen",
+        "url": "https://en.wikipedia.org/wiki/Murray_Bowen"
+      },
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "podcast",
+        "label": "When your family disapproves",
+        "url": "https://www.google.com/search?q=family+disapproval+life+choices+differentiation+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-069",
+    "category": "Family & Roots",
+    "title": "The Family Illness",
+    "prompt": "Was there a chronic illness, addiction, or mental health struggle that shaped your family's life? How did everyone organize themselves around it?",
+    "followups": [
+      "What role did you play in managing or hiding it?",
+      "How does that history affect how you handle hard things now?"
+    ],
+    "spark": "Family therapists observe that a serious illness or addiction often becomes the axis the whole family silently rotates around, distorting everyone's role.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Alcoholics — Janet Woititz",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Alcoholics+Janet+Woititz"
+      },
+      {
+        "type": "article",
+        "label": "Growing up around addiction",
+        "url": "https://news.google.com/search?q=growing+up+family+addiction+roles"
+      },
+      {
+        "type": "podcast",
+        "label": "Families and chronic illness",
+        "url": "https://www.google.com/search?q=family+chronic+illness+roles+dynamics+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-070",
+    "category": "Family & Roots",
+    "title": "The Kind of Love You Learned",
+    "prompt": "What was your family's 'love language' — was love shown through food, money, sacrifice, criticism disguised as care, or spoken words? How does that shape what you expect from me?",
+    "followups": [
+      "When did you feel most loved by your family, and how was it shown?",
+      "What form of love did you crave but rarely receive?"
+    ],
+    "spark": "Gary Chapman's 'love languages' framework suggests we often give love the way our family gave it to us — which may not be the way our partner receives it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "person",
+        "label": "Gary Chapman",
+        "url": "https://en.wikipedia.org/wiki/Gary_Chapman"
+      },
+      {
+        "type": "podcast",
+        "label": "The love languages we inherit",
+        "url": "https://www.google.com/search?q=love+languages+family+upbringing+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-071",
+    "category": "Family & Roots",
+    "title": "Two Sets of Grandparents",
+    "prompt": "If we have children, how do we make space for both sides of the family without competition, jealousy, or one side quietly dominating?",
+    "followups": [
+      "Where do you already sense potential friction between our families?",
+      "How do we decide whose traditions a child grows up inside?"
+    ],
+    "spark": "Family researchers find that clear, fair expectations between a couple and both extended families are among the strongest protectors of a new family's peace.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Family Crucible — Augustus Napier Carl Whitaker",
+        "url": "https://www.goodreads.com/search?q=The+Family+Crucible+Augustus+Napier+Carl+Whitaker"
+      },
+      {
+        "type": "article",
+        "label": "Balancing two extended families",
+        "url": "https://news.google.com/search?q=balancing+both+sides+family+grandparents"
+      },
+      {
+        "type": "podcast",
+        "label": "Managing extended family as new parents",
+        "url": "https://www.google.com/search?q=extended+family+boundaries+new+parents+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-072",
+    "category": "Family & Roots",
+    "title": "The Person You Became to Survive",
+    "prompt": "Sometimes we build a personality to survive our family — the pleaser, the achiever, the invisible one, the funny one. Which survival self did you construct, and is it still running the show?",
+    "followups": [
+      "What did that survival self protect you from?",
+      "Who might you be if you no longer needed that armor?"
+    ],
+    "spark": "Lindsay Gibson describes the 'healing fantasy' and 'role-self' children build to cope — masks that can quietly govern adult life until we recognize them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "podcast",
+        "label": "The false self we build to survive",
+        "url": "https://www.google.com/search?q=survival+personality+childhood+coping+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-073",
+    "category": "Family & Roots",
+    "title": "Passing Down Values",
+    "prompt": "Setting aside traditions and religion, what core values do you most want to hand to the next generation — and how do you pass a value down without preaching it?",
+    "followups": [
+      "Which of your family's values do you fully embrace as your own?",
+      "How do children actually learn values — from what we say or what we do?"
+    ],
+    "spark": "Developmental researchers consistently find that children absorb values far more from what parents model than from what they explicitly teach.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Passing values to children",
+        "url": "https://news.google.com/search?q=teaching+values+children+modeling+research"
+      },
+      {
+        "type": "podcast",
+        "label": "How families transmit values",
+        "url": "https://www.google.com/search?q=transmitting+values+generations+parenting+podcast"
+      },
+      {
+        "type": "book",
+        "label": "The Road to Character — David Brooks",
+        "url": "https://www.goodreads.com/search?q=The+Road+to+Character+David+Brooks"
+      }
+    ]
+  },
+  {
+    "id": "family-074",
+    "category": "Family & Roots",
+    "title": "Homesick for a Place That Changed",
+    "prompt": "Is there a family home, town, or country you feel homesick for — even if it no longer exists as you remember it? What are you really missing?",
+    "followups": [
+      "What would you find if you went back today?",
+      "How do we make a new place feel like home together?"
+    ],
+    "spark": "Psychologists describe a particular grief for places that have changed beyond recognition — a homesickness not for a location but for a moment in time.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Homesickness for a changed home",
+        "url": "https://news.google.com/search?q=homesickness+nostalgia+changed+hometown"
+      },
+      {
+        "type": "podcast",
+        "label": "The places we can't go home to",
+        "url": "https://www.google.com/search?q=nostalgia+childhood+home+place+grief+podcast"
+      },
+      {
+        "type": "book",
+        "label": "The Poetics of Space — Gaston Bachelard",
+        "url": "https://www.goodreads.com/search?q=The+Poetics+of+Space+Gaston+Bachelard"
+      }
+    ]
+  },
+  {
+    "id": "family-075",
+    "category": "Family & Roots",
+    "title": "Forgiving Without Forgetting",
+    "prompt": "Is there someone in your family you'd like to forgive — not to excuse what happened, but to set yourself free? What makes forgiveness feel possible or impossible?",
+    "followups": [
+      "What would forgiveness cost you, and what might it give you?",
+      "Can you forgive someone and still keep a boundary with them?"
+    ],
+    "spark": "Researchers distinguish forgiveness from reconciliation: you can release resentment for your own peace without ever restoring the relationship.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Forgiving — Desmond Tutu Mpho Tutu",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Forgiving+Desmond+Tutu+Mpho+Tutu"
+      },
+      {
+        "type": "person",
+        "label": "Desmond Tutu",
+        "url": "https://en.wikipedia.org/wiki/Desmond_Tutu"
+      },
+      {
+        "type": "podcast",
+        "label": "Forgiveness and family",
+        "url": "https://www.google.com/search?q=forgiveness+family+without+reconciliation+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-076",
+    "category": "Family & Roots",
+    "title": "The Family Photo",
+    "prompt": "Picture one photograph that captures your family perfectly — the real family, not the posed one. What's happening in it, and what's happening just outside the frame?",
+    "followups": [
+      "Who's smiling in the picture but struggling behind it?",
+      "What photo would you want to represent the family we're building?"
+    ],
+    "spark": "Family therapists sometimes ask clients to 'read' old photographs, because a single image can reveal the roles, tensions, and love a family never spoke aloud.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      },
+      {
+        "type": "instagram",
+        "label": "Family photos",
+        "url": "https://www.instagram.com/explore/tags/familyphotos/"
+      },
+      {
+        "type": "article",
+        "label": "What family photos reveal",
+        "url": "https://news.google.com/search?q=reading+family+photographs+psychology"
+      }
+    ]
+  },
+  {
+    "id": "family-077",
+    "category": "Family & Roots",
+    "title": "Raising Kids in a Different World",
+    "prompt": "The world we'd raise children in looks nothing like the one that raised us. What worries you most, and what gives you hope, about parenting in this era?",
+    "followups": [
+      "What did your childhood have that you fear kids today are losing?",
+      "What tool or freedom do kids have now that you wish you'd had?"
+    ],
+    "spark": "Each generation of parents faces the paradox of preparing children for a future they themselves can't fully imagine.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Anxious Generation — Jonathan Haidt",
+        "url": "https://www.goodreads.com/search?q=The+Anxious+Generation+Jonathan+Haidt"
+      },
+      {
+        "type": "person",
+        "label": "Jonathan Haidt",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Haidt"
+      },
+      {
+        "type": "podcast",
+        "label": "Parenting in the modern world",
+        "url": "https://www.google.com/search?q=parenting+modern+world+technology+worries+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-078",
+    "category": "Family & Roots",
+    "title": "The Sacrifices They Made",
+    "prompt": "What did your parents or grandparents sacrifice so that your life could be easier? How do you carry that gift — as gratitude, as pressure, or as both?",
+    "followups": [
+      "Do you ever feel you owe them a certain kind of life?",
+      "How do you honor their sacrifice while still living for yourself?"
+    ],
+    "spark": "Children of immigrants and strivers often describe a 'debt of sacrifice' — the quiet weight of a life someone else gave up so theirs could exist.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The weight of parental sacrifice",
+        "url": "https://news.google.com/search?q=parental+sacrifice+guilt+gratitude+children"
+      },
+      {
+        "type": "podcast",
+        "label": "Carrying our parents' sacrifices",
+        "url": "https://www.google.com/search?q=parents+sacrifice+debt+children+immigrant+podcast"
+      },
+      {
+        "type": "book",
+        "label": "It Didn't Start with You — Mark Wolynn",
+        "url": "https://www.goodreads.com/search?q=It+Didn't+Start+with+You+Mark+Wolynn"
+      }
+    ]
+  },
+  {
+    "id": "family-079",
+    "category": "Family & Roots",
+    "title": "The Difficult Relative",
+    "prompt": "Every family has that one difficult relative. Who is yours, what makes them so hard, and how do we want to handle them together as a united front?",
+    "followups": [
+      "What do you think made them the way they are?",
+      "How much access do we want to give them to our life and any future kids?"
+    ],
+    "spark": "Boundary experts advise couples to agree privately, in advance, on how they'll handle a difficult relative — so neither partner is left defending alone in the moment.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Set Boundaries, Find Peace — Nedra Glover Tawwab",
+        "url": "https://www.goodreads.com/search?q=Set+Boundaries,+Find+Peace+Nedra+Glover+Tawwab"
+      },
+      {
+        "type": "article",
+        "label": "Dealing with toxic family members",
+        "url": "https://news.google.com/search?q=handling+difficult+toxic+family+member+couples"
+      },
+      {
+        "type": "podcast",
+        "label": "The difficult relative",
+        "url": "https://www.google.com/search?q=difficult+family+member+boundaries+podcast"
+      }
+    ]
+  },
+  {
+    "id": "family-080",
+    "category": "Family & Roots",
+    "title": "A Letter to Our Future Family",
+    "prompt": "If we wrote a letter to open on our family's tenth anniversary, what would we promise ourselves about the kind of family we're determined to build?",
+    "followups": [
+      "What's the one value we most want to be known for?",
+      "What would we most want to have avoided repeating from our pasts?"
+    ],
+    "spark": "Legacy researchers find that writing down family intentions and values makes couples far more likely to actually live by them over the years.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Secrets of Happy Families — Bruce Feiler",
+        "url": "https://www.goodreads.com/search?q=The+Secrets+of+Happy+Families+Bruce+Feiler"
+      },
+      {
+        "type": "article",
+        "label": "Writing a family mission statement",
+        "url": "https://news.google.com/search?q=family+mission+statement+values+couples"
+      },
+      {
+        "type": "podcast",
+        "label": "Designing your family on purpose",
+        "url": "https://www.google.com/search?q=intentional+family+values+couples+podcast"
+      }
+    ]
+  }
+]

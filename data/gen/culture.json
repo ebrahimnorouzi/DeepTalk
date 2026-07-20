@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "culture-001",
+    "category": "Culture & Taste",
+    "title": "The Song That Rewired You",
+    "prompt": "Tell me about a song that genuinely changed something in you — the first time you heard it, where you were, and what shifted afterward.",
+    "followups": [
+      "Do you still listen to it, or have you outgrown it?",
+      "Would you want it played at a big moment in your life?",
+      "Is there a song you associate with me now?"
+    ],
+    "spark": "Rick Rubin writes that great art isn't about the artist at all — 'the audience finishes the work' with their own life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Creative Act — Rick Rubin",
+        "url": "https://www.goodreads.com/search?q=The+Creative+Act+Rick+Rubin"
+      },
+      {
+        "type": "video",
+        "label": "Songs that changed music",
+        "url": "https://www.youtube.com/results?search_query=songs+that+changed+music+history"
+      },
+      {
+        "type": "podcast",
+        "label": "Song Exploder",
+        "url": "https://www.google.com/search?q=Song+Exploder+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-002",
+    "category": "Culture & Taste",
+    "title": "A Film You Rewatch",
+    "prompt": "What's a movie you return to again and again, and what does it give you each time that you can't get anywhere else?",
+    "followups": [
+      "Has your reading of it changed as you've aged?",
+      "Would you show it to a child of ours someday?",
+      "What scene lives in your head rent-free?"
+    ],
+    "spark": "Roger Ebert called film 'a machine that generates empathy' — it lets us live briefly inside other lives.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Roger Ebert",
+        "url": "https://en.wikipedia.org/wiki/Roger_Ebert"
+      },
+      {
+        "type": "video",
+        "label": "Comfort films video essay",
+        "url": "https://www.youtube.com/results?search_query=comfort+films+why+we+rewatch+video+essay"
+      },
+      {
+        "type": "podcast",
+        "label": "The Rewatchables",
+        "url": "https://www.google.com/search?q=The+Rewatchables+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-003",
+    "category": "Culture & Taste",
+    "title": "The Book That Found You",
+    "prompt": "Is there a book that arrived at exactly the right moment in your life — as if it were written just for the person you were then?",
+    "followups": [
+      "What were you going through when you read it?",
+      "Have you ever pressed it into someone's hands?",
+      "What book do you wish I'd read?"
+    ],
+    "spark": "Franz Kafka wrote that 'a book must be the axe for the frozen sea inside us.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Franz Kafka",
+        "url": "https://en.wikipedia.org/wiki/Franz_Kafka"
+      },
+      {
+        "type": "book",
+        "label": "Find it on Goodreads",
+        "url": "https://www.goodreads.com/search?q=life+changing+novels+readers"
+      },
+      {
+        "type": "podcast",
+        "label": "Backlisted podcast",
+        "url": "https://www.google.com/search?q=Backlisted+books+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-004",
+    "category": "Culture & Taste",
+    "title": "Ways of Seeing",
+    "prompt": "John Berger said the way we see things is shaped by what we know and believe — so what do you think your taste secretly says about what you believe?",
+    "followups": [
+      "Where did your eye for beauty come from — family, place, rebellion?",
+      "What do you find beautiful that others might not?",
+      "Has your taste changed since we met?"
+    ],
+    "spark": "'We only see what we look at. To look is an act of choice.' — John Berger, Ways of Seeing.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Ways of Seeing — John Berger",
+        "url": "https://www.goodreads.com/search?q=Ways+of+Seeing+John+Berger"
+      },
+      {
+        "type": "video",
+        "label": "Ways of Seeing (BBC, 1972)",
+        "url": "https://www.youtube.com/results?search_query=Ways+of+Seeing+John+Berger+episode+1"
+      },
+      {
+        "type": "person",
+        "label": "John Berger",
+        "url": "https://en.wikipedia.org/wiki/John_Berger"
+      }
+    ]
+  },
+  {
+    "id": "culture-005",
+    "category": "Culture & Taste",
+    "title": "Your Guilty Pleasure",
+    "prompt": "What's a piece of culture you love that you'd feel a little sheepish admitting at a dinner party — and why do you actually love it?",
+    "followups": [
+      "Where did the guilt come from — who taught you it was 'lesser'?",
+      "Is there really such a thing as a guilty pleasure?",
+      "What's mine that you've noticed?"
+    ],
+    "spark": "Susan Sontag argued that 'camp' taste — loving the over-the-top and sincere-but-absurd — is its own form of sophistication.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Susan Sontag",
+        "url": "https://en.wikipedia.org/wiki/Susan_Sontag"
+      },
+      {
+        "type": "article",
+        "label": "In defense of guilty pleasures",
+        "url": "https://news.google.com/search?q=in+defense+of+guilty+pleasures+culture"
+      },
+      {
+        "type": "video",
+        "label": "Why we love 'bad' art",
+        "url": "https://www.youtube.com/results?search_query=why+we+love+guilty+pleasure+movies"
+      }
+    ]
+  },
+  {
+    "id": "culture-006",
+    "category": "Culture & Taste",
+    "title": "The Time Capsule",
+    "prompt": "If we buried a time capsule today with five cultural objects — a song, a film, a book, an image, one more — to be opened in fifty years, what goes in?",
+    "followups": [
+      "Which one is for us, and which is for whoever opens it?",
+      "What would you leave out on purpose?",
+      "What do you hope they'd think of us?"
+    ],
+    "spark": "The Voyager Golden Record carried Bach, Chuck Berry, and greetings in 55 languages into interstellar space in 1977.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Voyager Golden Record",
+        "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+      },
+      {
+        "type": "video",
+        "label": "What's on the Golden Record",
+        "url": "https://www.youtube.com/results?search_query=Voyager+Golden+Record+contents"
+      },
+      {
+        "type": "article",
+        "label": "Modern time capsules",
+        "url": "https://news.google.com/search?q=time+capsule+cultural+objects"
+      }
+    ]
+  },
+  {
+    "id": "culture-007",
+    "category": "Culture & Taste",
+    "title": "A Museum Room",
+    "prompt": "Imagine a single museum room dedicated to your whole life — what three objects or images would hang on its walls?",
+    "followups": [
+      "Would you include something you're not proud of?",
+      "What would the little plaque next to each one say?",
+      "Which of my objects would you want in the room next door?"
+    ],
+    "spark": "The Museum of Broken Relationships in Zagreb exhibits ordinary objects donated by strangers, each with the story of a lost love.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Museum of Broken Relationships",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Broken_Relationships"
+      },
+      {
+        "type": "video",
+        "label": "Inside the museum",
+        "url": "https://www.youtube.com/results?search_query=Museum+of+Broken+Relationships+Zagreb"
+      },
+      {
+        "type": "instagram",
+        "label": "#museum",
+        "url": "https://www.instagram.com/explore/tags/museum/"
+      }
+    ]
+  },
+  {
+    "id": "culture-008",
+    "category": "Culture & Taste",
+    "title": "The Meal You Remember",
+    "prompt": "Describe a meal you'll never forget — not necessarily the fanciest, but the one that's still vivid. What made it stay with you?",
+    "followups": [
+      "Was it the food, the people, or the moment?",
+      "Could you recreate it, or would that ruin it?",
+      "What meal do you want us to have someday?"
+    ],
+    "spark": "M.F.K. Fisher wrote that when we talk about hunger, 'we are really talking about love and warmth and the hunger for it.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "M.F.K. Fisher",
+        "url": "https://en.wikipedia.org/wiki/M._F._K._Fisher"
+      },
+      {
+        "type": "book",
+        "label": "The Gastronomical Me",
+        "url": "https://www.goodreads.com/search?q=The+Gastronomical+Me+MFK+Fisher"
+      },
+      {
+        "type": "podcast",
+        "label": "Food memory podcasts",
+        "url": "https://www.google.com/search?q=food+and+memory+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-009",
+    "category": "Culture & Taste",
+    "title": "Where Beauty Ambushes You",
+    "prompt": "Where do you most often get ambushed by beauty in ordinary life — a certain light, a sound, a moment you didn't plan for?",
+    "followups": [
+      "Do you stop for it, or let it pass?",
+      "Have you ever tried to capture it, and failed?",
+      "When did you last see me caught off guard by something beautiful?"
+    ],
+    "spark": "The Japanese concept of mono no aware names the tender sadness of noticing that beautiful things don't last.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Mono no aware",
+        "url": "https://en.wikipedia.org/wiki/Mono_no_aware"
+      },
+      {
+        "type": "video",
+        "label": "The beauty of ordinary moments",
+        "url": "https://www.youtube.com/results?search_query=finding+beauty+in+everyday+life+essay"
+      },
+      {
+        "type": "instagram",
+        "label": "#everydaybeauty",
+        "url": "https://www.instagram.com/explore/tags/everydaybeauty/"
+      }
+    ]
+  },
+  {
+    "id": "culture-010",
+    "category": "Culture & Taste",
+    "title": "The Artist You'd Meet",
+    "prompt": "If you could spend one afternoon with any artist, musician, or writer — living or dead — who would it be, and what would you actually want from the encounter?",
+    "followups": [
+      "Would you want to talk, or just watch them work?",
+      "What would you be afraid to ask?",
+      "Who would you bring me to meet?"
+    ],
+    "spark": "Patti Smith writes that meeting your heroes is dangerous — 'they are almost always disappointing, except when they're not.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Just Kids — Patti Smith",
+        "url": "https://www.goodreads.com/search?q=Just+Kids+Patti+Smith"
+      },
+      {
+        "type": "person",
+        "label": "Patti Smith",
+        "url": "https://en.wikipedia.org/wiki/Patti_Smith"
+      },
+      {
+        "type": "video",
+        "label": "Artists on their craft",
+        "url": "https://www.youtube.com/results?search_query=famous+artists+interview+on+creativity"
+      }
+    ]
+  },
+  {
+    "id": "culture-011",
+    "category": "Culture & Taste",
+    "title": "Your Creative Dream",
+    "prompt": "What's a creative thing you've always secretly wanted to make — a novel, an album, a garden, a film — even if you never have?",
+    "followups": [
+      "What's stopped you so far?",
+      "Do you need to be good at it for it to be worth doing?",
+      "How could I help you start?"
+    ],
+    "spark": "Rick Rubin: 'The best art divides the audience... If everyone likes it, you probably didn't push far enough.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Creative Act — Rick Rubin",
+        "url": "https://www.goodreads.com/search?q=The+Creative+Act+Rick+Rubin"
+      },
+      {
+        "type": "video",
+        "label": "Rick Rubin on creativity",
+        "url": "https://www.youtube.com/results?search_query=Rick+Rubin+The+Creative+Act+interview"
+      },
+      {
+        "type": "podcast",
+        "label": "Creativity podcasts",
+        "url": "https://www.google.com/search?q=creative+process+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-012",
+    "category": "Culture & Taste",
+    "title": "The Dinner Party of the Dead",
+    "prompt": "You can invite four people from history to dinner — artists, thinkers, troublemakers. Who's at the table, and what's the argument that breaks out?",
+    "followups": [
+      "Who would you seat next to each other on purpose?",
+      "Who would you most want to impress?",
+      "Where would I fit at that table?"
+    ],
+    "spark": "David Bowie kept a personal top-100 books list; guests to his imagined dinner would have ranged from Nabokov to Homer.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "David Bowie",
+        "url": "https://en.wikipedia.org/wiki/David_Bowie"
+      },
+      {
+        "type": "article",
+        "label": "Bowie's 100 favorite books",
+        "url": "https://news.google.com/search?q=David+Bowie+100+favorite+books"
+      },
+      {
+        "type": "video",
+        "label": "Dinner party thought experiment",
+        "url": "https://www.youtube.com/results?search_query=historical+figures+dinner+party"
+      }
+    ]
+  },
+  {
+    "id": "culture-013",
+    "category": "Culture & Taste",
+    "title": "A Poem You Carry",
+    "prompt": "Is there a poem, a lyric, or a single line of writing you've carried with you for years? Say it out loud and tell me why it stuck.",
+    "followups": [
+      "When do you find yourself reaching for it?",
+      "Who first gave it to you?",
+      "What line would you want tattooed if you had to choose one?"
+    ],
+    "spark": "Mary Oliver ended a famous poem with a question people return to for life: 'What is it you plan to do with your one wild and precious life?'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Mary Oliver",
+        "url": "https://en.wikipedia.org/wiki/Mary_Oliver"
+      },
+      {
+        "type": "video",
+        "label": "Poems read aloud",
+        "url": "https://www.youtube.com/results?search_query=Mary+Oliver+The+Summer+Day+poem+read+aloud"
+      },
+      {
+        "type": "book",
+        "label": "Devotions — Mary Oliver",
+        "url": "https://www.goodreads.com/search?q=Devotions+Mary+Oliver"
+      }
+    ]
+  },
+  {
+    "id": "culture-014",
+    "category": "Culture & Taste",
+    "title": "The City That Shaped Your Taste",
+    "prompt": "Is there a place — a city, a town, a landscape — that quietly shaped what you find beautiful or cool or worth wanting?",
+    "followups": [
+      "What did it teach you without you noticing?",
+      "Would you want to live there again?",
+      "Where would you take me first?"
+    ],
+    "spark": "Italo Calvino's Invisible Cities imagines cities as reflections of desire — 'the city does not tell its past, it contains it.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Invisible Cities — Calvino",
+        "url": "https://www.goodreads.com/search?q=Invisible+Cities+Italo+Calvino"
+      },
+      {
+        "type": "video",
+        "label": "Cities and identity",
+        "url": "https://www.youtube.com/results?search_query=how+cities+shape+who+we+are"
+      },
+      {
+        "type": "instagram",
+        "label": "#cityscape",
+        "url": "https://www.instagram.com/explore/tags/cityscape/"
+      }
+    ]
+  },
+  {
+    "id": "culture-015",
+    "category": "Culture & Taste",
+    "title": "The Album Front to Back",
+    "prompt": "What's an album you love to hear whole, in order, the way it was meant to be heard — and what happens to you over its runtime?",
+    "followups": [
+      "Is there a track you'd never skip, and one you always do?",
+      "Where do you go in your head while it plays?",
+      "Would you make me sit through the whole thing?"
+    ],
+    "spark": "Producer Brian Eno described the album as a form of 'thinking in time' — a sequence engineered to move you somewhere.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Brian Eno",
+        "url": "https://en.wikipedia.org/wiki/Brian_Eno"
+      },
+      {
+        "type": "video",
+        "label": "Best albums to hear front to back",
+        "url": "https://www.youtube.com/results?search_query=best+albums+to+listen+front+to+back"
+      },
+      {
+        "type": "podcast",
+        "label": "Dissect podcast",
+        "url": "https://www.google.com/search?q=Dissect+album+analysis+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-016",
+    "category": "Culture & Taste",
+    "title": "Beauty vs. Comfort",
+    "prompt": "When you buy something for your home or wear something — do you lean toward what's beautiful or what's comfortable, and what does that say about you?",
+    "followups": [
+      "When have you suffered for beauty and thought it worth it?",
+      "Is there beauty in things that work perfectly?",
+      "How do our instincts here differ?"
+    ],
+    "spark": "William Morris advised: 'Have nothing in your house that you do not know to be useful, or believe to be beautiful.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "William Morris",
+        "url": "https://en.wikipedia.org/wiki/William_Morris"
+      },
+      {
+        "type": "article",
+        "label": "Design and everyday life",
+        "url": "https://news.google.com/search?q=beauty+versus+function+design"
+      },
+      {
+        "type": "video",
+        "label": "The philosophy of good design",
+        "url": "https://www.youtube.com/results?search_query=what+makes+good+design+Dieter+Rams"
+      }
+    ]
+  },
+  {
+    "id": "culture-017",
+    "category": "Culture & Taste",
+    "title": "The Scene That Made You Cry",
+    "prompt": "What's a moment in a film, show, or song that reliably makes you cry — and what nerve do you think it's actually hitting?",
+    "followups": [
+      "Do you let yourself cry, or fight it?",
+      "Is it the same nerve every time?",
+      "Have you seen me cry at something surprising?"
+    ],
+    "spark": "Neuroscientists have found that the chills we get from sad-beautiful music release dopamine — grief and pleasure sharing a circuit.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Movie scenes that make people cry",
+        "url": "https://www.youtube.com/results?search_query=movie+scenes+that+make+you+cry+emotional"
+      },
+      {
+        "type": "article",
+        "label": "Why sad music feels good",
+        "url": "https://news.google.com/search?q=why+sad+music+makes+us+feel+good+science"
+      },
+      {
+        "type": "podcast",
+        "label": "Emotion and art",
+        "url": "https://www.google.com/search?q=why+art+makes+us+cry+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-018",
+    "category": "Culture & Taste",
+    "title": "Taste You've Left Behind",
+    "prompt": "What did you used to love — a band, a style, an aesthetic — that you've grown out of? Do you look back with fondness or a cringe?",
+    "followups": [
+      "Is the old you embarrassing or brave?",
+      "Would you defend it if someone mocked it?",
+      "What do you love now that future-you might cringe at?"
+    ],
+    "spark": "The word 'cringe' aside, psychologists note we're often harshest on our past selves precisely because we've grown — proof of change.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Why we cringe at our past selves",
+        "url": "https://news.google.com/search?q=why+we+cringe+at+past+selves+psychology"
+      },
+      {
+        "type": "video",
+        "label": "Nostalgia and taste",
+        "url": "https://www.youtube.com/results?search_query=how+our+music+taste+changes+with+age"
+      },
+      {
+        "type": "instagram",
+        "label": "#nostalgiacore",
+        "url": "https://www.instagram.com/explore/tags/nostalgiacore/"
+      }
+    ]
+  },
+  {
+    "id": "culture-019",
+    "category": "Culture & Taste",
+    "title": "A World You'd Live In",
+    "prompt": "If you could step into the world of one novel, film, or game and live there for a year, which world — and would you come back?",
+    "followups": [
+      "What draws you — the place, the people, or who you'd get to be?",
+      "What would you miss from this world?",
+      "Would you want me there with you?"
+    ],
+    "spark": "Tolkien argued that fantasy offers 'recovery' — the chance to see our own world freshly, as if for the first time.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "J. R. R. Tolkien",
+        "url": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
+      },
+      {
+        "type": "book",
+        "label": "On Fairy-Stories — Tolkien",
+        "url": "https://www.goodreads.com/search?q=On+Fairy+Stories+Tolkien"
+      },
+      {
+        "type": "video",
+        "label": "Fictional worlds we'd live in",
+        "url": "https://www.youtube.com/results?search_query=fictional+worlds+you+would+want+to+live+in"
+      }
+    ]
+  },
+  {
+    "id": "culture-020",
+    "category": "Culture & Taste",
+    "title": "The Photograph",
+    "prompt": "Is there a single photograph — famous or personal — that stops you every time you see it? What's happening in it, and why does it hold you?",
+    "followups": [
+      "What do you imagine happened just before or after?",
+      "Is it the image or the memory attached to it?",
+      "What photo of us would you frame forever?"
+    ],
+    "spark": "Susan Sontag wrote that 'to photograph is to confer importance' — the camera decides what deserves to be remembered.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "On Photography — Sontag",
+        "url": "https://www.goodreads.com/search?q=On+Photography+Susan+Sontag"
+      },
+      {
+        "type": "person",
+        "label": "Susan Sontag",
+        "url": "https://en.wikipedia.org/wiki/Susan_Sontag"
+      },
+      {
+        "type": "instagram",
+        "label": "#photography",
+        "url": "https://www.instagram.com/explore/tags/photography/"
+      }
+    ]
+  },
+  {
+    "id": "culture-021",
+    "category": "Culture & Taste",
+    "title": "Highbrow, Lowbrow",
+    "prompt": "Do you trust your own taste, or do you sometimes perform liking the 'right' things? Where's the gap between what you love and what you claim to love?",
+    "followups": [
+      "Whose approval were you chasing?",
+      "What 'smart' thing have you pretended to enjoy?",
+      "What 'trashy' thing do you unapologetically adore?"
+    ],
+    "spark": "Pierre Bourdieu argued taste is never innocent — it's a way we signal class and belonging, often without knowing it.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Pierre Bourdieu",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Bourdieu"
+      },
+      {
+        "type": "article",
+        "label": "Taste and social class",
+        "url": "https://news.google.com/search?q=Bourdieu+taste+social+class+distinction"
+      },
+      {
+        "type": "video",
+        "label": "Why we perform our taste",
+        "url": "https://www.youtube.com/results?search_query=why+we+perform+taste+status+culture"
+      }
+    ]
+  },
+  {
+    "id": "culture-022",
+    "category": "Culture & Taste",
+    "title": "The Dish From Home",
+    "prompt": "What's a food that instantly transports you home — to a kitchen, a person, a whole era of your life? Walk me through the first bite.",
+    "followups": [
+      "Who made it, and can you still get it?",
+      "Have you tried to make it yourself?",
+      "What dish do you want to become 'ours'?"
+    ],
+    "spark": "Proust's narrator dips a madeleine in tea and an entire lost childhood floods back — the origin of the 'Proustian' memory.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Marcel Proust",
+        "url": "https://en.wikipedia.org/wiki/Marcel_Proust"
+      },
+      {
+        "type": "article",
+        "label": "Food, smell and memory",
+        "url": "https://news.google.com/search?q=food+smell+memory+Proust+effect"
+      },
+      {
+        "type": "video",
+        "label": "Comfort food and memory",
+        "url": "https://www.youtube.com/results?search_query=comfort+food+memories+home+cooking"
+      }
+    ]
+  },
+  {
+    "id": "culture-023",
+    "category": "Culture & Taste",
+    "title": "The Movie That Changed You",
+    "prompt": "What's the one film that genuinely changed how you saw the world or yourself — before it and after it are two different people?",
+    "followups": [
+      "How old were you, and would it land the same now?",
+      "Did it change a decision you made?",
+      "What would you want it to do to me?"
+    ],
+    "spark": "Ingmar Bergman said film 'has the power to lay bare the human soul' in a way no other art quite manages.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Ingmar Bergman",
+        "url": "https://en.wikipedia.org/wiki/Ingmar_Bergman"
+      },
+      {
+        "type": "video",
+        "label": "Films that changed people's lives",
+        "url": "https://www.youtube.com/results?search_query=movies+that+changed+my+life+video+essay"
+      },
+      {
+        "type": "podcast",
+        "label": "Film podcasts",
+        "url": "https://www.google.com/search?q=films+that+changed+cinema+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-024",
+    "category": "Culture & Taste",
+    "title": "Making Something Ugly",
+    "prompt": "When did you last make something with your hands — badly, gloriously, without needing it to be good? And why don't we do that more?",
+    "followups": [
+      "What killed the urge to make things just for fun?",
+      "Whose judgment do you still hear?",
+      "What could we make together this month?"
+    ],
+    "spark": "Rubin argues the goal isn't a masterpiece: 'We're not playing to win. We're playing to play.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Creative Act — Rick Rubin",
+        "url": "https://www.goodreads.com/search?q=The+Creative+Act+Rick+Rubin"
+      },
+      {
+        "type": "video",
+        "label": "Why hobbies matter",
+        "url": "https://www.youtube.com/results?search_query=why+you+should+make+things+badly+hobbies"
+      },
+      {
+        "type": "instagram",
+        "label": "#makersgonnamake",
+        "url": "https://www.instagram.com/explore/tags/makersgonnamake/"
+      }
+    ]
+  },
+  {
+    "id": "culture-025",
+    "category": "Culture & Taste",
+    "title": "A Voice You'd Know Anywhere",
+    "prompt": "Whose singing or speaking voice could you recognize in a single second — and what does that voice do to you?",
+    "followups": [
+      "What's the memory tied to it?",
+      "Is it the voice or the person?",
+      "Whose voice calms you most in the world right now?"
+    ],
+    "spark": "Roland Barthes called the unmistakable quality of a voice its 'grain' — the body audible inside the sound.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Roland Barthes",
+        "url": "https://en.wikipedia.org/wiki/Roland_Barthes"
+      },
+      {
+        "type": "video",
+        "label": "Most iconic voices",
+        "url": "https://www.youtube.com/results?search_query=most+recognizable+singing+voices+of+all+time"
+      },
+      {
+        "type": "podcast",
+        "label": "On the human voice",
+        "url": "https://www.google.com/search?q=the+human+voice+science+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-026",
+    "category": "Culture & Taste",
+    "title": "The Overrated Masterpiece",
+    "prompt": "What's a celebrated classic — book, film, album, painting — that you just don't get, and are you willing to say it out loud?",
+    "followups": [
+      "Do you think it's you, or the work?",
+      "Have you given it a fair chance?",
+      "What's something I love that you secretly don't?"
+    ],
+    "spark": "Mark Twain quipped that a classic is 'a book which people praise and don't read.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Mark Twain",
+        "url": "https://en.wikipedia.org/wiki/Mark_Twain"
+      },
+      {
+        "type": "article",
+        "label": "Overrated classics debate",
+        "url": "https://news.google.com/search?q=most+overrated+classic+books+films"
+      },
+      {
+        "type": "video",
+        "label": "Contrarian takes on classics",
+        "url": "https://www.youtube.com/results?search_query=overrated+classic+movies+unpopular+opinion"
+      }
+    ]
+  },
+  {
+    "id": "culture-027",
+    "category": "Culture & Taste",
+    "title": "Color in Your Life",
+    "prompt": "Is there a color that follows you through life — that you're drawn to, that keeps showing up? What does it feel like from the inside?",
+    "followups": [
+      "When did you first notice the pull?",
+      "Does it match your mood or fight it?",
+      "What color do you think of when you think of me?"
+    ],
+    "spark": "Painter Wassily Kandinsky believed colors could sound like music — yellow was a trumpet, blue a cello.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Wassily Kandinsky",
+        "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
+      },
+      {
+        "type": "video",
+        "label": "The psychology of color",
+        "url": "https://www.youtube.com/results?search_query=psychology+of+color+in+art"
+      },
+      {
+        "type": "instagram",
+        "label": "#colorpalette",
+        "url": "https://www.instagram.com/explore/tags/colorpalette/"
+      }
+    ]
+  },
+  {
+    "id": "culture-028",
+    "category": "Culture & Taste",
+    "title": "The Live Show",
+    "prompt": "Describe the best live performance you've ever witnessed — concert, play, dance, anything. Put me in the room with you.",
+    "followups": [
+      "What made it impossible to replicate at home?",
+      "Did the crowd matter?",
+      "What show would you cross the world to see?"
+    ],
+    "spark": "Walter Benjamin argued live art has an 'aura' — a here-and-now presence that no recording can reproduce.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Walter Benjamin",
+        "url": "https://en.wikipedia.org/wiki/Walter_Benjamin"
+      },
+      {
+        "type": "video",
+        "label": "Greatest live performances",
+        "url": "https://www.youtube.com/results?search_query=greatest+live+music+performances+of+all+time"
+      },
+      {
+        "type": "instagram",
+        "label": "#livemusic",
+        "url": "https://www.instagram.com/explore/tags/livemusic/"
+      }
+    ]
+  },
+  {
+    "id": "culture-029",
+    "category": "Culture & Taste",
+    "title": "What You'd Frame",
+    "prompt": "If you could own one work of art in the world — steal it, keep it, hang it where only you see it — which one, and where would it go?",
+    "followups": [
+      "Would you share it or hoard it?",
+      "Is it the fame, the beauty, or the story you'd want?",
+      "What would you buy for our wall if money were no object?"
+    ],
+    "spark": "When Van Gogh died he had sold almost nothing; today a single painting of his can fetch over eighty million dollars.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Vincent van Gogh",
+        "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+      },
+      {
+        "type": "video",
+        "label": "Most famous paintings explained",
+        "url": "https://www.youtube.com/results?search_query=most+famous+paintings+in+the+world+explained"
+      },
+      {
+        "type": "article",
+        "label": "Art and value",
+        "url": "https://news.google.com/search?q=why+is+art+so+expensive+value"
+      }
+    ]
+  },
+  {
+    "id": "culture-030",
+    "category": "Culture & Taste",
+    "title": "Reading Aloud",
+    "prompt": "Were you read to as a child, or did you read to someone? What's the memory of a story shared out loud, voice and all?",
+    "followups": [
+      "Whose voice do you still hear?",
+      "What would you love to be read to now?",
+      "Should we read something aloud to each other?"
+    ],
+    "spark": "Studies show being read to lights up the same brain regions whether we're five or fifty — the pleasure never leaves us.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The power of reading aloud",
+        "url": "https://news.google.com/search?q=benefits+of+reading+aloud+adults"
+      },
+      {
+        "type": "video",
+        "label": "Authors reading their work",
+        "url": "https://www.youtube.com/results?search_query=famous+authors+reading+their+own+books+aloud"
+      },
+      {
+        "type": "podcast",
+        "label": "Audiobook culture",
+        "url": "https://www.google.com/search?q=reading+aloud+storytelling+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-031",
+    "category": "Culture & Taste",
+    "title": "The Genre You Defend",
+    "prompt": "Is there a whole genre — romance, horror, country, reality TV — that you'll go to bat for when people sneer at it? Make the case.",
+    "followups": [
+      "Why do you think it gets dismissed?",
+      "What does it do that 'serious' art can't?",
+      "What genre will you never come around on?"
+    ],
+    "spark": "Horror director Guillermo del Toro calls monsters 'patron saints of our blissful imperfection' — the genre loves what others reject.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Guillermo del Toro",
+        "url": "https://en.wikipedia.org/wiki/Guillermo_del_Toro"
+      },
+      {
+        "type": "video",
+        "label": "In defense of 'low' genres",
+        "url": "https://www.youtube.com/results?search_query=why+horror+is+good+for+you+del+Toro"
+      },
+      {
+        "type": "article",
+        "label": "Genre snobbery",
+        "url": "https://news.google.com/search?q=genre+snobbery+romance+horror+defense"
+      }
+    ]
+  },
+  {
+    "id": "culture-032",
+    "category": "Culture & Taste",
+    "title": "Silence as Music",
+    "prompt": "How do you feel about silence — do you crave it or flee from it? When was the last time silence felt like the most beautiful thing in the room?",
+    "followups": [
+      "What noise do you fill silence with, and why?",
+      "Is our silence together comfortable?",
+      "When has quiet said more than words?"
+    ],
+    "spark": "John Cage's composition 4'33\" is four and a half minutes of a musician not playing — the 'music' is the room's ambient sound.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "John Cage",
+        "url": "https://en.wikipedia.org/wiki/John_Cage"
+      },
+      {
+        "type": "video",
+        "label": "4'33\" performed",
+        "url": "https://www.youtube.com/results?search_query=John+Cage+4+33+performance+explained"
+      },
+      {
+        "type": "podcast",
+        "label": "On silence",
+        "url": "https://www.google.com/search?q=the+value+of+silence+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-033",
+    "category": "Culture & Taste",
+    "title": "The Recipe You'd Pass Down",
+    "prompt": "If you could teach one dish to a child of ours so it survives another generation, what would it be — and what's the story you'd tell while cooking it?",
+    "followups": [
+      "Who taught it to you?",
+      "What's the secret step nobody writes down?",
+      "What should our 'signature dish' as a couple be?"
+    ],
+    "spark": "Food writer Michael Pollan argues that cooking is 'the missing link' — the daily act that ties us to nature, culture, and each other.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Michael Pollan",
+        "url": "https://en.wikipedia.org/wiki/Michael_Pollan"
+      },
+      {
+        "type": "book",
+        "label": "Cooked — Michael Pollan",
+        "url": "https://www.goodreads.com/search?q=Cooked+Michael+Pollan"
+      },
+      {
+        "type": "video",
+        "label": "Family recipes and heritage",
+        "url": "https://www.youtube.com/results?search_query=passing+down+family+recipes+generations"
+      }
+    ]
+  },
+  {
+    "id": "culture-034",
+    "category": "Culture & Taste",
+    "title": "Style as Self",
+    "prompt": "How you dress — is it armor, expression, indifference, or performance? What are you saying, or refusing to say, with what you wear?",
+    "followups": [
+      "Whose style shaped yours?",
+      "What would you wear if no one could judge you?",
+      "How would you describe my style to a stranger?"
+    ],
+    "spark": "Iris Apfel, who dressed boldly into her nineties, insisted: 'When you don't dress like everybody else, you don't have to think like everybody else.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Iris Apfel",
+        "url": "https://en.wikipedia.org/wiki/Iris_Apfel"
+      },
+      {
+        "type": "video",
+        "label": "Personal style philosophy",
+        "url": "https://www.youtube.com/results?search_query=personal+style+is+self+expression+documentary"
+      },
+      {
+        "type": "instagram",
+        "label": "#personalstyle",
+        "url": "https://www.instagram.com/explore/tags/personalstyle/"
+      }
+    ]
+  },
+  {
+    "id": "culture-035",
+    "category": "Culture & Taste",
+    "title": "The Ending That Wrecked You",
+    "prompt": "What's a book or film ending that left you sitting in silence, unable to speak? What did it do to you, and did you love it or resent it?",
+    "followups": [
+      "Did you want a different ending?",
+      "Have you thought about it since?",
+      "Do you prefer endings that comfort or endings that haunt?"
+    ],
+    "spark": "Frank Kermode wrote that we crave endings because they give shape to time — 'we are surrounded by them, we live in their light.'",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Greatest endings in fiction",
+        "url": "https://news.google.com/search?q=most+powerful+book+endings+ever"
+      },
+      {
+        "type": "video",
+        "label": "Movie endings that stayed with us",
+        "url": "https://www.youtube.com/results?search_query=movie+endings+that+left+you+speechless"
+      },
+      {
+        "type": "podcast",
+        "label": "On storytelling endings",
+        "url": "https://www.google.com/search?q=why+story+endings+matter+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-036",
+    "category": "Culture & Taste",
+    "title": "Dancing, Badly or Well",
+    "prompt": "What's your real relationship with dancing — do you throw yourself in, hover at the edge, or wait until no one's watching? Where did that come from?",
+    "followups": [
+      "When did you last dance freely?",
+      "What song makes it impossible to sit still?",
+      "Will you dance with me right now?"
+    ],
+    "spark": "Choreographer Martha Graham said, 'Dance is the hidden language of the soul' — the body confessing what words won't.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Martha Graham",
+        "url": "https://en.wikipedia.org/wiki/Martha_Graham"
+      },
+      {
+        "type": "video",
+        "label": "Why we dance",
+        "url": "https://www.youtube.com/results?search_query=why+humans+dance+science+joy"
+      },
+      {
+        "type": "instagram",
+        "label": "#justdance",
+        "url": "https://www.instagram.com/explore/tags/justdance/"
+      }
+    ]
+  },
+  {
+    "id": "culture-037",
+    "category": "Culture & Taste",
+    "title": "Kitsch and Sincerity",
+    "prompt": "What tacky, sentimental, over-the-top thing do you find secretly moving — the kind of thing critics roll their eyes at but you find genuinely lovely?",
+    "followups": [
+      "Why do you think 'too much' feeling embarrasses people?",
+      "When is cheesy actually just... true?",
+      "What's my most sentimental streak?"
+    ],
+    "spark": "Milan Kundera defined kitsch as 'the absolute denial of the existence of anything unacceptable' — yet we're all a little in love with it.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Milan Kundera",
+        "url": "https://en.wikipedia.org/wiki/Milan_Kundera"
+      },
+      {
+        "type": "article",
+        "label": "In praise of sincerity",
+        "url": "https://news.google.com/search?q=new+sincerity+culture+kitsch"
+      },
+      {
+        "type": "video",
+        "label": "Why we love cheesy things",
+        "url": "https://www.youtube.com/results?search_query=why+we+love+kitsch+and+cheesy+art"
+      }
+    ]
+  },
+  {
+    "id": "culture-038",
+    "category": "Culture & Taste",
+    "title": "The Travel That Changed You",
+    "prompt": "Is there a trip that rearranged something inside you — where you came home subtly different? What actually shifted?",
+    "followups": [
+      "Was it a place, a person, or being unrecognizable to yourself?",
+      "Could you go back, or would that spoil it?",
+      "Where should we go to be changed together?"
+    ],
+    "spark": "Pico Iyer writes that 'we travel, initially, to lose ourselves; and we travel, next, to find ourselves.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Pico Iyer",
+        "url": "https://en.wikipedia.org/wiki/Pico_Iyer"
+      },
+      {
+        "type": "video",
+        "label": "How travel changes you",
+        "url": "https://www.youtube.com/results?search_query=how+travel+changes+your+perspective"
+      },
+      {
+        "type": "podcast",
+        "label": "Travel and transformation",
+        "url": "https://www.google.com/search?q=travel+that+changed+my+life+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-039",
+    "category": "Culture & Taste",
+    "title": "A Character You Are",
+    "prompt": "Which fictional character do you see the most of yourself in — flaws included? Where does the resemblance get uncomfortable?",
+    "followups": [
+      "Would you want to meet them?",
+      "Do you like what they reveal about you?",
+      "Which character do you think is most like me?"
+    ],
+    "spark": "E.M. Forster distinguished 'flat' from 'round' characters — the round ones surprise us convincingly, the way real people do.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "E. M. Forster",
+        "url": "https://en.wikipedia.org/wiki/E._M._Forster"
+      },
+      {
+        "type": "book",
+        "label": "Aspects of the Novel",
+        "url": "https://www.goodreads.com/search?q=Aspects+of+the+Novel+E+M+Forster"
+      },
+      {
+        "type": "video",
+        "label": "Characters we see ourselves in",
+        "url": "https://www.youtube.com/results?search_query=fictional+characters+we+relate+to+most"
+      }
+    ]
+  },
+  {
+    "id": "culture-040",
+    "category": "Culture & Taste",
+    "title": "The Sound of Your Childhood",
+    "prompt": "What sounds instantly rebuild your childhood — a song, a jingle, a screen door, a certain radio? Play one for me in words.",
+    "followups": [
+      "Is it comforting or complicated?",
+      "Who's in the memory with you?",
+      "What sound do you want our home to have?"
+    ],
+    "spark": "Composer R. Murray Schafer coined 'soundscape' — the idea that every place and era has its own signature acoustic fingerprint.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "R. Murray Schafer",
+        "url": "https://en.wikipedia.org/wiki/R._Murray_Schafer"
+      },
+      {
+        "type": "video",
+        "label": "Sounds that define an era",
+        "url": "https://www.youtube.com/results?search_query=nostalgic+sounds+of+childhood"
+      },
+      {
+        "type": "podcast",
+        "label": "On soundscapes",
+        "url": "https://www.google.com/search?q=soundscape+nostalgia+sound+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-041",
+    "category": "Culture & Taste",
+    "title": "Comedy That Gets You",
+    "prompt": "What kind of humor genuinely undoes you — dry, absurd, filthy, gentle? And what does a person's sense of humor reveal about them?",
+    "followups": [
+      "Who makes you laugh hardest, and why?",
+      "Is there a joke you quote to this day?",
+      "How do our senses of humor fit together?"
+    ],
+    "spark": "Comedian George Carlin believed 'the whole point of comedy is to find where the line is drawn and then step over it.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "George Carlin",
+        "url": "https://en.wikipedia.org/wiki/George_Carlin"
+      },
+      {
+        "type": "video",
+        "label": "What makes something funny",
+        "url": "https://www.youtube.com/results?search_query=the+science+of+comedy+why+we+laugh"
+      },
+      {
+        "type": "podcast",
+        "label": "On comedy craft",
+        "url": "https://www.google.com/search?q=comedians+on+comedy+craft+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-042",
+    "category": "Culture & Taste",
+    "title": "The Thing You Collect",
+    "prompt": "Do you collect anything — records, stamps, mugs, memories, ticket stubs? What does the pile actually mean to you?",
+    "followups": [
+      "When did it start?",
+      "What's the crown jewel?",
+      "What do you think I secretly collect?"
+    ],
+    "spark": "Walter Benjamin, a lifelong book collector, wrote that 'ownership is the most intimate relationship one can have to objects.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Walter Benjamin",
+        "url": "https://en.wikipedia.org/wiki/Walter_Benjamin"
+      },
+      {
+        "type": "article",
+        "label": "The psychology of collecting",
+        "url": "https://news.google.com/search?q=psychology+of+collecting+why+we+collect"
+      },
+      {
+        "type": "instagram",
+        "label": "#collection",
+        "url": "https://www.instagram.com/explore/tags/collection/"
+      }
+    ]
+  },
+  {
+    "id": "culture-043",
+    "category": "Culture & Taste",
+    "title": "What Moves You in a Museum",
+    "prompt": "When you wander a gallery or museum, what actually stops you in your tracks — and what do you breeze past? What's your eye hungry for?",
+    "followups": [
+      "Do you read the plaques or trust your gut?",
+      "Have you ever teared up in front of a work?",
+      "How would we split up in a museum?"
+    ],
+    "spark": "Berger insisted that reproductions strip a painting of its meaning — you have to stand before the real thing to feel its silence.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Ways of Seeing — John Berger",
+        "url": "https://www.goodreads.com/search?q=Ways+of+Seeing+John+Berger"
+      },
+      {
+        "type": "video",
+        "label": "How to look at art",
+        "url": "https://www.youtube.com/results?search_query=how+to+look+at+art+in+a+museum"
+      },
+      {
+        "type": "instagram",
+        "label": "#artmuseum",
+        "url": "https://www.instagram.com/explore/tags/artmuseum/"
+      }
+    ]
+  },
+  {
+    "id": "culture-044",
+    "category": "Culture & Taste",
+    "title": "The Song for This Chapter",
+    "prompt": "If our life right now were a song, what would it be — the tempo, the mood, the lyrics? And what was the song for the chapter before this one?",
+    "followups": [
+      "Is this a fast track or a slow one?",
+      "What do you hope the next song sounds like?",
+      "What would you title this chapter's album?"
+    ],
+    "spark": "Nick Hornby wrote that the great question isn't whether music makes you feel — it's 'what came first, the music or the misery?'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "High Fidelity — Nick Hornby",
+        "url": "https://www.goodreads.com/search?q=High+Fidelity+Nick+Hornby"
+      },
+      {
+        "type": "video",
+        "label": "Life as a playlist",
+        "url": "https://www.youtube.com/results?search_query=songs+for+chapters+of+your+life+playlist"
+      },
+      {
+        "type": "podcast",
+        "label": "Music and life stories",
+        "url": "https://www.google.com/search?q=desert+island+discs+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-045",
+    "category": "Culture & Taste",
+    "title": "Craft You Admire",
+    "prompt": "Whose craftsmanship — a chef, a carpenter, a guitarist, a tailor — leaves you in genuine awe? What is it about mastery that moves you?",
+    "followups": [
+      "Is it the skill or the years behind it?",
+      "Have you ever wanted to devote a decade to one thing?",
+      "What craft would you master if you had a second life?"
+    ],
+    "spark": "The Japanese ideal of shokunin describes an artisan whose devotion to their craft carries an almost spiritual social duty.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Jiro Dreams of Sushi",
+        "url": "https://www.youtube.com/results?search_query=Jiro+Dreams+of+Sushi+trailer+craftsmanship"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Shokunin",
+        "url": "https://en.wikipedia.org/wiki/Ikigai"
+      },
+      {
+        "type": "article",
+        "label": "On mastery",
+        "url": "https://news.google.com/search?q=the+beauty+of+mastery+craftsmanship"
+      }
+    ]
+  },
+  {
+    "id": "culture-046",
+    "category": "Culture & Taste",
+    "title": "Reading in Bed",
+    "prompt": "What are your reading habits — devoted, guilty, aspirational, abandoned? What's on your nightstand right now, honestly?",
+    "followups": [
+      "Do you finish books you dislike?",
+      "Physical, digital, or audio — and why?",
+      "What should we read at the same time and discuss?"
+    ],
+    "spark": "The Japanese have a word, tsundoku, for the lovely habit of buying books and letting them pile up unread.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Tsundoku",
+        "url": "https://en.wikipedia.org/wiki/Tsundoku"
+      },
+      {
+        "type": "video",
+        "label": "Reading habits of book lovers",
+        "url": "https://www.youtube.com/results?search_query=reading+habits+how+to+read+more+books"
+      },
+      {
+        "type": "instagram",
+        "label": "#bookstagram",
+        "url": "https://www.instagram.com/explore/tags/bookstagram/"
+      }
+    ]
+  },
+  {
+    "id": "culture-047",
+    "category": "Culture & Taste",
+    "title": "The Aesthetic You'd Live In",
+    "prompt": "If your whole life could look and feel like one aesthetic — a mood, an era, a palette — what would you choose, and what does it promise you?",
+    "followups": [
+      "What's the fantasy underneath it?",
+      "Does your real life resemble it at all?",
+      "What aesthetic do you think our home leans toward?"
+    ],
+    "spark": "The Danish concept of hygge — cozy, candlelit contentment — became a global aesthetic export, proof that a mood can be a philosophy.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Hygge",
+        "url": "https://en.wikipedia.org/wiki/Hygge"
+      },
+      {
+        "type": "video",
+        "label": "Aesthetics as a way of life",
+        "url": "https://www.youtube.com/results?search_query=aesthetics+and+how+we+want+to+live"
+      },
+      {
+        "type": "instagram",
+        "label": "#aesthetic",
+        "url": "https://www.instagram.com/explore/tags/aesthetic/"
+      }
+    ]
+  },
+  {
+    "id": "culture-048",
+    "category": "Culture & Taste",
+    "title": "The Cover Better Than the Original",
+    "prompt": "Is there a cover song, remake, or adaptation you think surpassed the original? Defend it — and what makes a reinterpretation worth doing?",
+    "followups": [
+      "What did the new version see that the first missed?",
+      "When does a remake feel like theft?",
+      "What would you love to see reimagined?"
+    ],
+    "spark": "Jimi Hendrix's cover of 'All Along the Watchtower' so transformed the song that Bob Dylan himself began playing Hendrix's version.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Jimi Hendrix",
+        "url": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
+      },
+      {
+        "type": "video",
+        "label": "Covers better than the original",
+        "url": "https://www.youtube.com/results?search_query=cover+songs+better+than+the+original"
+      },
+      {
+        "type": "article",
+        "label": "The art of adaptation",
+        "url": "https://news.google.com/search?q=when+remakes+surpass+originals"
+      }
+    ]
+  },
+  {
+    "id": "culture-049",
+    "category": "Culture & Taste",
+    "title": "Beauty in the Broken",
+    "prompt": "Do you find beauty in things that are worn, cracked, or imperfect — or do you crave the pristine? Where does that instinct come from?",
+    "followups": [
+      "What worn-out thing do you refuse to replace?",
+      "Is a scar more interesting than smooth skin?",
+      "What flaw of mine do you find beautiful?"
+    ],
+    "spark": "The Japanese art of kintsugi repairs broken pottery with gold, treating the cracks as the most beautiful part of the object's history.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Kintsugi",
+        "url": "https://en.wikipedia.org/wiki/Kintsugi"
+      },
+      {
+        "type": "video",
+        "label": "The philosophy of wabi-sabi",
+        "url": "https://www.youtube.com/results?search_query=wabi+sabi+kintsugi+philosophy+beauty+imperfection"
+      },
+      {
+        "type": "instagram",
+        "label": "#kintsugi",
+        "url": "https://www.instagram.com/explore/tags/kintsugi/"
+      }
+    ]
+  },
+  {
+    "id": "culture-050",
+    "category": "Culture & Taste",
+    "title": "The First Concert",
+    "prompt": "What was the first live show you ever went to, and who were you then? How does that kid compare to who you are now?",
+    "followups": [
+      "Would that younger you approve of your taste today?",
+      "What would you tell them about that night?",
+      "What show do you wish had been your first?"
+    ],
+    "spark": "Bruce Springsteen has said a great show should leave the crowd feeling that 'you've been at a place where things matter.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Bruce Springsteen",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Springsteen"
+      },
+      {
+        "type": "video",
+        "label": "First concert memories",
+        "url": "https://www.youtube.com/results?search_query=first+concert+stories+memories"
+      },
+      {
+        "type": "instagram",
+        "label": "#concert",
+        "url": "https://www.instagram.com/explore/tags/concert/"
+      }
+    ]
+  },
+  {
+    "id": "culture-051",
+    "category": "Culture & Taste",
+    "title": "The Book You Reread",
+    "prompt": "Is there a book you've read more than once — maybe many times? What keeps pulling you back, and what do you find that's new each time?",
+    "followups": [
+      "Do you notice different things at different ages?",
+      "Is it comfort, or discovery?",
+      "What book would you want us both to reread yearly?"
+    ],
+    "spark": "Italo Calvino defined a classic as 'a book that has never finished saying what it has to say.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Italo Calvino",
+        "url": "https://en.wikipedia.org/wiki/Italo_Calvino"
+      },
+      {
+        "type": "book",
+        "label": "Why Read the Classics?",
+        "url": "https://www.goodreads.com/search?q=Why+Read+the+Classics+Italo+Calvino"
+      },
+      {
+        "type": "video",
+        "label": "Books worth rereading",
+        "url": "https://www.youtube.com/results?search_query=books+worth+reading+more+than+once"
+      }
+    ]
+  },
+  {
+    "id": "culture-052",
+    "category": "Culture & Taste",
+    "title": "Taste You Inherited",
+    "prompt": "What cultural love did you inherit from a parent or grandparent — a music, a cuisine, a ritual — and do you carry it proudly or with complication?",
+    "followups": [
+      "Did you resist it before you embraced it?",
+      "What will you pass on, and what will you drop?",
+      "What would you want our kids to inherit from us?"
+    ],
+    "spark": "Anthropologists note that food and music are among the last traditions immigrant families keep, long after language fades.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Cultural inheritance and identity",
+        "url": "https://news.google.com/search?q=cultural+traditions+passed+down+families+identity"
+      },
+      {
+        "type": "video",
+        "label": "Heritage and taste",
+        "url": "https://www.youtube.com/results?search_query=cultural+heritage+food+music+traditions"
+      },
+      {
+        "type": "podcast",
+        "label": "On inherited culture",
+        "url": "https://www.google.com/search?q=cultural+identity+heritage+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-053",
+    "category": "Culture & Taste",
+    "title": "What Art Is For",
+    "prompt": "Do you think art is meant to comfort us or disturb us — to be a mirror or an escape? Where do you land, and has it changed?",
+    "followups": [
+      "What has art done for you when you needed it most?",
+      "Can something be beautiful and useless and still matter?",
+      "Where do we disagree on what art is for?"
+    ],
+    "spark": "Rilke advised a young poet that great art comes from necessity: 'ask yourself in the stillest hour of your night: must I create?'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Letters to a Young Poet — Rilke",
+        "url": "https://www.goodreads.com/search?q=Letters+to+a+Young+Poet+Rilke"
+      },
+      {
+        "type": "person",
+        "label": "Rainer Maria Rilke",
+        "url": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"
+      },
+      {
+        "type": "video",
+        "label": "What is art for",
+        "url": "https://www.youtube.com/results?search_query=what+is+art+for+Alain+de+Botton"
+      }
+    ]
+  },
+  {
+    "id": "culture-054",
+    "category": "Culture & Taste",
+    "title": "Your Karaoke Truth",
+    "prompt": "When the mic is in your hand and everyone's watching — what do you actually sing, and what does that choice confess about you?",
+    "followups": [
+      "Do you commit or apologize the whole way through?",
+      "What's your untouchable go-to?",
+      "What should our duet be?"
+    ],
+    "spark": "Karaoke, born in 1970s Japan, literally means 'empty orchestra' — the music waiting for anyone brave enough to fill it.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Karaoke",
+        "url": "https://en.wikipedia.org/wiki/Karaoke"
+      },
+      {
+        "type": "video",
+        "label": "Best karaoke songs",
+        "url": "https://www.youtube.com/results?search_query=best+karaoke+songs+to+sing"
+      },
+      {
+        "type": "instagram",
+        "label": "#karaoke",
+        "url": "https://www.instagram.com/explore/tags/karaoke/"
+      }
+    ]
+  },
+  {
+    "id": "culture-055",
+    "category": "Culture & Taste",
+    "title": "The Story You Can't Shake",
+    "prompt": "Is there a story — from a book, a documentary, a friend — that lodged in you and never left? Tell it to me the way it lives in your head.",
+    "followups": [
+      "Why do you think it stuck when others faded?",
+      "Has it changed how you act?",
+      "What story would you want me to carry from you?"
+    ],
+    "spark": "Novelist Ursula K. Le Guin wrote that 'we read books to find out who we are' — and some stories tell us before we're ready.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Ursula K. Le Guin",
+        "url": "https://en.wikipedia.org/wiki/Ursula_K._Le_Guin"
+      },
+      {
+        "type": "video",
+        "label": "Stories that stay with us",
+        "url": "https://www.youtube.com/results?search_query=stories+that+changed+the+way+I+think"
+      },
+      {
+        "type": "podcast",
+        "label": "On the power of story",
+        "url": "https://www.google.com/search?q=why+stories+matter+storytelling+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-056",
+    "category": "Culture & Taste",
+    "title": "Analog vs. Digital",
+    "prompt": "Vinyl or streaming, film or phone, paper or screen — where do you insist on the analog version, and what are you really chasing when you do?",
+    "followups": [
+      "Is it the ritual, the quality, or the nostalgia?",
+      "What have we lost going digital?",
+      "What analog ritual could we start together?"
+    ],
+    "spark": "Vinyl records outsold CDs in the US in 2022 for the first time since the 1980s — a whole generation choosing the slower ritual.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The vinyl revival",
+        "url": "https://news.google.com/search?q=vinyl+record+revival+analog+culture"
+      },
+      {
+        "type": "video",
+        "label": "Why analog is back",
+        "url": "https://www.youtube.com/results?search_query=why+vinyl+and+analog+are+making+a+comeback"
+      },
+      {
+        "type": "instagram",
+        "label": "#vinylcommunity",
+        "url": "https://www.instagram.com/explore/tags/vinylcommunity/"
+      }
+    ]
+  },
+  {
+    "id": "culture-057",
+    "category": "Culture & Taste",
+    "title": "The Meal You'd Cook Me",
+    "prompt": "If you were cooking one meal to show me exactly who you are — your history, your love, your taste — what would be on the plate?",
+    "followups": [
+      "What's the dish saying that words couldn't?",
+      "Would you cook it nervous or confident?",
+      "What meal says 'us'?"
+    ],
+    "spark": "Chef Samin Nosrat teaches that great cooking rests on four elements — salt, fat, acid, heat — but the fifth is love, and it's not optional.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Samin Nosrat",
+        "url": "https://en.wikipedia.org/wiki/Samin_Nosrat"
+      },
+      {
+        "type": "book",
+        "label": "Salt, Fat, Acid, Heat",
+        "url": "https://www.goodreads.com/search?q=Salt+Fat+Acid+Heat+Samin+Nosrat"
+      },
+      {
+        "type": "video",
+        "label": "Cooking as love language",
+        "url": "https://www.youtube.com/results?search_query=cooking+as+a+love+language"
+      }
+    ]
+  },
+  {
+    "id": "culture-058",
+    "category": "Culture & Taste",
+    "title": "The Building That Stops You",
+    "prompt": "Is there a piece of architecture — grand or humble — that genuinely moves you? What does a space have to do to make you feel something?",
+    "followups": [
+      "Do you notice buildings, or move through them blind?",
+      "How does a room change your mood?",
+      "What would our dream space feel like to walk into?"
+    ],
+    "spark": "Architect Louis Kahn asked a brick what it wanted to be; it answered 'an arch' — his way of saying materials have their own longing.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Louis Kahn",
+        "url": "https://en.wikipedia.org/wiki/Louis_Kahn"
+      },
+      {
+        "type": "video",
+        "label": "Architecture that moves us",
+        "url": "https://www.youtube.com/results?search_query=most+beautiful+architecture+in+the+world"
+      },
+      {
+        "type": "instagram",
+        "label": "#architecture",
+        "url": "https://www.instagram.com/explore/tags/architecture/"
+      }
+    ]
+  },
+  {
+    "id": "culture-059",
+    "category": "Culture & Taste",
+    "title": "The Guilty Binge",
+    "prompt": "What show or series have you devoured shamelessly, staying up too late 'just one more episode'? What hooked you so completely?",
+    "followups": [
+      "Was it the characters, the plot, or the escape?",
+      "Did you mourn it when it ended?",
+      "What should we binge together next?"
+    ],
+    "spark": "The term 'binge-watching' was Oxford's word-of-the-year runner-up in 2013 — a habit so new it needed naming.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The psychology of binge-watching",
+        "url": "https://news.google.com/search?q=psychology+of+binge+watching+TV"
+      },
+      {
+        "type": "video",
+        "label": "Best shows to binge",
+        "url": "https://www.youtube.com/results?search_query=best+tv+shows+to+binge+watch"
+      },
+      {
+        "type": "podcast",
+        "label": "TV culture podcasts",
+        "url": "https://www.google.com/search?q=television+binge+culture+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-060",
+    "category": "Culture & Taste",
+    "title": "Beauty You Can't Explain",
+    "prompt": "What do you find beautiful that you genuinely can't justify — no argument, no reason, just a pull? Try to describe the un-describable.",
+    "followups": [
+      "Does it bother you not to have words for it?",
+      "Has anyone ever mocked it?",
+      "What do you think I find beautiful for no reason?"
+    ],
+    "spark": "Keats wrote that 'beauty is truth, truth beauty' — but philosophers have argued for two centuries about what he actually meant.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "John Keats",
+        "url": "https://en.wikipedia.org/wiki/John_Keats"
+      },
+      {
+        "type": "article",
+        "label": "The mystery of aesthetic taste",
+        "url": "https://news.google.com/search?q=why+we+find+things+beautiful+aesthetics"
+      },
+      {
+        "type": "video",
+        "label": "The philosophy of beauty",
+        "url": "https://www.youtube.com/results?search_query=what+is+beauty+philosophy+aesthetics"
+      }
+    ]
+  },
+  {
+    "id": "culture-061",
+    "category": "Culture & Taste",
+    "title": "The Dance Floor Truth",
+    "prompt": "What kind of music makes your body move before your brain agrees? Where and when do you feel most free in your own skin?",
+    "followups": [
+      "Where did you first feel that release?",
+      "Do you need a crowd or solitude?",
+      "When have you seen me let go like that?"
+    ],
+    "spark": "Nietzsche wrote that 'we should consider every day lost on which we have not danced at least once.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Friedrich Nietzsche",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+      },
+      {
+        "type": "video",
+        "label": "The joy of moving to music",
+        "url": "https://www.youtube.com/results?search_query=why+music+makes+us+want+to+move"
+      },
+      {
+        "type": "instagram",
+        "label": "#dancefloor",
+        "url": "https://www.instagram.com/explore/tags/dancefloor/"
+      }
+    ]
+  },
+  {
+    "id": "culture-062",
+    "category": "Culture & Taste",
+    "title": "The Author You Trust",
+    "prompt": "Is there a writer whose next book you'd buy sight unseen — someone whose mind you simply trust? What is it about how they see?",
+    "followups": [
+      "When did you fall for them?",
+      "Have they ever let you down?",
+      "Whose mind would you send me into first?"
+    ],
+    "spark": "Readers speak of an author's 'voice' — but Zadie Smith argues style is really 'a personal way of looking' made visible on the page.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Zadie Smith",
+        "url": "https://en.wikipedia.org/wiki/Zadie_Smith"
+      },
+      {
+        "type": "book",
+        "label": "Find their work",
+        "url": "https://www.goodreads.com/search?q=favorite+authors+readers+trust"
+      },
+      {
+        "type": "podcast",
+        "label": "Writers on writing",
+        "url": "https://www.google.com/search?q=authors+interview+writing+life+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-063",
+    "category": "Culture & Taste",
+    "title": "The Perfect Sunday",
+    "prompt": "Design a Sunday built entirely around beauty and pleasure — the art, food, music, and idleness of it. Walk me through it hour by hour.",
+    "followups": [
+      "What's the non-negotiable centerpiece?",
+      "Is anyone else in it, or just us?",
+      "Which part would you protect if the day got cut short?"
+    ],
+    "spark": "The Italian phrase 'il dolce far niente' — the sweetness of doing nothing — treats unhurried pleasure as an art form.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Dolce far niente",
+        "url": "https://en.wikipedia.org/wiki/Dolce_far_niente"
+      },
+      {
+        "type": "video",
+        "label": "The art of slow living",
+        "url": "https://www.youtube.com/results?search_query=slow+living+perfect+lazy+sunday"
+      },
+      {
+        "type": "instagram",
+        "label": "#slowliving",
+        "url": "https://www.instagram.com/explore/tags/slowliving/"
+      }
+    ]
+  },
+  {
+    "id": "culture-064",
+    "category": "Culture & Taste",
+    "title": "Art That Made You Angry",
+    "prompt": "Has a book, film, or artwork ever genuinely provoked or angered you — and, looking back, was that the point? Did it earn the reaction?",
+    "followups": [
+      "Did you finish it or walk out?",
+      "Has your anger softened or hardened?",
+      "Should art be allowed to hurt us?"
+    ],
+    "spark": "When Stravinsky premiered The Rite of Spring in 1913, the audience rioted — today it's considered one of music's great masterpieces.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Igor Stravinsky",
+        "url": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+      },
+      {
+        "type": "video",
+        "label": "Art that caused scandals",
+        "url": "https://www.youtube.com/results?search_query=art+scandals+that+shocked+the+world"
+      },
+      {
+        "type": "article",
+        "label": "When art provokes",
+        "url": "https://news.google.com/search?q=provocative+art+controversy+meaning"
+      }
+    ]
+  },
+  {
+    "id": "culture-065",
+    "category": "Culture & Taste",
+    "title": "The Poem for Us",
+    "prompt": "If you had to pick one poem or song lyric to describe our relationship, what would it be — and which line hits closest?",
+    "followups": [
+      "Does it capture the good, the hard, or both?",
+      "Would you read it at a wedding or keep it private?",
+      "What line would you add if you could write one?"
+    ],
+    "spark": "Pablo Neruda wrote love poems so vivid he claimed, 'I want to do with you what spring does with the cherry trees.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Pablo Neruda",
+        "url": "https://en.wikipedia.org/wiki/Pablo_Neruda"
+      },
+      {
+        "type": "book",
+        "label": "Twenty Love Poems — Neruda",
+        "url": "https://www.goodreads.com/search?q=Twenty+Love+Poems+and+a+Song+of+Despair+Neruda"
+      },
+      {
+        "type": "video",
+        "label": "Love poems read aloud",
+        "url": "https://www.youtube.com/results?search_query=most+beautiful+love+poems+read+aloud"
+      }
+    ]
+  },
+  {
+    "id": "culture-066",
+    "category": "Culture & Taste",
+    "title": "The Documentary That Opened a Door",
+    "prompt": "What documentary or nonfiction work cracked open a subject you knew nothing about and left you obsessed? Take me down the rabbit hole.",
+    "followups": [
+      "What did you go and read or watch next?",
+      "Did it change a habit or opinion?",
+      "What subject would you want us to fall into together?"
+    ],
+    "spark": "Filmmaker Werner Herzog seeks what he calls 'ecstatic truth' — a deeper reality that raw facts alone can never reach.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Werner Herzog",
+        "url": "https://en.wikipedia.org/wiki/Werner_Herzog"
+      },
+      {
+        "type": "video",
+        "label": "Best documentaries of all time",
+        "url": "https://www.youtube.com/results?search_query=best+documentaries+that+changed+how+I+see+the+world"
+      },
+      {
+        "type": "podcast",
+        "label": "Documentary deep-dives",
+        "url": "https://www.google.com/search?q=documentary+filmmaking+storytelling+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-067",
+    "category": "Culture & Taste",
+    "title": "The Fragrance of a Memory",
+    "prompt": "Is there a smell — a perfume, a food, rain on pavement, a person — that hurls you back in time more powerfully than any photo? Describe the journey.",
+    "followups": [
+      "Whose scent do you still carry in memory?",
+      "Do you wear a scent on purpose to be remembered?",
+      "What smell means 'home' to you now?"
+    ],
+    "spark": "Smell is the only sense wired directly to the brain's memory and emotion centers, bypassing the usual filters entirely.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Why smell triggers memory",
+        "url": "https://news.google.com/search?q=why+smell+triggers+strong+memories+science"
+      },
+      {
+        "type": "video",
+        "label": "The science of scent and memory",
+        "url": "https://www.youtube.com/results?search_query=smell+and+memory+neuroscience"
+      },
+      {
+        "type": "podcast",
+        "label": "On scent",
+        "url": "https://www.google.com/search?q=perfume+scent+memory+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-068",
+    "category": "Culture & Taste",
+    "title": "The Thing You'd Make If You Were Fearless",
+    "prompt": "If you knew no one would ever judge it and you couldn't fail, what would you create? Describe it in loving detail as if it already exists.",
+    "followups": [
+      "What's the fear really protecting you from?",
+      "Who's the imaginary critic in your head?",
+      "What tiny first step could make it real?"
+    ],
+    "spark": "Rubin writes that 'the ability to look deeply is the root of creativity' — and the courage to share is the harder, second act.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Creative Act — Rick Rubin",
+        "url": "https://www.goodreads.com/search?q=The+Creative+Act+Rick+Rubin"
+      },
+      {
+        "type": "video",
+        "label": "Overcoming creative fear",
+        "url": "https://www.youtube.com/results?search_query=overcoming+fear+of+creating+art"
+      },
+      {
+        "type": "podcast",
+        "label": "On creative courage",
+        "url": "https://www.google.com/search?q=creative+courage+vulnerability+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-069",
+    "category": "Culture & Taste",
+    "title": "The Restaurant Table",
+    "prompt": "Describe your ideal restaurant night out — the place, the light, the company, the courses. What makes a meal out feel like an event, not just eating?",
+    "followups": [
+      "Do you want to try somewhere new or return to a favorite?",
+      "Is it the food or the ritual of it?",
+      "What's the best table we've ever shared?"
+    ],
+    "spark": "Chef Danny Meyer built a restaurant empire on 'enlightened hospitality' — the belief that how a guest feels outlasts what they ate.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Danny Meyer",
+        "url": "https://en.wikipedia.org/wiki/Danny_Meyer"
+      },
+      {
+        "type": "book",
+        "label": "Setting the Table",
+        "url": "https://www.goodreads.com/search?q=Setting+the+Table+Danny+Meyer"
+      },
+      {
+        "type": "video",
+        "label": "What makes a great restaurant",
+        "url": "https://www.youtube.com/results?search_query=what+makes+a+restaurant+experience+special"
+      }
+    ]
+  },
+  {
+    "id": "culture-070",
+    "category": "Culture & Taste",
+    "title": "The Line You'd Steal",
+    "prompt": "What's a line of dialogue, a lyric, or a sentence so good you wish you'd written it? Say it, and tell me why it's perfect.",
+    "followups": [
+      "What does it get exactly right?",
+      "Do you quote it in real life?",
+      "What would you want written on our epitaph?"
+    ],
+    "spark": "Nabokov believed a reader should feel 'a tingle in the spine' — the physical proof that a sentence has done its work.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Vladimir Nabokov",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Nabokov"
+      },
+      {
+        "type": "video",
+        "label": "Greatest lines in film",
+        "url": "https://www.youtube.com/results?search_query=greatest+movie+lines+of+all+time"
+      },
+      {
+        "type": "article",
+        "label": "Best sentences in literature",
+        "url": "https://news.google.com/search?q=most+beautiful+sentences+in+literature"
+      }
+    ]
+  },
+  {
+    "id": "culture-071",
+    "category": "Culture & Taste",
+    "title": "Nature as Art",
+    "prompt": "Do you experience landscapes — mountains, oceans, a single tree — the way you experience art? What natural scene has taken your breath away?",
+    "followups": [
+      "Do you want to capture it or just be in it?",
+      "Is nature more moving than anything human-made?",
+      "Where in nature should we stand together someday?"
+    ],
+    "spark": "The philosopher Edmund Burke separated the 'beautiful' from the 'sublime' — the second being beauty mixed with a thrilling touch of terror.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Edmund Burke",
+        "url": "https://en.wikipedia.org/wiki/Edmund_Burke"
+      },
+      {
+        "type": "video",
+        "label": "The sublime in nature",
+        "url": "https://www.youtube.com/results?search_query=the+sublime+nature+awe+philosophy"
+      },
+      {
+        "type": "instagram",
+        "label": "#naturephotography",
+        "url": "https://www.instagram.com/explore/tags/naturephotography/"
+      }
+    ]
+  },
+  {
+    "id": "culture-072",
+    "category": "Culture & Taste",
+    "title": "The Playlist of You",
+    "prompt": "If you made a five-song playlist that was a portrait of your soul — not your favorites, but you — what's on it, and what's the thread?",
+    "followups": [
+      "Which song is the most 'secretly you'?",
+      "Would you play it for someone new, or keep it hidden?",
+      "Which of my songs would you add?"
+    ],
+    "spark": "The BBC's Desert Island Discs has asked guests to choose eight songs for eighty years, because the choices reveal a life like nothing else.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Desert Island Discs",
+        "url": "https://en.wikipedia.org/wiki/Desert_Island_Discs"
+      },
+      {
+        "type": "video",
+        "label": "Songs that define you",
+        "url": "https://www.youtube.com/results?search_query=songs+that+describe+who+you+are"
+      },
+      {
+        "type": "podcast",
+        "label": "Desert Island Discs",
+        "url": "https://www.google.com/search?q=Desert+Island+Discs+BBC+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-073",
+    "category": "Culture & Taste",
+    "title": "The Craft You'd Learn",
+    "prompt": "Is there a skill or art form — pottery, piano, painting, bread — you'd love to be a beginner at again? What's stopping you from starting badly?",
+    "followups": [
+      "When did you last let yourself be a novice?",
+      "What draws you to that particular craft?",
+      "Should we take a class together and both be terrible?"
+    ],
+    "spark": "The 'beginner's mind' in Zen — shoshin — treats being an amateur as a gift: 'in the beginner's mind there are many possibilities.'",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Shoshin (beginner's mind)",
+        "url": "https://en.wikipedia.org/wiki/Shoshin"
+      },
+      {
+        "type": "video",
+        "label": "The joy of being a beginner",
+        "url": "https://www.youtube.com/results?search_query=why+you+should+embrace+being+a+beginner"
+      },
+      {
+        "type": "instagram",
+        "label": "#learningsomethingnew",
+        "url": "https://www.instagram.com/explore/tags/learningsomethingnew/"
+      }
+    ]
+  },
+  {
+    "id": "culture-074",
+    "category": "Culture & Taste",
+    "title": "Art in Hard Times",
+    "prompt": "When life has been hardest, what art did you reach for — the song, film, or book that got you through? What did it give you that people couldn't?",
+    "followups": [
+      "Do you still associate it with the pain, or has it healed?",
+      "Would you recommend it, or is it too personal?",
+      "What would you hand me on my worst day?"
+    ],
+    "spark": "Leonard Cohen sang, 'There is a crack in everything — that's how the light gets in.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Leonard Cohen",
+        "url": "https://en.wikipedia.org/wiki/Leonard_Cohen"
+      },
+      {
+        "type": "video",
+        "label": "Music that helps in hard times",
+        "url": "https://www.youtube.com/results?search_query=songs+that+helped+people+through+hard+times"
+      },
+      {
+        "type": "podcast",
+        "label": "Art and healing",
+        "url": "https://www.google.com/search?q=art+music+healing+grief+podcast"
+      }
+    ]
+  },
+  {
+    "id": "culture-075",
+    "category": "Culture & Taste",
+    "title": "The Trend You Called Early",
+    "prompt": "What music, film, or cultural thing did you love before everyone else — or, be honest, love only after everyone else? How do you relate to being 'ahead'?",
+    "followups": [
+      "Did you feel smug or lonely being early?",
+      "Is there joy in loving something obscure?",
+      "Do you care about being first, or just being right?"
+    ],
+    "spark": "The sociologist Malcolm Gladwell described 'mavens' — people who obsessively spot and spread the next thing before it's cool.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Malcolm Gladwell",
+        "url": "https://en.wikipedia.org/wiki/Malcolm_Gladwell"
+      },
+      {
+        "type": "book",
+        "label": "The Tipping Point",
+        "url": "https://www.goodreads.com/search?q=The+Tipping+Point+Malcolm+Gladwell"
+      },
+      {
+        "type": "video",
+        "label": "How trends spread",
+        "url": "https://www.youtube.com/results?search_query=how+cultural+trends+spread"
+      }
+    ]
+  },
+  {
+    "id": "culture-076",
+    "category": "Culture & Taste",
+    "title": "The Image You'd Make",
+    "prompt": "If you could paint, photograph, or film one single image to hang in the world forever, what would it be a picture of? Describe every detail.",
+    "followups": [
+      "Why that image above all others?",
+      "Is it something real or imagined?",
+      "Would I be in it?"
+    ],
+    "spark": "Photographer Henri Cartier-Bresson chased the 'decisive moment' — the split second when everything in the frame aligns into meaning.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Henri Cartier-Bresson",
+        "url": "https://en.wikipedia.org/wiki/Henri_Cartier-Bresson"
+      },
+      {
+        "type": "video",
+        "label": "The decisive moment explained",
+        "url": "https://www.youtube.com/results?search_query=Henri+Cartier-Bresson+decisive+moment+photography"
+      },
+      {
+        "type": "instagram",
+        "label": "#fineartphotography",
+        "url": "https://www.instagram.com/explore/tags/fineartphotography/"
+      }
+    ]
+  },
+  {
+    "id": "culture-077",
+    "category": "Culture & Taste",
+    "title": "What You'd Save From the Fire",
+    "prompt": "Setting people and pets aside — if your home were burning and you could grab one object of beauty or meaning, what would you carry out?",
+    "followups": [
+      "Is it worth money or only worth memory?",
+      "Who gave it to you or where did it come from?",
+      "What would you be devastated to lose that isn't 'yours'?"
+    ],
+    "spark": "The Japanese practice of danshari — decluttering as a spiritual act — asks which objects truly 'spark joy' enough to keep.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Marie Kondo",
+        "url": "https://en.wikipedia.org/wiki/Marie_Kondo"
+      },
+      {
+        "type": "article",
+        "label": "The objects we'd save",
+        "url": "https://news.google.com/search?q=what+would+you+save+from+a+house+fire+objects"
+      },
+      {
+        "type": "video",
+        "label": "On meaningful objects",
+        "url": "https://www.youtube.com/results?search_query=objects+that+hold+meaning+sentimental"
+      }
+    ]
+  },
+  {
+    "id": "culture-078",
+    "category": "Culture & Taste",
+    "title": "The Genre-Bender",
+    "prompt": "What's a work that refuses to sit in one category — part this, part that — and delights you precisely because it breaks the rules? Why do we love the uncategorizable?",
+    "followups": [
+      "Do you trust things that don't fit a box?",
+      "Are you a rule-follower or rule-breaker in your own taste?",
+      "What about us doesn't fit a box?"
+    ],
+    "spark": "Rubin argues the most original work often comes from ignoring genre entirely: 'The best ideas come from a place beyond thought.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Creative Act — Rick Rubin",
+        "url": "https://www.goodreads.com/search?q=The+Creative+Act+Rick+Rubin"
+      },
+      {
+        "type": "video",
+        "label": "Genre-defying art",
+        "url": "https://www.youtube.com/results?search_query=art+that+breaks+genre+boundaries"
+      },
+      {
+        "type": "article",
+        "label": "Against categories",
+        "url": "https://news.google.com/search?q=genre+bending+art+defying+categories"
+      }
+    ]
+  },
+  {
+    "id": "culture-079",
+    "category": "Culture & Taste",
+    "title": "The Museum of You and Me",
+    "prompt": "If someone curated an exhibition about our relationship, what would the rooms be, and what would the centerpiece — the thing they'd put on the poster — be?",
+    "followups": [
+      "What's the object that tells our whole story?",
+      "What would the exhibition be titled?",
+      "Which room would be hardest to walk through?"
+    ],
+    "spark": "Marina Abramović's exhibit 'The Artist Is Present' had strangers sit across from her in silence — many wept, undone by simply being seen.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Marina Abramović",
+        "url": "https://en.wikipedia.org/wiki/Marina_Abramović"
+      },
+      {
+        "type": "video",
+        "label": "The Artist Is Present",
+        "url": "https://www.youtube.com/results?search_query=Marina+Abramovic+The+Artist+Is+Present+moma"
+      },
+      {
+        "type": "article",
+        "label": "Relationships as art",
+        "url": "https://news.google.com/search?q=relationships+turned+into+art+exhibitions"
+      }
+    ]
+  },
+  {
+    "id": "culture-080",
+    "category": "Culture & Taste",
+    "title": "The Legacy Playlist",
+    "prompt": "When you're gone, what would you want to be remembered as loving — the art, music, and beauty that were unmistakably yours? What's the taste you'd leave behind?",
+    "followups": [
+      "What would you hate to be misremembered for?",
+      "What did loving these things give your life?",
+      "What would you want us remembered for loving together?"
+    ],
+    "spark": "Rick Rubin writes that a life of paying attention is itself the creative act: 'To live as an artist is a way of being in the world.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Creative Act — Rick Rubin",
+        "url": "https://www.goodreads.com/search?q=The+Creative+Act+Rick+Rubin"
+      },
+      {
+        "type": "video",
+        "label": "On leaving a legacy of taste",
+        "url": "https://www.youtube.com/results?search_query=what+we+leave+behind+legacy+meaning"
+      },
+      {
+        "type": "podcast",
+        "label": "On a life well-lived",
+        "url": "https://www.google.com/search?q=living+a+meaningful+creative+life+podcast"
+      }
+    ]
+  }
+]

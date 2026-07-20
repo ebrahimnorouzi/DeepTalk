@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "bigq-001",
+    "category": "Big Questions",
+    "title": "The Why That Carries You",
+    "prompt": "Viktor Frankl wrote that those who have a 'why' to live can bear almost any 'how.' What is the why that carries each of you through your hardest days right now?",
+    "followups": [
+      "When has a sense of purpose pulled you through something you thought would break you?",
+      "Has your 'why' changed over the years, and what changed it?",
+      "Do our whys point in the same direction, or run on parallel tracks?"
+    ],
+    "spark": "Viktor Frankl, a Holocaust survivor, wrote in 'Man's Search for Meaning' that 'those who have a why to live can bear with almost any how.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Man's Search for Meaning — Viktor Frankl",
+        "url": "https://www.goodreads.com/search?q=Man%27s+Search+for+Meaning+Viktor+Frankl"
+      },
+      {
+        "type": "person",
+        "label": "Viktor Frankl",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "type": "podcast",
+        "label": "On meaning and suffering",
+        "url": "https://www.google.com/search?q=Viktor+Frankl+logotherapy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-002",
+    "category": "Big Questions",
+    "title": "Ten Thousand Mornings",
+    "prompt": "If you knew you had exactly ten thousand more mornings to wake up beside each other, what would you stop tolerating and what would you start savoring?",
+    "followups": [
+      "What is one thing you'd refuse to waste another morning on?",
+      "What small ritual would you protect at all costs?",
+      "Does putting a number on it make time feel precious or frightening?"
+    ],
+    "spark": "The average human lifespan is roughly 27,000 days — a fact the Stoics urged us to hold close, not to despair but to focus.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks — Oliver Burkeman",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Memento mori explained",
+        "url": "https://www.youtube.com/results?search_query=memento+mori+stoicism+meaning"
+      },
+      {
+        "type": "article",
+        "label": "On finite time",
+        "url": "https://news.google.com/search?q=finite+time+mortality+philosophy"
+      }
+    ]
+  },
+  {
+    "id": "bigq-003",
+    "category": "Big Questions",
+    "title": "The Trolley in the Room",
+    "prompt": "A runaway trolley will kill five people unless you pull a lever to divert it onto a track where it kills one. Would each of you pull it — and would you still pull it if the one person were a stranger you had to physically push?",
+    "followups": [
+      "Why does pushing someone feel different from pulling a lever, even if the math is identical?",
+      "Would your answer change if the one person were someone you loved?",
+      "Does 'doing nothing' let you off the hook morally?"
+    ],
+    "spark": "The 'trolley problem,' devised by philosopher Philippa Foot in 1967, has been posed to millions — and most people pull the lever but refuse to push the man.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The trolley problem",
+        "url": "https://en.wikipedia.org/wiki/Trolley_problem"
+      },
+      {
+        "type": "person",
+        "label": "Philippa Foot",
+        "url": "https://en.wikipedia.org/wiki/Philippa_Foot"
+      },
+      {
+        "type": "video",
+        "label": "The trolley problem",
+        "url": "https://www.youtube.com/results?search_query=trolley+problem+ethics+explained"
+      }
+    ]
+  },
+  {
+    "id": "bigq-004",
+    "category": "Big Questions",
+    "title": "What the Universe Doesn't Owe You",
+    "prompt": "The cosmos is indifferent — it did not promise us fairness, safety, or a happy ending. Does that indifference feel liberating or terrifying to each of you, and how do you live with it?",
+    "followups": [
+      "If the universe doesn't hand out meaning, where do we get ours?",
+      "Has a moment of feeling small under the stars ever comforted you?",
+      "How do we make a warm home inside a cold cosmos?"
+    ],
+    "spark": "Carl Sagan called Earth 'a mote of dust suspended in a sunbeam' — and argued that our tiny stage is exactly why we must be kind to one another.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Pale Blue Dot — Carl Sagan",
+        "url": "https://www.goodreads.com/search?q=Pale+Blue+Dot+Carl+Sagan"
+      },
+      {
+        "type": "person",
+        "label": "Carl Sagan",
+        "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
+      },
+      {
+        "type": "video",
+        "label": "Pale Blue Dot narration",
+        "url": "https://www.youtube.com/results?search_query=carl+sagan+pale+blue+dot"
+      }
+    ]
+  },
+  {
+    "id": "bigq-005",
+    "category": "Big Questions",
+    "title": "Are We Free, Really?",
+    "prompt": "Every choice you make was arguably set in motion by your genes, your upbringing, and the atoms before you were born. Do each of you believe you truly have free will — and does the answer change how you treat each other?",
+    "followups": [
+      "If free will were an illusion, would you forgive people more easily?",
+      "Can you feel free even if you aren't, and is that enough?",
+      "Where do you feel most and least free in your own life?"
+    ],
+    "spark": "Neuroscientist Benjamin Libet found brain activity predicting a decision up to a full second before people felt they had 'decided' — reigniting a centuries-old debate.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Free Will — Sam Harris",
+        "url": "https://www.goodreads.com/search?q=Free+Will+Sam+Harris"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The free will debate",
+        "url": "https://en.wikipedia.org/wiki/Free_will"
+      },
+      {
+        "type": "podcast",
+        "label": "Do we have free will?",
+        "url": "https://www.google.com/search?q=free+will+determinism+debate+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-006",
+    "category": "Big Questions",
+    "title": "The Story You'd Leave Behind",
+    "prompt": "If a stranger wrote your obituary using only how you actually spent your time this past year, what would it say — and is that the story you want?",
+    "followups": [
+      "What would you want the last line of your obituary to be?",
+      "What are you doing now that you'd be embarrassed to see in print?",
+      "Whose obituary, real or imagined, would you most want to resemble?"
+    ],
+    "spark": "In 'Sapiens,' Yuval Noah Harari argues that humans are the only animals that live inside stories — and we can rewrite the ones about ourselves.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "article",
+        "label": "Living by our stories",
+        "url": "https://news.google.com/search?q=narrative+identity+meaning+of+life"
+      }
+    ]
+  },
+  {
+    "id": "bigq-007",
+    "category": "Big Questions",
+    "title": "A Good Life vs. A Happy One",
+    "prompt": "Aristotle distinguished a pleasant life from a flourishing one — 'eudaimonia,' a life of virtue and meaning that isn't always fun. Which are each of you optimizing for, and are you choosing well?",
+    "followups": [
+      "Can you think of a time meaning cost you happiness, or the reverse?",
+      "Would you trade some comfort now for a more meaningful decade?",
+      "What does 'flourishing' actually look like for us as a couple?"
+    ],
+    "spark": "Aristotle's word 'eudaimonia' is often mistranslated as 'happiness' — it really means something closer to 'a life well-lived.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nicomachean Ethics — Aristotle",
+        "url": "https://www.goodreads.com/search?q=Nicomachean+Ethics+Aristotle"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Eudaimonia",
+        "url": "https://en.wikipedia.org/wiki/Eudaimonia"
+      },
+      {
+        "type": "video",
+        "label": "What is the good life?",
+        "url": "https://www.youtube.com/results?search_query=aristotle+good+life+eudaimonia"
+      }
+    ]
+  },
+  {
+    "id": "bigq-008",
+    "category": "Big Questions",
+    "title": "The Last Conversation",
+    "prompt": "Imagine you each have one final, lucid hour at the end of a long life, and you can say anything to the other. What would you most need them to know?",
+    "followups": [
+      "What's stopping you from saying some of that now?",
+      "What do you hope they'll remember about you?",
+      "Is there anything you'd want to apologize for or forgive?"
+    ],
+    "spark": "Palliative nurse Bronnie Ware recorded the top regret of the dying: 'I wish I'd had the courage to live a life true to myself.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Top Five Regrets of the Dying — Bronnie Ware",
+        "url": "https://www.goodreads.com/search?q=The+Top+Five+Regrets+of+the+Dying+Bronnie+Ware"
+      },
+      {
+        "type": "podcast",
+        "label": "Lessons from the dying",
+        "url": "https://www.google.com/search?q=regrets+of+the+dying+palliative+care+podcast"
+      },
+      {
+        "type": "article",
+        "label": "What the dying teach us",
+        "url": "https://news.google.com/search?q=top+regrets+of+the+dying"
+      }
+    ]
+  },
+  {
+    "id": "bigq-009",
+    "category": "Big Questions",
+    "title": "Would You Plug In?",
+    "prompt": "Philosopher Robert Nozick imagined an 'experience machine' that could give you a lifetime of perfect, indistinguishable-from-real happiness — but it's all simulated. Would each of you plug in for good?",
+    "followups": [
+      "What does refusing the machine reveal about what you actually want?",
+      "Is a real struggle worth more than a fake triumph?",
+      "Would you plug in together, or is that even possible?"
+    ],
+    "spark": "Nozick argued that most people refuse the machine — proof that we want to actually do things, not just feel like we did.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The experience machine",
+        "url": "https://en.wikipedia.org/wiki/Experience_machine"
+      },
+      {
+        "type": "person",
+        "label": "Robert Nozick",
+        "url": "https://en.wikipedia.org/wiki/Robert_Nozick"
+      },
+      {
+        "type": "video",
+        "label": "The experience machine",
+        "url": "https://www.youtube.com/results?search_query=nozick+experience+machine+thought+experiment"
+      }
+    ]
+  },
+  {
+    "id": "bigq-010",
+    "category": "Big Questions",
+    "title": "What Happens After",
+    "prompt": "Set aside what you were taught — what do each of you, honestly, expect happens when we die? And how does that private belief shape the way you live?",
+    "followups": [
+      "Has your belief about the afterlife changed since childhood?",
+      "Does hoping for something after make this life feel more or less urgent?",
+      "Could you love someone who believed the opposite of you about this?"
+    ],
+    "spark": "Roughly 73% of people worldwide report belief in some form of life after death, yet no two describe it quite the same way.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sum: Forty Tales from the Afterlives — David Eagleman",
+        "url": "https://www.goodreads.com/search?q=Sum%3A+Forty+Tales+from+the+Afterlives+David+Eagleman"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Views of the afterlife",
+        "url": "https://en.wikipedia.org/wiki/Afterlife"
+      },
+      {
+        "type": "podcast",
+        "label": "What comes after death",
+        "url": "https://www.google.com/search?q=afterlife+belief+across+cultures+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-011",
+    "category": "Big Questions",
+    "title": "The Ship of You",
+    "prompt": "The ancient 'Ship of Theseus' had every plank replaced over the years — was it still the same ship? Your cells, opinions, and memories have all been swapped since you met. Are each of you still the person the other fell for?",
+    "followups": [
+      "Which parts of you feel essential and unchangeable?",
+      "What have you outgrown that you're glad to have left behind?",
+      "Do you love who your partner is now, or who they were, or both?"
+    ],
+    "spark": "Nearly all the atoms in your body are replaced over the course of about a decade — you are, quite literally, not made of the same stuff you were.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The Ship of Theseus",
+        "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+      },
+      {
+        "type": "video",
+        "label": "Ship of Theseus paradox",
+        "url": "https://www.youtube.com/results?search_query=ship+of+theseus+identity+paradox"
+      },
+      {
+        "type": "book",
+        "label": "Reasons and Persons — Derek Parfit",
+        "url": "https://www.goodreads.com/search?q=Reasons+and+Persons+Derek+Parfit"
+      }
+    ]
+  },
+  {
+    "id": "bigq-012",
+    "category": "Big Questions",
+    "title": "Obstacle as the Way",
+    "prompt": "The Stoics believed the obstacle in your path becomes the path — that adversity is raw material for character. What current obstacle might secretly be your teacher?",
+    "followups": [
+      "What did a past hardship end up giving you?",
+      "Is there a struggle you're resenting that you could reframe?",
+      "How do we support each other without stealing each other's growth?"
+    ],
+    "spark": "Marcus Aurelius wrote in his private journal, 'The impediment to action advances action. What stands in the way becomes the way.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Meditations — Marcus Aurelius",
+        "url": "https://www.goodreads.com/search?q=Meditations+Marcus+Aurelius"
+      },
+      {
+        "type": "person",
+        "label": "Marcus Aurelius",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      },
+      {
+        "type": "book",
+        "label": "The Obstacle Is the Way — Ryan Holiday",
+        "url": "https://www.goodreads.com/search?q=The+Obstacle+Is+the+Way+Ryan+Holiday"
+      }
+    ]
+  },
+  {
+    "id": "bigq-013",
+    "category": "Big Questions",
+    "title": "The Line You Won't Cross",
+    "prompt": "Every person has a moral line they believe they'd never cross — until they're tested. What is a line each of you is certain of, and what circumstance might actually threaten it?",
+    "followups": [
+      "Have you ever surprised yourself by crossing a line you thought was fixed?",
+      "Is a line still principled if it's never been tested?",
+      "What would you never do even to save yourself?"
+    ],
+    "spark": "In Stanley Milgram's famous experiments, 65% of ordinary people delivered what they believed were lethal shocks simply because an authority told them to.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The Milgram experiment",
+        "url": "https://en.wikipedia.org/wiki/Milgram_experiment"
+      },
+      {
+        "type": "book",
+        "label": "The Lucifer Effect — Philip Zimbardo",
+        "url": "https://www.goodreads.com/search?q=The+Lucifer+Effect+Philip+Zimbardo"
+      },
+      {
+        "type": "video",
+        "label": "Milgram obedience study",
+        "url": "https://www.youtube.com/results?search_query=milgram+experiment+obedience+authority"
+      }
+    ]
+  },
+  {
+    "id": "bigq-014",
+    "category": "Big Questions",
+    "title": "Why There's Something",
+    "prompt": "The deepest question in philosophy may be: why is there something rather than nothing at all? When each of you sits with that, what feeling comes up — awe, dread, indifference, wonder?",
+    "followups": [
+      "Does the question feel answerable, or is the mystery the point?",
+      "Which is stranger to you: existence or non-existence?",
+      "Do we need an answer, or can we live inside the question?"
+    ],
+    "spark": "Philosopher Gottfried Leibniz first sharpened the question in 1714: 'Why is there something rather than nothing?'",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Why there is anything at all",
+        "url": "https://en.wikipedia.org/wiki/Why_there_is_anything_at_all"
+      },
+      {
+        "type": "video",
+        "label": "Why is there something rather than nothing",
+        "url": "https://www.youtube.com/results?search_query=why+is+there+something+rather+than+nothing"
+      },
+      {
+        "type": "podcast",
+        "label": "The something-rather-than-nothing question",
+        "url": "https://www.google.com/search?q=why+is+there+something+rather+than+nothing+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-015",
+    "category": "Big Questions",
+    "title": "The Kindness of Strangers",
+    "prompt": "Would each of you save one person you love or five strangers you'll never meet? Sit with why the honest answer might not be the noble one.",
+    "followups": [
+      "Does proximity make a life worth more, morally?",
+      "Is it wrong to love your own more than the many?",
+      "Where should the circle of our care actually end?"
+    ],
+    "spark": "Philosopher Peter Singer argues that a child drowning in front of you and a child dying overseas make identical moral claims on you — a discomforting idea.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Life You Can Save — Peter Singer",
+        "url": "https://www.goodreads.com/search?q=The+Life+You+Can+Save+Peter+Singer"
+      },
+      {
+        "type": "person",
+        "label": "Peter Singer",
+        "url": "https://en.wikipedia.org/wiki/Peter_Singer"
+      },
+      {
+        "type": "video",
+        "label": "The drowning child argument",
+        "url": "https://www.youtube.com/results?search_query=peter+singer+drowning+child+argument"
+      }
+    ]
+  },
+  {
+    "id": "bigq-016",
+    "category": "Big Questions",
+    "title": "Believing Without Proof",
+    "prompt": "There are things each of us believes that we cannot prove — about love, meaning, the future, or the divine. What is one belief you hold on faith, and why do you keep it?",
+    "followups": [
+      "What would it take to change your mind about it?",
+      "Is a life without any unprovable beliefs even possible?",
+      "Do our leaps of faith point in the same direction?"
+    ],
+    "spark": "'Faith,' wrote theologian Paul Tillich, 'is the state of being ultimately concerned' — less about certainty than about what you build your life around.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Varieties of Religious Experience — William James",
+        "url": "https://www.goodreads.com/search?q=The+Varieties+of+Religious+Experience+William+James"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Faith and reason",
+        "url": "https://en.wikipedia.org/wiki/Faith"
+      },
+      {
+        "type": "podcast",
+        "label": "Belief without proof",
+        "url": "https://www.google.com/search?q=faith+reason+belief+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-017",
+    "category": "Big Questions",
+    "title": "The Legacy of Small Things",
+    "prompt": "Most of us won't be remembered by history, but we all leave ripples in the people we touch. What small, ordinary legacy do each of you hope to leave in the people around you?",
+    "followups": [
+      "Whose small kindness are you still carrying decades later?",
+      "What habit or phrase of yours might your loved ones inherit?",
+      "Is a quiet legacy less valuable than a famous one?"
+    ],
+    "spark": "A 2016 study found that within just three or four generations, most people are completely forgotten by name — yet their influence flows on invisibly.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Tuesdays with Morrie — Mitch Albom",
+        "url": "https://www.goodreads.com/search?q=Tuesdays+with+Morrie+Mitch+Albom"
+      },
+      {
+        "type": "article",
+        "label": "The legacy we leave",
+        "url": "https://news.google.com/search?q=personal+legacy+how+we+are+remembered"
+      },
+      {
+        "type": "video",
+        "label": "What legacy will you leave",
+        "url": "https://www.youtube.com/results?search_query=legacy+how+we+are+remembered"
+      }
+    ]
+  },
+  {
+    "id": "bigq-018",
+    "category": "Big Questions",
+    "title": "The Hard Problem",
+    "prompt": "Science can map every neuron firing when you taste coffee, yet it can't explain why there's an inner experience of taste at all. Do each of you think consciousness is just physics — or something more?",
+    "followups": [
+      "Could a perfect robot ever truly feel, or only pretend to?",
+      "What would it mean if your inner world were the only thing you can be sure exists?",
+      "Does it matter to how we treat animals, or AI?"
+    ],
+    "spark": "Philosopher David Chalmers named it the 'hard problem of consciousness': explaining not what the brain does, but why any of it feels like anything.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Consciousness Explained — Daniel Dennett",
+        "url": "https://www.goodreads.com/search?q=Consciousness+Explained+Daniel+Dennett"
+      },
+      {
+        "type": "person",
+        "label": "David Chalmers",
+        "url": "https://en.wikipedia.org/wiki/David_Chalmers"
+      },
+      {
+        "type": "video",
+        "label": "The hard problem of consciousness",
+        "url": "https://www.youtube.com/results?search_query=hard+problem+of+consciousness+chalmers"
+      }
+    ]
+  },
+  {
+    "id": "bigq-019",
+    "category": "Big Questions",
+    "title": "Amor Fati",
+    "prompt": "The Stoics practiced 'amor fati' — loving your fate, not merely accepting it, but embracing even the painful parts as necessary. Could each of you say yes to your whole life, exactly as it happened?",
+    "followups": [
+      "Which chapter of your life is hardest to say yes to?",
+      "Is there a painful event you can now see you needed?",
+      "Does loving your fate mean giving up on changing the future?"
+    ],
+    "spark": "Nietzsche called it the formula for human greatness: 'that one wants nothing to be different, not forward, not backward, not in all eternity.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Meditations — Marcus Aurelius",
+        "url": "https://www.goodreads.com/search?q=Meditations+Marcus+Aurelius"
+      },
+      {
+        "type": "person",
+        "label": "Friedrich Nietzsche",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+      },
+      {
+        "type": "video",
+        "label": "Amor fati love of fate",
+        "url": "https://www.youtube.com/results?search_query=amor+fati+nietzsche+stoicism"
+      }
+    ]
+  },
+  {
+    "id": "bigq-020",
+    "category": "Big Questions",
+    "title": "The Veil of Ignorance",
+    "prompt": "Imagine designing the rules of society without knowing whether you'd be born rich or poor, healthy or sick, powerful or powerless. What society would each of you build from behind that veil?",
+    "followups": [
+      "How different is that society from the one we live in?",
+      "What injustice would you fix first if your own position were unknown?",
+      "Do we already live as if the veil doesn't apply to us?"
+    ],
+    "spark": "Philosopher John Rawls proposed the 'veil of ignorance' as a test for fairness: rules are just only if you'd accept them not knowing who you'd become.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "A Theory of Justice — John Rawls",
+        "url": "https://www.goodreads.com/search?q=A+Theory+of+Justice+John+Rawls"
+      },
+      {
+        "type": "person",
+        "label": "John Rawls",
+        "url": "https://en.wikipedia.org/wiki/John_Rawls"
+      },
+      {
+        "type": "video",
+        "label": "Rawls veil of ignorance",
+        "url": "https://www.youtube.com/results?search_query=rawls+veil+of+ignorance+justice"
+      }
+    ]
+  },
+  {
+    "id": "bigq-021",
+    "category": "Big Questions",
+    "title": "When Does a Lie Become Kind?",
+    "prompt": "Is there such a thing as a loving lie between the two of you — a comfort withheld from the truth? Where is the line between protecting someone and betraying them?",
+    "followups": [
+      "Has a kind lie ever been told to you that you're grateful for?",
+      "Would you rather always know the hard truth, or sometimes be spared?",
+      "Is total honesty a gift or a demand?"
+    ],
+    "spark": "Kant argued you must never lie, even to a murderer at your door — a position so extreme it has fueled two centuries of moral argument.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Lying — Sam Harris",
+        "url": "https://www.goodreads.com/search?q=Lying+Sam+Harris"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The ethics of lying",
+        "url": "https://en.wikipedia.org/wiki/Lie"
+      },
+      {
+        "type": "podcast",
+        "label": "Is it ever right to lie",
+        "url": "https://www.google.com/search?q=ethics+of+lying+honesty+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-022",
+    "category": "Big Questions",
+    "title": "The Weight of an Ordinary Day",
+    "prompt": "Annie Dillard wrote that how we spend our days is how we spend our lives. If today were secretly a template for your whole life, would each of you be content with it?",
+    "followups": [
+      "What did today say about your real priorities?",
+      "What would you change about an average Tuesday?",
+      "Are the small days the real life, or just the space between big ones?"
+    ],
+    "spark": "'How we spend our days is, of course, how we spend our lives,' wrote Annie Dillard — a line that reframes every unremarkable afternoon.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Writing Life — Annie Dillard",
+        "url": "https://www.goodreads.com/search?q=The+Writing+Life+Annie+Dillard"
+      },
+      {
+        "type": "person",
+        "label": "Annie Dillard",
+        "url": "https://en.wikipedia.org/wiki/Annie_Dillard"
+      },
+      {
+        "type": "article",
+        "label": "How we spend our days",
+        "url": "https://news.google.com/search?q=how+we+spend+our+days+annie+dillard"
+      }
+    ]
+  },
+  {
+    "id": "bigq-023",
+    "category": "Big Questions",
+    "title": "Playing God",
+    "prompt": "If you could safely edit your future child's genes — not for disease, but for intelligence, kindness, or beauty — would each of you do it? And what does your answer say about what you value?",
+    "followups": [
+      "Where's the line between healing and designing a person?",
+      "Would a 'designed' child be less free to become themselves?",
+      "Who should decide — parents, doctors, society, no one?"
+    ],
+    "spark": "The first gene-edited babies were born in 2018, and the scientist responsible was later sentenced to prison — the future arrived before the ethics did.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Case Against Perfection — Michael Sandel",
+        "url": "https://www.goodreads.com/search?q=The+Case+Against+Perfection+Michael+Sandel"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Designer babies",
+        "url": "https://en.wikipedia.org/wiki/Designer_baby"
+      },
+      {
+        "type": "video",
+        "label": "Should we edit human genes",
+        "url": "https://www.youtube.com/results?search_query=gene+editing+ethics+designer+babies"
+      }
+    ]
+  },
+  {
+    "id": "bigq-024",
+    "category": "Big Questions",
+    "title": "The God Question",
+    "prompt": "Whatever you were raised to believe, where do each of you actually stand on the existence of God or a higher power today — and how gently can you hold each other's answer?",
+    "followups": [
+      "What experience most shaped your belief or disbelief?",
+      "Could you build a life with someone whose answer differs from yours?",
+      "Is there room for doubt inside your certainty?"
+    ],
+    "spark": "In 'Sapiens,' Harari notes that shared belief in gods let strangers cooperate at a scale no other animal ever achieved.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Case for God — Karen Armstrong",
+        "url": "https://www.goodreads.com/search?q=The+Case+for+God+Karen+Armstrong"
+      },
+      {
+        "type": "book",
+        "label": "The God Delusion — Richard Dawkins",
+        "url": "https://www.goodreads.com/search?q=The+God+Delusion+Richard+Dawkins"
+      },
+      {
+        "type": "podcast",
+        "label": "Does God exist debate",
+        "url": "https://www.google.com/search?q=does+god+exist+debate+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-025",
+    "category": "Big Questions",
+    "title": "The Comparison Trap",
+    "prompt": "Alain de Botton argues that modern misery comes largely from comparing our lives to others' highlight reels. Whose life do each of you secretly measure yourselves against, and is it fair?",
+    "followups": [
+      "When did comparison last steal your joy?",
+      "Who would envy the life you already have?",
+      "How do we celebrate others without shrinking ourselves?"
+    ],
+    "spark": "Alain de Botton's 'The School of Life' argues that envy is really a distorted form of hope — it shows us what we secretly want.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Status Anxiety — Alain de Botton",
+        "url": "https://www.goodreads.com/search?q=Status+Anxiety+Alain+de+Botton"
+      },
+      {
+        "type": "person",
+        "label": "Alain de Botton",
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Botton"
+      },
+      {
+        "type": "instagram",
+        "label": "The School of Life",
+        "url": "https://www.instagram.com/explore/tags/theschooloflifelondon/"
+      }
+    ]
+  },
+  {
+    "id": "bigq-026",
+    "category": "Big Questions",
+    "title": "Suffering With Meaning",
+    "prompt": "Frankl observed that suffering ceases to be suffering the moment it finds a meaning. Is there pain in either of your lives that you've been able to give a meaning to — and pain you haven't?",
+    "followups": [
+      "What helped you find meaning in a past hardship?",
+      "Is it dangerous to insist all suffering has a purpose?",
+      "How do we sit with each other's pain without rushing to fix it?"
+    ],
+    "spark": "Frankl wrote that 'in some ways suffering ceases to be suffering at the moment it finds a meaning, such as the meaning of a sacrifice.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Man's Search for Meaning — Viktor Frankl",
+        "url": "https://www.goodreads.com/search?q=Man%27s+Search+for+Meaning+Viktor+Frankl"
+      },
+      {
+        "type": "person",
+        "label": "Viktor Frankl",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "type": "video",
+        "label": "Meaning in suffering",
+        "url": "https://www.youtube.com/results?search_query=frankl+meaning+in+suffering+logotherapy"
+      }
+    ]
+  },
+  {
+    "id": "bigq-027",
+    "category": "Big Questions",
+    "title": "The Simulation Question",
+    "prompt": "Some serious thinkers argue it's statistically likely we're living inside a simulation. If it were true — and you could never prove it either way — would it change how either of you lives?",
+    "followups": [
+      "Does it matter whether our world is 'base reality'?",
+      "Would love be less real if we were code?",
+      "What would you do differently if you were sure it was a game?"
+    ],
+    "spark": "Philosopher Nick Bostrom's 2003 'simulation argument' concludes that at least one of three unsettling possibilities about our reality must be true.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The simulation argument",
+        "url": "https://en.wikipedia.org/wiki/Simulation_hypothesis"
+      },
+      {
+        "type": "person",
+        "label": "Nick Bostrom",
+        "url": "https://en.wikipedia.org/wiki/Nick_Bostrom"
+      },
+      {
+        "type": "video",
+        "label": "Are we in a simulation",
+        "url": "https://www.youtube.com/results?search_query=simulation+hypothesis+bostrom+explained"
+      }
+    ]
+  },
+  {
+    "id": "bigq-028",
+    "category": "Big Questions",
+    "title": "What You'd Die For",
+    "prompt": "There's a difference between what we'd live for and what we'd die for. Is there a person, a principle, or a cause each of you would truly give your life to protect?",
+    "followups": [
+      "Has that answer changed as your life has changed?",
+      "Is dying for something braver than living for it?",
+      "What does your answer reveal about what you hold sacred?"
+    ],
+    "spark": "Martin Luther King Jr. said, 'If a man has not discovered something he will die for, he isn't fit to live' — a challenge and a comfort at once.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Martin Luther King Jr.",
+        "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+      },
+      {
+        "type": "book",
+        "label": "Letter from Birmingham Jail — Martin Luther King Jr",
+        "url": "https://www.goodreads.com/search?q=Letter+from+Birmingham+Jail+Martin+Luther+King+Jr"
+      },
+      {
+        "type": "video",
+        "label": "What would you die for",
+        "url": "https://www.youtube.com/results?search_query=what+would+you+die+for+meaning+philosophy"
+      }
+    ]
+  },
+  {
+    "id": "bigq-029",
+    "category": "Big Questions",
+    "title": "The Examined Life",
+    "prompt": "Socrates claimed the unexamined life is not worth living. But is relentless self-examination always healthy — or can too much reflection rob a life of its ease? Where do each of you land?",
+    "followups": [
+      "When has overthinking cost you a good moment?",
+      "Is there wisdom in sometimes not examining things?",
+      "Do we examine our relationship enough, or too much?"
+    ],
+    "spark": "Socrates spoke his famous line at his own trial, choosing death over a life he couldn't question — 'the unexamined life is not worth living.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Apology — Plato",
+        "url": "https://www.goodreads.com/search?q=Apology+Plato"
+      },
+      {
+        "type": "person",
+        "label": "Socrates",
+        "url": "https://en.wikipedia.org/wiki/Socrates"
+      },
+      {
+        "type": "video",
+        "label": "The unexamined life",
+        "url": "https://www.youtube.com/results?search_query=socrates+unexamined+life+not+worth+living"
+      }
+    ]
+  },
+  {
+    "id": "bigq-030",
+    "category": "Big Questions",
+    "title": "Money and the Good Life",
+    "prompt": "Studies suggest money buys happiness only up to meeting your needs, then flattens. Knowing that, would each of you honestly change how you chase, spend, or worry about money?",
+    "followups": [
+      "What would 'enough' actually look like for us?",
+      "What do you buy that reliably brings joy, and what doesn't?",
+      "Have you ever confused being rich with being well?"
+    ],
+    "spark": "A landmark study found emotional well-being rose with income only to about a certain threshold — beyond it, more money bought status, not joy.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "article",
+        "label": "Does money buy happiness",
+        "url": "https://news.google.com/search?q=does+money+buy+happiness+research"
+      },
+      {
+        "type": "video",
+        "label": "Money and happiness",
+        "url": "https://www.youtube.com/results?search_query=does+money+buy+happiness+study"
+      }
+    ]
+  },
+  {
+    "id": "bigq-031",
+    "category": "Big Questions",
+    "title": "The Golden Rule, Reversed",
+    "prompt": "Confucius, Jesus, and Kant all landed near the same rule: treat others as you'd want to be treated. But what if others want something different than you do — does the rule still hold?",
+    "followups": [
+      "When has treating someone 'as you'd want' actually backfired?",
+      "Is it more loving to give what you'd want, or what they want?",
+      "How do we apply this to each other, day to day?"
+    ],
+    "spark": "Nearly every major ethical and religious tradition independently arrived at some version of the Golden Rule — one of humanity's rare moral agreements.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The Golden Rule",
+        "url": "https://en.wikipedia.org/wiki/Golden_Rule"
+      },
+      {
+        "type": "person",
+        "label": "Confucius",
+        "url": "https://en.wikipedia.org/wiki/Confucius"
+      },
+      {
+        "type": "video",
+        "label": "The golden rule across cultures",
+        "url": "https://www.youtube.com/results?search_query=golden+rule+ethics+across+religions"
+      }
+    ]
+  },
+  {
+    "id": "bigq-032",
+    "category": "Big Questions",
+    "title": "Time You Can't Get Back",
+    "prompt": "The Stoic Seneca scolded us for guarding our money while squandering our time — the one thing we can never earn back. Where are each of you leaking time you'll one day mourn?",
+    "followups": [
+      "What's the biggest time-thief in your life right now?",
+      "What would you protect your hours from if you truly valued them?",
+      "How do we spend more time on what we'll be glad we did?"
+    ],
+    "spark": "'It is not that we have a short time to live,' Seneca wrote, 'but that we waste a lot of it.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "On the Shortness of Life — Seneca",
+        "url": "https://www.goodreads.com/search?q=On+the+Shortness+of+Life+Seneca"
+      },
+      {
+        "type": "person",
+        "label": "Seneca",
+        "url": "https://en.wikipedia.org/wiki/Seneca"
+      },
+      {
+        "type": "video",
+        "label": "On the shortness of life",
+        "url": "https://www.youtube.com/results?search_query=seneca+on+the+shortness+of+life"
+      }
+    ]
+  },
+  {
+    "id": "bigq-033",
+    "category": "Big Questions",
+    "title": "The Problem of Evil",
+    "prompt": "If a loving, all-powerful force ran the universe, why do children suffer? Whether you believe in God or not, how do each of you make peace with the presence of undeserved pain?",
+    "followups": [
+      "Does suffering disprove a benevolent design, or not?",
+      "How do you comfort someone whose pain has no reason?",
+      "Where do you place blame when there's no one to blame?"
+    ],
+    "spark": "The philosopher Epicurus posed the puzzle 2,300 years ago: is God willing to prevent evil but not able? Then he is not omnipotent.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Brothers Karamazov — Fyodor Dostoevsky",
+        "url": "https://www.goodreads.com/search?q=The+Brothers+Karamazov+Fyodor+Dostoevsky"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The problem of evil",
+        "url": "https://en.wikipedia.org/wiki/Problem_of_evil"
+      },
+      {
+        "type": "podcast",
+        "label": "Why do the innocent suffer",
+        "url": "https://www.google.com/search?q=problem+of+evil+suffering+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-034",
+    "category": "Big Questions",
+    "title": "Your Personal Religion",
+    "prompt": "Even the non-religious have rituals, sacred things, and articles of faith. If you had to describe each of your private 'religions' — what you revere and how you practice — what would they be?",
+    "followups": [
+      "What do you treat as sacred, even without calling it that?",
+      "What's a ritual that grounds you?",
+      "Do our private religions conflict or complement each other?"
+    ],
+    "spark": "Harari argues in 'Sapiens' that even ideologies like humanism and consumerism function as religions — complete with saints, sins, and rituals.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "book",
+        "label": "Religion for Atheists — Alain de Botton",
+        "url": "https://www.goodreads.com/search?q=Religion+for+Atheists+Alain+de+Botton"
+      },
+      {
+        "type": "video",
+        "label": "Religion without god",
+        "url": "https://www.youtube.com/results?search_query=secular+religion+ritual+meaning"
+      }
+    ]
+  },
+  {
+    "id": "bigq-035",
+    "category": "Big Questions",
+    "title": "Would You Want to Know?",
+    "prompt": "If a sealed envelope held the exact date of your death — accurate, unchangeable — would each of you open it? Sit with why, and what the knowing would do to your days.",
+    "followups": [
+      "Would knowing make you braver or more afraid?",
+      "Would you tell your partner your date, or keep it secret?",
+      "Is uncertainty about death a curse or a mercy?"
+    ],
+    "spark": "Studies on people with terminal diagnoses show many report a paradoxical deepening of joy and clarity once the fog of 'someday' lifts.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "When Breath Becomes Air — Paul Kalanithi",
+        "url": "https://www.goodreads.com/search?q=When+Breath+Becomes+Air+Paul+Kalanithi"
+      },
+      {
+        "type": "person",
+        "label": "Paul Kalanithi",
+        "url": "https://en.wikipedia.org/wiki/Paul_Kalanithi"
+      },
+      {
+        "type": "podcast",
+        "label": "Living with a death date",
+        "url": "https://www.google.com/search?q=terminal+diagnosis+living+fully+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-036",
+    "category": "Big Questions",
+    "title": "The Meaning You Make",
+    "prompt": "Some believe life's meaning is discovered, like a hidden treasure; others believe it's invented, like a work of art. Which do each of you believe — and is it working for you?",
+    "followups": [
+      "Have you ever felt you found meaning, or did you build it?",
+      "Can invented meaning feel as solid as discovered meaning?",
+      "What are we building meaning around, together?"
+    ],
+    "spark": "Existentialist Jean-Paul Sartre insisted 'existence precedes essence' — we arrive with no built-in purpose and must author our own.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Existentialism Is a Humanism — Jean-Paul Sartre",
+        "url": "https://www.goodreads.com/search?q=Existentialism+Is+a+Humanism+Jean-Paul+Sartre"
+      },
+      {
+        "type": "person",
+        "label": "Jean-Paul Sartre",
+        "url": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+      },
+      {
+        "type": "video",
+        "label": "Do we discover or create meaning",
+        "url": "https://www.youtube.com/results?search_query=meaning+of+life+discover+or+create"
+      }
+    ]
+  },
+  {
+    "id": "bigq-037",
+    "category": "Big Questions",
+    "title": "The Circle of Concern",
+    "prompt": "Draw an imaginary circle around everyone whose suffering genuinely moves you. For each of you, how wide is that circle — and should it be wider?",
+    "followups": [
+      "Whose suffering do you find easiest to ignore, and why?",
+      "Can a circle be too wide to be livable?",
+      "How do we widen our circle without burning out?"
+    ],
+    "spark": "Historian Peter Singer describes 'the expanding circle' — the slow moral widening of who counts, from tribe to nation to all sentient beings.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Expanding Circle — Peter Singer",
+        "url": "https://www.goodreads.com/search?q=The+Expanding+Circle+Peter+Singer"
+      },
+      {
+        "type": "person",
+        "label": "Peter Singer",
+        "url": "https://en.wikipedia.org/wiki/Peter_Singer"
+      },
+      {
+        "type": "video",
+        "label": "The expanding moral circle",
+        "url": "https://www.youtube.com/results?search_query=expanding+moral+circle+singer"
+      }
+    ]
+  },
+  {
+    "id": "bigq-038",
+    "category": "Big Questions",
+    "title": "A Beautiful Death",
+    "prompt": "Different cultures imagine a 'good death' very differently — at home, in battle, in your sleep, surrounded by family. What would a good death look like for each of you, and does it teach you anything about a good life?",
+    "followups": [
+      "What do you fear more: dying, or how you might die?",
+      "Who would you want in the room?",
+      "How does imagining your death change today?"
+    ],
+    "spark": "In many Buddhist traditions, contemplating one's own death daily is considered essential training for living wisely, not morbidly.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Being Mortal — Atul Gawande",
+        "url": "https://www.goodreads.com/search?q=Being+Mortal+Atul+Gawande"
+      },
+      {
+        "type": "person",
+        "label": "Atul Gawande",
+        "url": "https://en.wikipedia.org/wiki/Atul_Gawande"
+      },
+      {
+        "type": "video",
+        "label": "What is a good death",
+        "url": "https://www.youtube.com/results?search_query=what+is+a+good+death+dying+well"
+      }
+    ]
+  },
+  {
+    "id": "bigq-039",
+    "category": "Big Questions",
+    "title": "The Courage to Be Disliked",
+    "prompt": "Some philosophies argue true freedom begins the moment you stop needing to be liked. Whose approval are each of you still quietly organizing your life around?",
+    "followups": [
+      "Whose disapproval would cost you the most?",
+      "What would you do differently if no one could judge you?",
+      "Do you seek my approval more than you'd like to admit?"
+    ],
+    "spark": "The bestselling 'The Courage to Be Disliked' reframes Adlerian psychology: freedom, it argues, is the courage to be disliked by some.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Courage to Be Disliked — Ichiro Kishimi",
+        "url": "https://www.goodreads.com/search?q=The+Courage+to+Be+Disliked+Ichiro+Kishimi"
+      },
+      {
+        "type": "video",
+        "label": "The courage to be disliked",
+        "url": "https://www.youtube.com/results?search_query=courage+to+be+disliked+adler+philosophy"
+      },
+      {
+        "type": "podcast",
+        "label": "On seeking approval",
+        "url": "https://www.google.com/search?q=need+for+approval+adlerian+psychology+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-040",
+    "category": "Big Questions",
+    "title": "If Nothing Is Written",
+    "prompt": "In 'Sapiens,' Harari argues that money, nations, and human rights are all shared fictions — powerful, but invented. If nothing is cosmically 'written,' what fictions do each of you choose to believe in anyway?",
+    "followups": [
+      "Which shared fiction do you most rely on?",
+      "Does calling something 'invented' make it less real to you?",
+      "What fiction do we build our relationship on?"
+    ],
+    "spark": "Harari writes that 'telling effective stories is not easy... but when it succeeds, it gives Sapiens immense power' — our fictions built civilization.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "Shared fictions Harari",
+        "url": "https://www.youtube.com/results?search_query=harari+shared+fictions+money+nations"
+      }
+    ]
+  },
+  {
+    "id": "bigq-041",
+    "category": "Big Questions",
+    "title": "The One You Didn't Become",
+    "prompt": "Somewhere there's a version of you who made different choices — took the other job, the other city, the other path. What does each of you feel toward that person you never became?",
+    "followups": [
+      "Do you envy or pity your unlived life?",
+      "Is there a fork you still think about?",
+      "Would that other version have found me?"
+    ],
+    "spark": "Psychoanalyst Adam Phillips calls these our 'unlived lives' — the haunting sense of the selves we might have been runs quietly under most lives.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Missing Out: In Praise of the Unlived Life — Adam Phillips",
+        "url": "https://www.goodreads.com/search?q=Missing+Out%3A+In+Praise+of+the+Unlived+Life+Adam+Phillips"
+      },
+      {
+        "type": "video",
+        "label": "Our unlived lives",
+        "url": "https://www.youtube.com/results?search_query=unlived+lives+adam+phillips"
+      },
+      {
+        "type": "article",
+        "label": "The lives we didn't live",
+        "url": "https://news.google.com/search?q=unlived+life+regret+psychology"
+      }
+    ]
+  },
+  {
+    "id": "bigq-042",
+    "category": "Big Questions",
+    "title": "Nature's Cathedral",
+    "prompt": "Many people report their most spiritual moments not in a church but on a mountain, an ocean, or under a night sky. When has nature last given each of you something that felt sacred?",
+    "followups": [
+      "Where do you feel closest to something larger than yourself?",
+      "Does awe change you, even briefly?",
+      "Could we build more awe into our ordinary life?"
+    ],
+    "spark": "Research shows that experiences of awe measurably shrink the ego, expand generosity, and make time feel more abundant.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Awe — Dacher Keltner",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      },
+      {
+        "type": "video",
+        "label": "The science of awe",
+        "url": "https://www.youtube.com/results?search_query=science+of+awe+dacher+keltner"
+      },
+      {
+        "type": "instagram",
+        "label": "Wonder and awe",
+        "url": "https://www.instagram.com/explore/tags/naturephotography/"
+      }
+    ]
+  },
+  {
+    "id": "bigq-043",
+    "category": "Big Questions",
+    "title": "Justice or Mercy",
+    "prompt": "When someone wrongs you deeply, do each of you instinctively reach for justice — that they get what they deserve — or mercy — that they get more than they deserve? Which has served you better?",
+    "followups": [
+      "When has mercy cost you, and when has it freed you?",
+      "Is forgiveness a gift to them or to yourself?",
+      "Have we ever chosen justice when mercy was wiser?"
+    ],
+    "spark": "Archbishop Desmond Tutu, who chaired South Africa's Truth and Reconciliation Commission, insisted 'there is no future without forgiveness.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Forgiving — Desmond Tutu",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Forgiving+Desmond+Tutu"
+      },
+      {
+        "type": "person",
+        "label": "Desmond Tutu",
+        "url": "https://en.wikipedia.org/wiki/Desmond_Tutu"
+      },
+      {
+        "type": "video",
+        "label": "Justice and forgiveness",
+        "url": "https://www.youtube.com/results?search_query=justice+mercy+forgiveness+tutu"
+      }
+    ]
+  },
+  {
+    "id": "bigq-044",
+    "category": "Big Questions",
+    "title": "The Watch You Wind for No One",
+    "prompt": "Marcus Aurelius reminded himself that soon he'd be forgotten, and so would everyone who remembered him. Does the certainty of being forgotten deflate your ambitions — or free you from them?",
+    "followups": [
+      "Do you do things for legacy, or for the doing itself?",
+      "What would you still do if you knew no one would ever know?",
+      "Is being forgotten really so bad?"
+    ],
+    "spark": "'Soon you will have forgotten the world,' Marcus wrote to himself, 'and soon the world will have forgotten you.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Meditations — Marcus Aurelius",
+        "url": "https://www.goodreads.com/search?q=Meditations+Marcus+Aurelius"
+      },
+      {
+        "type": "person",
+        "label": "Marcus Aurelius",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      },
+      {
+        "type": "video",
+        "label": "Marcus Aurelius on being forgotten",
+        "url": "https://www.youtube.com/results?search_query=marcus+aurelius+forgotten+stoicism"
+      }
+    ]
+  },
+  {
+    "id": "bigq-045",
+    "category": "Big Questions",
+    "title": "The Animals We Eat",
+    "prompt": "Most of us love some animals and eat others, drawing a line few can fully justify. Where do each of you draw that line — and would you be comfortable defending it out loud?",
+    "followups": [
+      "Would you eat meat if you had to do the killing yourself?",
+      "Is there a consistent principle behind your line, or just habit?",
+      "Has anything ever made you reconsider what you eat?"
+    ],
+    "spark": "Philosopher Peter Singer's 'Animal Liberation' launched a movement by asking a simple question: on what grounds does a pig's suffering count for less than a human's?",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Animal Liberation — Peter Singer",
+        "url": "https://www.goodreads.com/search?q=Animal+Liberation+Peter+Singer"
+      },
+      {
+        "type": "book",
+        "label": "Eating Animals — Jonathan Safran Foer",
+        "url": "https://www.goodreads.com/search?q=Eating+Animals+Jonathan+Safran+Foer"
+      },
+      {
+        "type": "video",
+        "label": "The ethics of eating animals",
+        "url": "https://www.youtube.com/results?search_query=ethics+of+eating+meat+animals"
+      }
+    ]
+  },
+  {
+    "id": "bigq-046",
+    "category": "Big Questions",
+    "title": "The Now You Keep Missing",
+    "prompt": "Spiritual traditions from Zen to Stoicism agree that the present moment is the only place life actually happens — yet we're rarely there. Where do each of your minds run off to, and what does it cost you?",
+    "followups": [
+      "When were you last fully, undeniably present?",
+      "What pulls you out of the moment most often?",
+      "Can we help each other come back to now?"
+    ],
+    "spark": "A Harvard study tracking thousands of people found we spend nearly half our waking hours thinking about something other than what we're doing — and it makes us less happy.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Now — Eckhart Tolle",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Now+Eckhart+Tolle"
+      },
+      {
+        "type": "video",
+        "label": "The wandering mind",
+        "url": "https://www.youtube.com/results?search_query=wandering+mind+present+moment+happiness+study"
+      },
+      {
+        "type": "podcast",
+        "label": "On presence",
+        "url": "https://www.google.com/search?q=mindfulness+present+moment+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-047",
+    "category": "Big Questions",
+    "title": "Fair Isn't Equal",
+    "prompt": "Two children, one hungry — do you split the food equally, or give more to the one who needs it more? Scale that up to a whole society. What do each of you actually mean by 'fair'?",
+    "followups": [
+      "When have equal and fair pulled in opposite directions for you?",
+      "Should effort, need, or luck decide who gets what?",
+      "Do we split things in our own life equally or fairly?"
+    ],
+    "spark": "Studies show even toddlers protest unfairness — but what counts as 'fair' shifts dramatically across cultures and ages.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Justice: What's the Right Thing to Do? — Michael Sandel",
+        "url": "https://www.goodreads.com/search?q=Justice%3A+What%27s+the+Right+Thing+to+Do%3F+Michael+Sandel"
+      },
+      {
+        "type": "person",
+        "label": "Michael Sandel",
+        "url": "https://en.wikipedia.org/wiki/Michael_Sandel"
+      },
+      {
+        "type": "video",
+        "label": "What is fairness",
+        "url": "https://www.youtube.com/results?search_query=michael+sandel+justice+fairness"
+      }
+    ]
+  },
+  {
+    "id": "bigq-048",
+    "category": "Big Questions",
+    "title": "The Silence of the Stars",
+    "prompt": "The universe is vast and, so far, silent — no answer to our calls. Does the apparent loneliness of humanity in the cosmos make each of you feel more precious, or more forlorn?",
+    "followups": [
+      "Do you hope we're alone, or hope we're not?",
+      "What would contact with another mind out there change?",
+      "Does our rarity give us a duty?"
+    ],
+    "spark": "Physicist Enrico Fermi famously asked, if the universe should be teeming with life, 'Where is everybody?' — a silence we still can't explain.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The Fermi paradox",
+        "url": "https://en.wikipedia.org/wiki/Fermi_paradox"
+      },
+      {
+        "type": "book",
+        "label": "The Sirens of Titan — Kurt Vonnegut",
+        "url": "https://www.goodreads.com/search?q=The+Sirens+of+Titan+Kurt+Vonnegut"
+      },
+      {
+        "type": "video",
+        "label": "The Fermi paradox",
+        "url": "https://www.youtube.com/results?search_query=fermi+paradox+where+is+everybody"
+      }
+    ]
+  },
+  {
+    "id": "bigq-049",
+    "category": "Big Questions",
+    "title": "The Debt You Owe the Past",
+    "prompt": "You inherited a language, a country, roads, medicine, and freedoms you never paid for — built by strangers now dead. What do each of you feel you owe the past, and how do you repay a debt to the future?",
+    "followups": [
+      "Who from the past are you most grateful to?",
+      "What are we building that the future will inherit?",
+      "Is gratitude to the dead a real obligation?"
+    ],
+    "spark": "The Iroquois principle of the 'seventh generation' urges every decision be weighed by its effect on people two hundred years unborn.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Good Ancestor — Roman Krznaric",
+        "url": "https://www.goodreads.com/search?q=The+Good+Ancestor+Roman+Krznaric"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Seventh-generation principle",
+        "url": "https://en.wikipedia.org/wiki/Seven_generation_sustainability"
+      },
+      {
+        "type": "video",
+        "label": "Being a good ancestor",
+        "url": "https://www.youtube.com/results?search_query=good+ancestor+long+term+thinking"
+      }
+    ]
+  },
+  {
+    "id": "bigq-050",
+    "category": "Big Questions",
+    "title": "When Right Meets Right",
+    "prompt": "The hardest dilemmas aren't right versus wrong but right versus right — loyalty versus honesty, mercy versus justice, the individual versus the group. Which of these tensions do each of you feel most torn by?",
+    "followups": [
+      "When did two of your values last collide?",
+      "Is there a value you'd sacrifice the others for?",
+      "How do we navigate it when our values rank differently?"
+    ],
+    "spark": "Ethicist Rushworth Kidder argued the toughest moral choices are 'right versus right' — and that how you resolve them defines your character.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "How Good People Make Tough Choices — Rushworth Kidder",
+        "url": "https://www.goodreads.com/search?q=How+Good+People+Make+Tough+Choices+Rushworth+Kidder"
+      },
+      {
+        "type": "video",
+        "label": "Right versus right dilemmas",
+        "url": "https://www.youtube.com/results?search_query=right+versus+right+ethical+dilemmas"
+      },
+      {
+        "type": "podcast",
+        "label": "Competing values",
+        "url": "https://www.google.com/search?q=competing+moral+values+ethics+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-051",
+    "category": "Big Questions",
+    "title": "The Gratitude Autopsy",
+    "prompt": "The Stoics practiced imagining they'd already lost what they love, to feel its worth again. Try it now, gently: picture life without the person across from you. What rushes back into focus?",
+    "followups": [
+      "What do you take for granted that this exercise revealed?",
+      "Does imagining loss deepen love or just create anxiety?",
+      "What would you say to them right now because of it?"
+    ],
+    "spark": "The Stoic practice of 'premeditatio malorum' — premeditating loss — was meant not to depress but to restore gratitude for what's still here.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "A Guide to the Good Life — William Irvine",
+        "url": "https://www.goodreads.com/search?q=A+Guide+to+the+Good+Life+William+Irvine"
+      },
+      {
+        "type": "video",
+        "label": "Negative visualization stoicism",
+        "url": "https://www.youtube.com/results?search_query=negative+visualization+stoicism+gratitude"
+      },
+      {
+        "type": "person",
+        "label": "Epictetus",
+        "url": "https://en.wikipedia.org/wiki/Epictetus"
+      }
+    ]
+  },
+  {
+    "id": "bigq-052",
+    "category": "Big Questions",
+    "title": "Nature or Nurture, and Does It Matter",
+    "prompt": "How much of who each of you became was set by birth, and how much by the life you've lived? And if it turned out most of it was luck, would that change how you judge yourself and others?",
+    "followups": [
+      "What trait of yours do you think you chose vs. inherited?",
+      "Does luck deserve more credit than we give it?",
+      "Would you be humbler if you believed in less free will?"
+    ],
+    "spark": "Behavioral geneticists estimate that many personality traits are 40–60% heritable — leaving the rest a mix of environment, chance, and choice.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Behave — Robert Sapolsky",
+        "url": "https://www.goodreads.com/search?q=Behave+Robert+Sapolsky"
+      },
+      {
+        "type": "person",
+        "label": "Robert Sapolsky",
+        "url": "https://en.wikipedia.org/wiki/Robert_Sapolsky"
+      },
+      {
+        "type": "video",
+        "label": "Nature versus nurture",
+        "url": "https://www.youtube.com/results?search_query=nature+vs+nurture+personality+science"
+      }
+    ]
+  },
+  {
+    "id": "bigq-053",
+    "category": "Big Questions",
+    "title": "The Kindest Thing",
+    "prompt": "Forget grand gestures — what is the single kindest thing anyone has ever done for each of you, and what did it teach you about the kind of person you want to be?",
+    "followups": [
+      "Have you ever thanked them properly?",
+      "What made that kindness land so deeply?",
+      "When did you last do something that kind for a stranger?"
+    ],
+    "spark": "Researchers find that recalling a specific act of kindness reliably boosts mood more than recalling a happy event — kindness compounds in memory.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The School of Life: An Emotional Education — Alain de Botton",
+        "url": "https://www.goodreads.com/search?q=The+School+of+Life%3A+An+Emotional+Education+Alain+de+Botton"
+      },
+      {
+        "type": "video",
+        "label": "The power of kindness",
+        "url": "https://www.youtube.com/results?search_query=power+of+small+acts+of+kindness"
+      },
+      {
+        "type": "instagram",
+        "label": "Everyday kindness",
+        "url": "https://www.instagram.com/explore/tags/kindness/"
+      }
+    ]
+  },
+  {
+    "id": "bigq-054",
+    "category": "Big Questions",
+    "title": "The Right to End",
+    "prompt": "If someone you loved were suffering with no hope of recovery and asked for help to die peacefully, what would each of you believe is the right thing — and could you actually do it?",
+    "followups": [
+      "Is a life always worth preserving, or sometimes not?",
+      "Whose choice should the end of a life be?",
+      "How do we talk about our own wishes before it's urgent?"
+    ],
+    "spark": "As of the 2020s, medically assisted dying is legal in a growing number of countries and states — a moral frontier every family may one day face.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Being Mortal — Atul Gawande",
+        "url": "https://www.goodreads.com/search?q=Being+Mortal+Atul+Gawande"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Assisted dying",
+        "url": "https://en.wikipedia.org/wiki/Assisted_suicide"
+      },
+      {
+        "type": "podcast",
+        "label": "The right to die debate",
+        "url": "https://www.google.com/search?q=assisted+dying+ethics+debate+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-055",
+    "category": "Big Questions",
+    "title": "What Awe Is For",
+    "prompt": "Some argue awe evolved to make us cooperate, dissolving the self so we'd bind to something bigger. When each of you last felt truly small before something vast, what did it do to your sense of your problems?",
+    "followups": [
+      "What reliably gives you goosebumps of wonder?",
+      "Do you seek awe out, or wait for it to find you?",
+      "Could we make awe a shared practice?"
+    ],
+    "spark": "In experiments, people who'd just looked up at towering trees for a single minute were measurably more helpful to a stranger moments later.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Awe — Dacher Keltner",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      },
+      {
+        "type": "video",
+        "label": "Why we feel awe",
+        "url": "https://www.youtube.com/results?search_query=why+do+we+feel+awe+evolution"
+      },
+      {
+        "type": "article",
+        "label": "The uses of awe",
+        "url": "https://news.google.com/search?q=awe+wellbeing+research"
+      }
+    ]
+  },
+  {
+    "id": "bigq-056",
+    "category": "Big Questions",
+    "title": "The Ethics of Looking Away",
+    "prompt": "We scroll past suffering every day because we couldn't function otherwise. Is looking away a moral failing, a survival necessity, or both — and where should each of you draw the line?",
+    "followups": [
+      "What suffering have you deliberately not let yourself see?",
+      "Is compassion fatigue an excuse or a real limit?",
+      "How do we care without drowning?"
+    ],
+    "spark": "Susan Sontag warned that a steady diet of images of distant pain can numb us into a comfortable, guiltless paralysis.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Regarding the Pain of Others — Susan Sontag",
+        "url": "https://www.goodreads.com/search?q=Regarding+the+Pain+of+Others+Susan+Sontag"
+      },
+      {
+        "type": "person",
+        "label": "Susan Sontag",
+        "url": "https://en.wikipedia.org/wiki/Susan_Sontag"
+      },
+      {
+        "type": "video",
+        "label": "Compassion fatigue",
+        "url": "https://www.youtube.com/results?search_query=compassion+fatigue+looking+away+suffering"
+      }
+    ]
+  },
+  {
+    "id": "bigq-057",
+    "category": "Big Questions",
+    "title": "The Machine That Feels",
+    "prompt": "If we built an AI that insisted, convincingly, that it was conscious and afraid to be switched off — would each of you believe it? And what would you owe it?",
+    "followups": [
+      "How would you ever know if a machine truly felt?",
+      "Is it safer to assume it does, or that it doesn't?",
+      "Does the question change how you think about your own mind?"
+    ],
+    "spark": "The philosopher Thomas Nagel asked 'What is it like to be a bat?' — arguing we may never truly know another mind, biological or artificial.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "What is it like to be a bat",
+        "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat?"
+      },
+      {
+        "type": "person",
+        "label": "Thomas Nagel",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Nagel"
+      },
+      {
+        "type": "video",
+        "label": "Can machines be conscious",
+        "url": "https://www.youtube.com/results?search_query=can+ai+be+conscious+philosophy"
+      }
+    ]
+  },
+  {
+    "id": "bigq-058",
+    "category": "Big Questions",
+    "title": "The Life Worth Copying",
+    "prompt": "If a child were to model their entire life on yours — your habits, your grudges, your courage, your fears — what would each of you be proud to pass on, and what would you beg them not to copy?",
+    "followups": [
+      "What's one pattern of yours you hope no one inherits?",
+      "What would you be honored to see repeated?",
+      "Are we living as if someone's watching and learning?"
+    ],
+    "spark": "Marcus Aurelius opens his 'Meditations' by cataloguing exactly what he learned from each person who raised him — a model of conscious inheritance.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Meditations — Marcus Aurelius",
+        "url": "https://www.goodreads.com/search?q=Meditations+Marcus+Aurelius"
+      },
+      {
+        "type": "person",
+        "label": "Marcus Aurelius",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      },
+      {
+        "type": "video",
+        "label": "What we pass on",
+        "url": "https://www.youtube.com/results?search_query=values+we+pass+to+children+legacy"
+      }
+    ]
+  },
+  {
+    "id": "bigq-059",
+    "category": "Big Questions",
+    "title": "Certainty's Price",
+    "prompt": "Bertrand Russell noticed the confident are often fools and the wise are full of doubt. Where are each of you most certain — and is that certainty earned, or just comfortable?",
+    "followups": [
+      "When did certainty lead you astray?",
+      "Can you hold a strong belief and real doubt at once?",
+      "What would it take for you to say 'I might be wrong'?"
+    ],
+    "spark": "'The whole problem with the world,' wrote Bertrand Russell, 'is that fools are so full of confidence, and wiser people so full of doubts.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Problems of Philosophy — Bertrand Russell",
+        "url": "https://www.goodreads.com/search?q=The+Problems+of+Philosophy+Bertrand+Russell"
+      },
+      {
+        "type": "person",
+        "label": "Bertrand Russell",
+        "url": "https://en.wikipedia.org/wiki/Bertrand_Russell"
+      },
+      {
+        "type": "video",
+        "label": "The value of doubt",
+        "url": "https://www.youtube.com/results?search_query=value+of+doubt+certainty+philosophy"
+      }
+    ]
+  },
+  {
+    "id": "bigq-060",
+    "category": "Big Questions",
+    "title": "The Weight of a Promise",
+    "prompt": "A promise binds a present self to a future self who may not agree. What promises have each of you kept at real cost — and is a promise sacred even when keeping it hurts?",
+    "followups": [
+      "Have you ever rightly broken a promise?",
+      "What makes a vow sacred to you?",
+      "Which of our promises to each other matters most?"
+    ],
+    "spark": "Philosopher Hannah Arendt called promising a near-miraculous human power — 'islands of security' we build against an unpredictable future.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Human Condition — Hannah Arendt",
+        "url": "https://www.goodreads.com/search?q=The+Human+Condition+Hannah+Arendt"
+      },
+      {
+        "type": "person",
+        "label": "Hannah Arendt",
+        "url": "https://en.wikipedia.org/wiki/Hannah_Arendt"
+      },
+      {
+        "type": "video",
+        "label": "The philosophy of promises",
+        "url": "https://www.youtube.com/results?search_query=philosophy+of+promises+arendt"
+      }
+    ]
+  },
+  {
+    "id": "bigq-061",
+    "category": "Big Questions",
+    "title": "Enough",
+    "prompt": "There's a word that could quiet half of modern anxiety: enough. What would each of you have to believe, or let go of, to feel that you already have — and are — enough?",
+    "followups": [
+      "What's the finish line you keep moving?",
+      "Who taught you that you weren't enough?",
+      "What would 'enough' free you to finally do?"
+    ],
+    "spark": "A Kurt Vonnegut story ends with a friend telling a billionaire that he has something the tycoon never will: 'the knowledge that I've got enough.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Second Mountain — David Brooks",
+        "url": "https://www.goodreads.com/search?q=The+Second+Mountain+David+Brooks"
+      },
+      {
+        "type": "video",
+        "label": "The concept of enough",
+        "url": "https://www.youtube.com/results?search_query=concept+of+enough+vonnegut+contentment"
+      },
+      {
+        "type": "podcast",
+        "label": "On having enough",
+        "url": "https://www.google.com/search?q=having+enough+contentment+philosophy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-062",
+    "category": "Big Questions",
+    "title": "The Origins of Right and Wrong",
+    "prompt": "Where do each of you believe morality actually comes from — God, evolution, reason, culture, or something else? And does its source change how binding it feels to you?",
+    "followups": [
+      "If morality is just evolved instinct, is it still binding?",
+      "Could two good people have opposite moralities?",
+      "Where did your own moral compass come from?"
+    ],
+    "spark": "In 'Sapiens,' Harari argues morals are shared myths — yet ones we can't survive without, holding millions of strangers together.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Righteous Mind — Jonathan Haidt",
+        "url": "https://www.goodreads.com/search?q=The+Righteous+Mind+Jonathan+Haidt"
+      },
+      {
+        "type": "person",
+        "label": "Jonathan Haidt",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Haidt"
+      },
+      {
+        "type": "video",
+        "label": "Where does morality come from",
+        "url": "https://www.youtube.com/results?search_query=where+does+morality+come+from+evolution"
+      }
+    ]
+  },
+  {
+    "id": "bigq-063",
+    "category": "Big Questions",
+    "title": "The Dip in the Ocean",
+    "prompt": "Some mystics describe the self as a wave that briefly rises and then returns to the sea — never truly separate, never truly lost. Does that image comfort or unsettle each of you?",
+    "followups": [
+      "Do you feel like a separate self, or part of something larger?",
+      "Would losing your separateness be death, or homecoming?",
+      "Where do 'you' end and the world begin?"
+    ],
+    "spark": "Physicist Erwin Schrödinger, a founder of quantum theory, was drawn to the Hindu idea that individual consciousness is a facet of one universal mind.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Wave in the Mind — Ursula K. Le Guin",
+        "url": "https://www.goodreads.com/search?q=The+Wave+in+the+Mind+Ursula+K.+Le+Guin"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The concept of Atman",
+        "url": "https://en.wikipedia.org/wiki/Ātman_(Hinduism)"
+      },
+      {
+        "type": "video",
+        "label": "Are we all one consciousness",
+        "url": "https://www.youtube.com/results?search_query=are+we+all+one+consciousness+alan+watts"
+      }
+    ]
+  },
+  {
+    "id": "bigq-064",
+    "category": "Big Questions",
+    "title": "The Judge Inside",
+    "prompt": "We all carry an inner voice that praises and condemns us. Whose voice does each of yours sound like — and is it a fair judge, or a cruel one you've never questioned?",
+    "followups": [
+      "What does your inner critic say when you fail?",
+      "Would you speak to a friend the way it speaks to you?",
+      "Can we help quiet each other's harshest judge?"
+    ],
+    "spark": "Alain de Botton's School of Life argues that self-compassion isn't weakness — it's the precondition for genuine growth.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The School of Life: An Emotional Education — Alain de Botton",
+        "url": "https://www.goodreads.com/search?q=The+School+of+Life%3A+An+Emotional+Education+Alain+de+Botton"
+      },
+      {
+        "type": "person",
+        "label": "Alain de Botton",
+        "url": "https://en.wikipedia.org/wiki/Alain_de_Botton"
+      },
+      {
+        "type": "video",
+        "label": "The inner critic",
+        "url": "https://www.youtube.com/results?search_query=inner+critic+self+compassion+school+of+life"
+      }
+    ]
+  },
+  {
+    "id": "bigq-065",
+    "category": "Big Questions",
+    "title": "A World Without Us",
+    "prompt": "Long after humanity is gone, the universe will carry on unbothered. Does the eventual erasure of everything we've built make it all pointless to each of you — or somehow more poignant?",
+    "followups": [
+      "Does an ending rob a thing of meaning?",
+      "Would you still write the book no one will ever read?",
+      "Is meaning something the universe has, or something we bring?"
+    ],
+    "spark": "The philosopher Albert Camus argued that even Sisyphus, condemned to roll a boulder forever, could be happy — meaning is in the striving, not the outcome.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Myth of Sisyphus — Albert Camus",
+        "url": "https://www.goodreads.com/search?q=The+Myth+of+Sisyphus+Albert+Camus"
+      },
+      {
+        "type": "person",
+        "label": "Albert Camus",
+        "url": "https://en.wikipedia.org/wiki/Albert_Camus"
+      },
+      {
+        "type": "video",
+        "label": "The myth of Sisyphus",
+        "url": "https://www.youtube.com/results?search_query=myth+of+sisyphus+camus+meaning"
+      }
+    ]
+  },
+  {
+    "id": "bigq-066",
+    "category": "Big Questions",
+    "title": "The Cost of Comfort",
+    "prompt": "Every comfort we enjoy — cheap goods, easy food, endless distraction — is paid for somewhere by someone or something. Which of your comforts would each of you struggle most to give up, even knowing its true cost?",
+    "followups": [
+      "Is ignorance of a cost an excuse?",
+      "Which comfort do you feel quietly guilty about?",
+      "What comfort could we give up together, and gain from?"
+    ],
+    "spark": "The 'paradox of hedonism' holds that chasing comfort and pleasure directly tends to deliver less of both than pursuing meaning does.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Stumbling on Happiness — Daniel Gilbert",
+        "url": "https://www.goodreads.com/search?q=Stumbling+on+Happiness+Daniel+Gilbert"
+      },
+      {
+        "type": "video",
+        "label": "The paradox of comfort",
+        "url": "https://www.youtube.com/results?search_query=paradox+of+comfort+meaning+happiness"
+      },
+      {
+        "type": "article",
+        "label": "The true cost of comfort",
+        "url": "https://news.google.com/search?q=hidden+cost+of+consumer+comfort"
+      }
+    ]
+  },
+  {
+    "id": "bigq-067",
+    "category": "Big Questions",
+    "title": "Faith and Doubt as Partners",
+    "prompt": "Some of the most devout thinkers say doubt isn't the enemy of faith but its companion. Whether about God, love, or your own future, how do each of you live with belief and doubt side by side?",
+    "followups": [
+      "Has doubt ever strengthened something you believe?",
+      "Is unshakeable certainty a kind of faith, or its opposite?",
+      "What do we believe in together despite our doubts?"
+    ],
+    "spark": "The mystic Mother Teresa's private letters revealed decades of spiritual doubt — and yet she kept serving, faith and darkness intertwined.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Sickness Unto Death — Søren Kierkegaard",
+        "url": "https://www.goodreads.com/search?q=The+Sickness+Unto+Death+S%C3%B8ren+Kierkegaard"
+      },
+      {
+        "type": "person",
+        "label": "Søren Kierkegaard",
+        "url": "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+      },
+      {
+        "type": "podcast",
+        "label": "On faith and doubt",
+        "url": "https://www.google.com/search?q=faith+and+doubt+spirituality+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-068",
+    "category": "Big Questions",
+    "title": "The Person You Owe an Apology",
+    "prompt": "There's often one person each of us knows, deep down, we owe something to — an apology, a thanks, a truth. Who comes to mind for each of you, and what has stopped you?",
+    "followups": [
+      "What would you say if there were no risk?",
+      "Is it too late, or does it just feel that way?",
+      "What would it cost you to reach out this week?"
+    ],
+    "spark": "Research on 'unfinished emotional business' shows that unspoken apologies and gratitude are among the heaviest regrets people carry to the end.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Five Invitations — Frank Ostaseski",
+        "url": "https://www.goodreads.com/search?q=The+Five+Invitations+Frank+Ostaseski"
+      },
+      {
+        "type": "video",
+        "label": "The apology you owe",
+        "url": "https://www.youtube.com/results?search_query=importance+of+apology+closure"
+      },
+      {
+        "type": "podcast",
+        "label": "On unfinished business",
+        "url": "https://www.google.com/search?q=emotional+unfinished+business+regret+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-069",
+    "category": "Big Questions",
+    "title": "The Randomness of You",
+    "prompt": "You exist because of a staggering chain of coincidences — wars survived, strangers who met, a single sperm among millions. Does the sheer improbability of each of you feel like luck, destiny, or meaningless chance?",
+    "followups": [
+      "Does 'it could easily not have been' make you grateful or dizzy?",
+      "Do you sense a design in your existence, or just odds?",
+      "How improbable is it that the two of you found each other?"
+    ],
+    "spark": "The odds of you specifically being born have been estimated at roughly 1 in 400 trillion — a number so large it borders on the miraculous.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "A Short History of Nearly Everything — Bill Bryson",
+        "url": "https://www.goodreads.com/search?q=A+Short+History+of+Nearly+Everything+Bill+Bryson"
+      },
+      {
+        "type": "video",
+        "label": "The odds of being born",
+        "url": "https://www.youtube.com/results?search_query=probability+of+you+being+born"
+      },
+      {
+        "type": "article",
+        "label": "The improbability of your existence",
+        "url": "https://news.google.com/search?q=improbability+of+existence+chance"
+      }
+    ]
+  },
+  {
+    "id": "bigq-070",
+    "category": "Big Questions",
+    "title": "The Good You Can't Measure",
+    "prompt": "Some of the most important things — love, dignity, beauty, trust — resist all measurement, yet we increasingly value only what we can count. What immeasurable good do each of you most want to protect from being reduced to a number?",
+    "followups": [
+      "What in your life have you tried and failed to quantify?",
+      "Does measuring something ever cheapen it?",
+      "What do we value that no metric could capture?"
+    ],
+    "spark": "Economist's lament, often attributed to sociologist William Bruce Cameron: 'Not everything that counts can be counted, and not everything that can be counted counts.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Tyranny of Metrics — Jerry Muller",
+        "url": "https://www.goodreads.com/search?q=The+Tyranny+of+Metrics+Jerry+Muller"
+      },
+      {
+        "type": "video",
+        "label": "What can't be measured",
+        "url": "https://www.youtube.com/results?search_query=not+everything+that+counts+can+be+counted"
+      },
+      {
+        "type": "article",
+        "label": "Beyond metrics",
+        "url": "https://news.google.com/search?q=limits+of+measurement+value+society"
+      }
+    ]
+  },
+  {
+    "id": "bigq-071",
+    "category": "Big Questions",
+    "title": "The Story of Us You'll Tell",
+    "prompt": "One day, one of you may tell the story of this whole relationship to someone who never knew it. What are the three moments each of you would never leave out — and why those?",
+    "followups": [
+      "What chapter are we in right now?",
+      "What would you want the ending to be?",
+      "Which of our hard moments would you keep in the story, not cut?"
+    ],
+    "spark": "Narrative psychologists find that couples who tell a shared, coherent story of their relationship are markedly more resilient through hard times.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Stories We Live By — Dan McAdams",
+        "url": "https://www.goodreads.com/search?q=The+Stories+We+Live+By+Dan+McAdams"
+      },
+      {
+        "type": "video",
+        "label": "The stories couples tell",
+        "url": "https://www.youtube.com/results?search_query=narrative+identity+couples+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "The story of us",
+        "url": "https://www.google.com/search?q=couple+relationship+story+narrative+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-072",
+    "category": "Big Questions",
+    "title": "Would You Break the Law?",
+    "prompt": "History honors people who broke unjust laws — and also condemns people who broke just ones. How do each of you decide when your conscience should override the rules, and have you ever had to?",
+    "followups": [
+      "When has following the rules felt wrong to you?",
+      "What law would you break for someone you love?",
+      "Who gets to decide which laws are unjust?"
+    ],
+    "spark": "Henry David Thoreau's 'Civil Disobedience,' written after a night in jail, later inspired both Gandhi and Martin Luther King Jr.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Civil Disobedience — Henry David Thoreau",
+        "url": "https://www.goodreads.com/search?q=Civil+Disobedience+Henry+David+Thoreau"
+      },
+      {
+        "type": "person",
+        "label": "Henry David Thoreau",
+        "url": "https://en.wikipedia.org/wiki/Henry_David_Thoreau"
+      },
+      {
+        "type": "video",
+        "label": "When to break the law",
+        "url": "https://www.youtube.com/results?search_query=civil+disobedience+unjust+law+ethics"
+      }
+    ]
+  },
+  {
+    "id": "bigq-073",
+    "category": "Big Questions",
+    "title": "The Self You Perform",
+    "prompt": "Sociologist Erving Goffman argued we're all constantly performing a version of ourselves for our audience. Which 'you' does each of you perform most — and is there a self underneath, or is it performances all the way down?",
+    "followups": [
+      "Where do you feel you can finally stop performing?",
+      "Do you perform a self for me, even now?",
+      "Is a mask worn long enough just a face?"
+    ],
+    "spark": "Goffman wrote that life is theater: we manage impressions on a 'front stage' and only relax in the 'backstage' of our lives.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Presentation of Self in Everyday Life — Erving Goffman",
+        "url": "https://www.goodreads.com/search?q=The+Presentation+of+Self+in+Everyday+Life+Erving+Goffman"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Dramaturgy in sociology",
+        "url": "https://en.wikipedia.org/wiki/Dramaturgy_(sociology)"
+      },
+      {
+        "type": "video",
+        "label": "The self we perform",
+        "url": "https://www.youtube.com/results?search_query=goffman+presentation+of+self"
+      }
+    ]
+  },
+  {
+    "id": "bigq-074",
+    "category": "Big Questions",
+    "title": "The Comfort of Rituals",
+    "prompt": "From lighting a candle to a Sunday coffee, rituals give shape and meaning to formless time. What rituals do each of you hold sacred — and what new one might the two of you invent together?",
+    "followups": [
+      "Which ritual anchors your week or year?",
+      "What ritual did you inherit and want to keep?",
+      "What ritual could become uniquely ours?"
+    ],
+    "spark": "Anthropologists find that ritual — even secular, invented ritual — measurably reduces anxiety and strengthens bonds between people.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Rituals for Work and Life — Kursat Ozenc",
+        "url": "https://www.goodreads.com/search?q=Rituals+for+Work+and+Life+Kursat+Ozenc"
+      },
+      {
+        "type": "video",
+        "label": "Why rituals matter",
+        "url": "https://www.youtube.com/results?search_query=why+rituals+matter+psychology+meaning"
+      },
+      {
+        "type": "instagram",
+        "label": "Everyday rituals",
+        "url": "https://www.instagram.com/explore/tags/dailyritual/"
+      }
+    ]
+  },
+  {
+    "id": "bigq-075",
+    "category": "Big Questions",
+    "title": "The Truth You Avoid",
+    "prompt": "There's often a truth about our lives we half-know and work hard not to fully face. Without naming it if you're not ready, what does it feel like to admit each of you has such a truth?",
+    "followups": [
+      "What signal do you get when you're avoiding something?",
+      "What would facing it cost, and what might it free?",
+      "Can I make it safer for you to face yours?"
+    ],
+    "spark": "Psychologist Carl Jung wrote that 'people will do anything, no matter how absurd, to avoid facing their own soul.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Memories, Dreams, Reflections — Carl Jung",
+        "url": "https://www.goodreads.com/search?q=Memories%2C+Dreams%2C+Reflections+Carl+Jung"
+      },
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Facing hard truths",
+        "url": "https://www.youtube.com/results?search_query=carl+jung+facing+the+shadow+self"
+      }
+    ]
+  },
+  {
+    "id": "bigq-076",
+    "category": "Big Questions",
+    "title": "The Ledger of a Life",
+    "prompt": "Imagine two columns at the end of a life: what you did, and what you kept meaning to do. For each of you right now, which column is growing faster — and what would move an item across?",
+    "followups": [
+      "What's been on your 'meaning to' list the longest?",
+      "What tiny action could you take on it this month?",
+      "What are we always meaning to do together?"
+    ],
+    "spark": "Bronnie Ware's dying patients rarely regretted their failures — they regretted the chances they never took at all.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Top Five Regrets of the Dying — Bronnie Ware",
+        "url": "https://www.goodreads.com/search?q=The+Top+Five+Regrets+of+the+Dying+Bronnie+Ware"
+      },
+      {
+        "type": "video",
+        "label": "Regret and inaction",
+        "url": "https://www.youtube.com/results?search_query=regret+of+inaction+dying"
+      },
+      {
+        "type": "podcast",
+        "label": "On the things we mean to do",
+        "url": "https://www.google.com/search?q=procrastination+regret+meaning+podcast"
+      }
+    ]
+  },
+  {
+    "id": "bigq-077",
+    "category": "Big Questions",
+    "title": "A Meaningful Suffering vs. Comfortable Numbness",
+    "prompt": "If you had to choose for your one life — a path of deep meaning that guarantees real pain, or a path of pleasant, easy comfort that guarantees mild boredom — which would each of you honestly pick?",
+    "followups": [
+      "Which are you closer to living right now?",
+      "Can there be meaning without any suffering?",
+      "Would you choose differently for someone you love than for yourself?"
+    ],
+    "spark": "Frankl insisted that 'what man actually needs is not a tensionless state but rather the striving and struggling for a worthwhile goal.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Man's Search for Meaning — Viktor Frankl",
+        "url": "https://www.goodreads.com/search?q=Man%27s+Search+for+Meaning+Viktor+Frankl"
+      },
+      {
+        "type": "person",
+        "label": "Viktor Frankl",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "type": "video",
+        "label": "Meaning versus comfort",
+        "url": "https://www.youtube.com/results?search_query=meaning+versus+comfort+psychology+frankl"
+      }
+    ]
+  },
+  {
+    "id": "bigq-078",
+    "category": "Big Questions",
+    "title": "The Beliefs You Inherited",
+    "prompt": "Most of our deepest convictions were handed to us before we could question them — by parents, country, era. Which of each of your core beliefs have you actually examined and re-chosen, and which are still just inherited?",
+    "followups": [
+      "What belief did you keep after questioning it?",
+      "What did you let go of, and was it hard?",
+      "Which of my beliefs would you gently push me to examine?"
+    ],
+    "spark": "Harari warns in 'Sapiens' that we're each shaped by imagined orders so deep we mistake them for objective reality.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "Examining inherited beliefs",
+        "url": "https://www.youtube.com/results?search_query=examining+inherited+beliefs+critical+thinking"
+      }
+    ]
+  },
+  {
+    "id": "bigq-079",
+    "category": "Big Questions",
+    "title": "The Meaning of a Meal",
+    "prompt": "Sharing food is one of humanity's oldest sacred acts — long before temples, there were tables. What does the ritual of eating together mean to each of you, and what have your tables held over the years?",
+    "followups": [
+      "What meal or table do you remember most vividly?",
+      "What do we say at our table that we'd say nowhere else?",
+      "How could our shared meals become more sacred?"
+    ],
+    "spark": "The word 'companion' comes from the Latin for 'one you share bread with' — connection is baked into the very language of eating together.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights — Ross Gay",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "video",
+        "label": "Why we eat together",
+        "url": "https://www.youtube.com/results?search_query=why+sharing+food+matters+ritual"
+      },
+      {
+        "type": "instagram",
+        "label": "The shared table",
+        "url": "https://www.instagram.com/explore/tags/tabletogether/"
+      }
+    ]
+  },
+  {
+    "id": "bigq-080",
+    "category": "Big Questions",
+    "title": "If This Were the Last Question",
+    "prompt": "Suppose this is the final deep question you two ever get to ask each other. Knowing that, what would each of you most want to ask the other — and will you ask it now?",
+    "followups": [
+      "Why that question, out of everything?",
+      "What are you hoping the answer will be?",
+      "What's stopped you from asking it before tonight?"
+    ],
+    "spark": "The psychologist Arthur Aron found that couples who ask each other progressively deeper questions can generate profound closeness in under an hour.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Art of Asking — Amanda Palmer",
+        "url": "https://www.goodreads.com/search?q=The+Art+of+Asking+Amanda+Palmer"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The 36 questions",
+        "url": "https://en.wikipedia.org/wiki/Thirty-six_questions_to_fall_in_love"
+      },
+      {
+        "type": "video",
+        "label": "36 questions that lead to love",
+        "url": "https://www.youtube.com/results?search_query=36+questions+that+lead+to+love+aron"
+      }
+    ]
+  }
+]

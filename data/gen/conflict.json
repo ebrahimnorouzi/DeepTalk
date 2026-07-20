@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "conflict-001",
+    "category": "Conflict & Repair",
+    "title": "Our First Real Fight",
+    "prompt": "Think back to the first serious argument we ever had. What was it really about underneath the surface topic, and what did you learn about me from how I handled it?",
+    "followups": [
+      "What did you wish you'd said differently that day?",
+      "Did that fight bring us closer or scare you a little?",
+      "What do we still do the same way when we clash?"
+    ],
+    "spark": "John Gottman found he could predict divorce with over 90% accuracy not from whether couples fight, but from how they fight.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Gottman on conflict",
+        "url": "https://www.youtube.com/results?search_query=Gottman+Institute+how+to+fight+better+couples"
+      },
+      {
+        "type": "person",
+        "label": "John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-002",
+    "category": "Conflict & Repair",
+    "title": "How We Argue",
+    "prompt": "Every couple has a signature style of conflict. If a stranger watched us disagree, how would they describe our pattern, and which parts of it would you want to change?",
+    "followups": [
+      "Who tends to escalate and who tends to withdraw?",
+      "Where did each of us learn to argue this way?",
+      "What's one rule we could adopt for our next disagreement?"
+    ],
+    "spark": "Gottman calls the recurring dance of pursuer and distancer the single most common conflict pattern in couples.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      },
+      {
+        "type": "podcast",
+        "label": "Fighting styles in relationships",
+        "url": "https://www.google.com/search?q=couples+conflict+pursuer+distancer+podcast"
+      },
+      {
+        "type": "article",
+        "label": "How couples argue research",
+        "url": "https://news.google.com/search?q=how+couples+argue+conflict+styles+research"
+      }
+    ]
+  },
+  {
+    "id": "conflict-003",
+    "category": "Conflict & Repair",
+    "title": "Complaint vs. Criticism",
+    "prompt": "Gottman distinguishes a complaint ('I felt hurt when you were late') from criticism ('you're always so selfish'). When do we slide from one into the other, and how does it land on you?",
+    "followups": [
+      "What criticism do you hear from me most often?",
+      "How could I raise the same issue as a complaint instead?",
+      "What's a criticism of yours you'd like to reword right now?"
+    ],
+    "spark": "The first of Gottman's 'Four Horsemen' is criticism: attacking your partner's character rather than a specific behavior.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "The Four Horsemen explained",
+        "url": "https://www.youtube.com/results?search_query=Gottman+Four+Horsemen+criticism+contempt"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The Four Horsemen (relationships)",
+        "url": "https://en.wikipedia.org/wiki/The_Four_Horsemen_of_the_Apocalypse"
+      }
+    ]
+  },
+  {
+    "id": "conflict-004",
+    "category": "Conflict & Repair",
+    "title": "The Most Dangerous Horseman",
+    "prompt": "Contempt — eye-rolls, sarcasm, mockery, feeling superior — is the strongest predictor of a relationship ending. Have either of us ever felt looked down on by the other, even in a small moment?",
+    "followups": [
+      "When do you feel least respected by me?",
+      "What builds the fondness that crowds contempt out?",
+      "How can we call a timeout when sarcasm creeps in?"
+    ],
+    "spark": "Gottman calls contempt 'sulfuric acid for love' and the number-one predictor of divorce.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Why contempt is so corrosive",
+        "url": "https://www.youtube.com/results?search_query=Gottman+contempt+predictor+divorce"
+      },
+      {
+        "type": "article",
+        "label": "Contempt in relationships",
+        "url": "https://news.google.com/search?q=contempt+relationships+Gottman+predictor"
+      }
+    ]
+  },
+  {
+    "id": "conflict-005",
+    "category": "Conflict & Repair",
+    "title": "The Reflex to Defend",
+    "prompt": "Defensiveness is really a way of saying 'the problem isn't me, it's you.' When you feel the urge to defend yourself with me, what are you usually trying to protect?",
+    "followups": [
+      "What accusation makes you most defensive?",
+      "Can you name one thing you could take responsibility for even mid-argument?",
+      "How does it feel when I get defensive instead of listening?"
+    ],
+    "spark": "The antidote to defensiveness, Gottman says, is accepting even a small slice of responsibility — 'You're right, I did forget.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Defensiveness antidote",
+        "url": "https://www.youtube.com/results?search_query=Gottman+defensiveness+antidote+take+responsibility"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "conflict-006",
+    "category": "Conflict & Repair",
+    "title": "When One of Us Shuts Down",
+    "prompt": "Stonewalling is what happens when someone gets so flooded they go silent and wall off. When have you hit that wall with me, and what did you need in that moment?",
+    "followups": [
+      "How can I tell when you're flooded versus just quiet?",
+      "What would a good 'pause and come back' signal look like for us?",
+      "How long do you actually need to calm down?"
+    ],
+    "spark": "When we're flooded, heart rates climb past 100 bpm and we literally can't process what a partner is saying — Gottman recommends a 20-minute break.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Stonewalling and flooding",
+        "url": "https://www.youtube.com/results?search_query=Gottman+stonewalling+flooding+self-soothing"
+      },
+      {
+        "type": "article",
+        "label": "Emotional flooding conflict",
+        "url": "https://news.google.com/search?q=emotional+flooding+relationship+conflict"
+      }
+    ]
+  },
+  {
+    "id": "conflict-007",
+    "category": "Conflict & Repair",
+    "title": "Repair Attempts",
+    "prompt": "A repair attempt is any small gesture — a joke, a touch, 'can we start over?' — that keeps a fight from spiraling. What repair attempts do we already make, and which ones do we miss?",
+    "followups": [
+      "What repair attempt of mine do you sometimes not notice?",
+      "Is there a phrase we could agree means 'I want to reconnect'?",
+      "When was the last time one of us saved a fight?"
+    ],
+    "spark": "Gottman found that the success of a couple's repair attempts — not the absence of conflict — is what separates happy from unhappy relationships.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Repair attempts in conflict",
+        "url": "https://www.youtube.com/results?search_query=Gottman+repair+attempts+couples"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-008",
+    "category": "Conflict & Repair",
+    "title": "What a Real Apology Sounds Like",
+    "prompt": "Harriet Lerner says a true apology centers the hurt person, not the one apologizing. Think of a time I apologized to you — did it actually land, and what would have made it feel complete?",
+    "followups": [
+      "What's the difference between 'I'm sorry you feel that way' and a real apology?",
+      "What do you most need to hear in an apology from me?",
+      "Is there anything I still owe you an apology for?"
+    ],
+    "spark": "Harriet Lerner: 'A good apology requires that you not put a limit on the hurt party's need to feel the loss and be angry.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "How to apologize well",
+        "url": "https://www.youtube.com/results?search_query=Harriet+Lerner+why+won't+you+apologize"
+      },
+      {
+        "type": "person",
+        "label": "Harriet Lerner",
+        "url": "https://en.wikipedia.org/wiki/Harriet_Lerner"
+      }
+    ]
+  },
+  {
+    "id": "conflict-009",
+    "category": "Conflict & Repair",
+    "title": "The Non-Apology",
+    "prompt": "'I'm sorry, but...' quietly cancels the apology that came before it. What non-apologies have you caught either of us using, and how do they make you feel?",
+    "followups": [
+      "Why is the word 'but' so dangerous in an apology?",
+      "Do you ever apologize just to end the conflict?",
+      "What would it take for you to apologize without defending yourself?"
+    ],
+    "spark": "Lerner warns that tacking 'but' onto an apology negates everything before it — the listener only hears the excuse.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "article",
+        "label": "The anatomy of a bad apology",
+        "url": "https://news.google.com/search?q=non-apology+sorry+but+psychology"
+      },
+      {
+        "type": "video",
+        "label": "Non-apologies explained",
+        "url": "https://www.youtube.com/results?search_query=why+won't+you+apologize+Lerner+non-apology"
+      }
+    ]
+  },
+  {
+    "id": "conflict-010",
+    "category": "Conflict & Repair",
+    "title": "The Work of Forgiveness",
+    "prompt": "Forgiveness isn't forgetting or excusing — it's choosing to release the grip a hurt has on you. What has been hardest for you to forgive me for, and where are you in that process now?",
+    "followups": [
+      "Does forgiving mean you have to trust again right away?",
+      "What helps you actually let go rather than just say you have?",
+      "Is there something you're still holding that you'd like to set down?"
+    ],
+    "spark": "Research suggests forgiveness lowers the forgiver's blood pressure and stress — it heals the one who grants it as much as the one who receives it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Forgive for Good",
+        "url": "https://www.goodreads.com/search?q=Forgive+for+Good+Fred+Luskin"
+      },
+      {
+        "type": "video",
+        "label": "The science of forgiveness",
+        "url": "https://www.youtube.com/results?search_query=science+of+forgiveness+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Forgiveness and health",
+        "url": "https://news.google.com/search?q=forgiveness+health+benefits+research"
+      }
+    ]
+  },
+  {
+    "id": "conflict-011",
+    "category": "Conflict & Repair",
+    "title": "The Ledger of Resentment",
+    "prompt": "Resentment is the residue of things we never said. If you kept an honest ledger of small hurts you've swallowed, what would be near the top, and why did you stay quiet?",
+    "followups": [
+      "What makes it easier to swallow a hurt than to name it?",
+      "Which resentment, if we cleared it, would lighten you most?",
+      "How can we make it safer to speak up sooner?"
+    ],
+    "spark": "Therapists often say resentment is 'the tax you pay on unspoken expectations.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "Letting go of resentment",
+        "url": "https://www.youtube.com/results?search_query=letting+go+of+resentment+relationship+therapist"
+      },
+      {
+        "type": "article",
+        "label": "Resentment in relationships",
+        "url": "https://news.google.com/search?q=resentment+relationships+how+to+release"
+      }
+    ]
+  },
+  {
+    "id": "conflict-012",
+    "category": "Conflict & Repair",
+    "title": "Holding a Grudge",
+    "prompt": "A grudge is a story we keep retelling ourselves about being wronged. Is there a grudge you've quietly nursed against me, and what would it cost you to finally put it down?",
+    "followups": [
+      "What does replaying the offense do for you?",
+      "What would you need from me to close the file on it?",
+      "Are there grudges you suspect I'm holding against you?"
+    ],
+    "spark": "Nelson Mandela reportedly said, 'Resentment is like drinking poison and then hoping it will kill your enemies.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "Why we hold grudges",
+        "url": "https://www.youtube.com/results?search_query=psychology+of+holding+grudges"
+      },
+      {
+        "type": "person",
+        "label": "Nelson Mandela",
+        "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      }
+    ]
+  },
+  {
+    "id": "conflict-013",
+    "category": "Conflict & Repair",
+    "title": "Rules of Engagement",
+    "prompt": "If we wrote a short set of 'fair fighting' rules together — no name-calling, no bringing up the past, no leaving without a plan to return — what would make the list?",
+    "followups": [
+      "Which fighting rule do we break most?",
+      "What's off-limits to say, even when you're furious?",
+      "How would agreeing to rules in advance change our next fight?"
+    ],
+    "spark": "Marriage researchers find that couples who agree on ground rules for conflict recover faster and cause less lasting damage.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      },
+      {
+        "type": "article",
+        "label": "Fair fighting rules for couples",
+        "url": "https://news.google.com/search?q=fair+fighting+rules+couples+therapy"
+      },
+      {
+        "type": "video",
+        "label": "Ground rules for arguments",
+        "url": "https://www.youtube.com/results?search_query=fair+fighting+rules+relationship"
+      }
+    ]
+  },
+  {
+    "id": "conflict-014",
+    "category": "Conflict & Repair",
+    "title": "The Ache to Be Heard",
+    "prompt": "Often we don't need to be agreed with — we need to feel understood. When do you feel truly heard by me, and when do you feel like you're talking to a wall?",
+    "followups": [
+      "What tells you I'm really listening versus waiting to reply?",
+      "What's one thing you've said more than once that you're not sure I've heard?",
+      "How can I show you I get it, even when I disagree?"
+    ],
+    "spark": "Rosenberg taught that most conflict eases the moment one person feels fully heard — 'empathy before solutions.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Listening to understand",
+        "url": "https://www.youtube.com/results?search_query=empathic+listening+Marshall+Rosenberg"
+      },
+      {
+        "type": "person",
+        "label": "Marshall Rosenberg",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-015",
+    "category": "Conflict & Repair",
+    "title": "What Sets Us Off",
+    "prompt": "A trigger is an old wound touched by a present moment. What's a reaction of mine that seems bigger than the situation, and what do you think is underneath it?",
+    "followups": [
+      "What's a word or tone that instantly puts you on edge?",
+      "Where might that sensitivity come from in your past?",
+      "How can I handle your triggers more gently?"
+    ],
+    "spark": "Gottman calls these 'enduring vulnerabilities' — sensitivities from our history that hijack a present-day conversation.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Understanding emotional triggers",
+        "url": "https://www.youtube.com/results?search_query=emotional+triggers+relationships+attachment"
+      },
+      {
+        "type": "article",
+        "label": "Triggers in relationships",
+        "url": "https://news.google.com/search?q=emotional+triggers+couples+enduring+vulnerabilities"
+      }
+    ]
+  },
+  {
+    "id": "conflict-016",
+    "category": "Conflict & Repair",
+    "title": "The Expectations We Never Spoke",
+    "prompt": "So much disappointment grows from expectations we assumed the other person shared. What's an expectation of me you've held but never actually said out loud?",
+    "followups": [
+      "Where did that expectation come from — your family, a past relationship?",
+      "Is it fair to hold me to a standard I didn't know about?",
+      "What expectation of yours should we renegotiate?"
+    ],
+    "spark": "Much conflict, therapists note, is really the gap between silent expectations and lived reality.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Seven Principles",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "article",
+        "label": "Unspoken expectations relationships",
+        "url": "https://news.google.com/search?q=unspoken+expectations+relationship+conflict"
+      },
+      {
+        "type": "video",
+        "label": "Expectations in relationships",
+        "url": "https://www.youtube.com/results?search_query=managing+expectations+relationships+therapist"
+      }
+    ]
+  },
+  {
+    "id": "conflict-017",
+    "category": "Conflict & Repair",
+    "title": "The Art of Compromise",
+    "prompt": "Gottman says the goal isn't to win but to find the overlap in what we each can't live without. Think of a standoff we keep having — what's your non-negotiable, and where could you bend?",
+    "followups": [
+      "What part of this can you yield on without resentment?",
+      "What must you keep for the compromise to feel fair?",
+      "Where do our two circles actually overlap?"
+    ],
+    "spark": "Gottman's compromise exercise asks each partner to draw two circles: an inner one of non-negotiables and an outer one of flexible areas.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "The art of compromise Gottman",
+        "url": "https://www.youtube.com/results?search_query=Gottman+compromise+two+circles+exercise"
+      },
+      {
+        "type": "book",
+        "label": "Getting to Yes",
+        "url": "https://www.goodreads.com/search?q=Getting+to+Yes+Roger+Fisher+William+Ury"
+      }
+    ]
+  },
+  {
+    "id": "conflict-018",
+    "category": "Conflict & Repair",
+    "title": "Observation vs. Judgment",
+    "prompt": "Rosenberg says the first step is to describe what happened like a camera would, without evaluation. Take a recent conflict — can you state just the facts, stripped of any judgment about me?",
+    "followups": [
+      "How does the story change when you remove the blame?",
+      "What judgment were you treating as a fact?",
+      "Could we try narrating our next disagreement camera-style?"
+    ],
+    "spark": "Rosenberg: 'Observing without evaluating is the highest form of human intelligence.' (quoting Krishnamurti)",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "NVC observations vs evaluations",
+        "url": "https://www.youtube.com/results?search_query=nonviolent+communication+observation+evaluation"
+      },
+      {
+        "type": "person",
+        "label": "Marshall Rosenberg",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-019",
+    "category": "Conflict & Repair",
+    "title": "Naming the Feeling",
+    "prompt": "Underneath every conflict is a feeling we may not have named. In our last hard conversation, what were you actually feeling — not thinking, but feeling — in your body?",
+    "followups": [
+      "Do you find it easier to feel angry than to feel hurt?",
+      "What feeling do you most struggle to admit to me?",
+      "How would naming the feeling early change the fight?"
+    ],
+    "spark": "In Nonviolent Communication, anger is treated as a signal pointing to a deeper unmet need, not the real emotion itself.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "NVC feelings and needs",
+        "url": "https://www.youtube.com/results?search_query=nonviolent+communication+feelings+needs"
+      },
+      {
+        "type": "article",
+        "label": "Naming emotions conflict",
+        "url": "https://news.google.com/search?q=naming+emotions+reduces+conflict+research"
+      }
+    ]
+  },
+  {
+    "id": "conflict-020",
+    "category": "Conflict & Repair",
+    "title": "The Need Beneath the Fight",
+    "prompt": "Rosenberg believed every criticism is a tragic expression of an unmet need. The next time I complain about something, what's the need you think I'm really reaching for?",
+    "followups": [
+      "What unmet need drives your side of our recurring fight?",
+      "Can you ask for that need directly instead of through frustration?",
+      "What need of yours do I most often miss?"
+    ],
+    "spark": "Rosenberg: 'All violence is the result of people tricking themselves into believing that their pain derives from other people.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Unmet needs behind conflict",
+        "url": "https://www.youtube.com/results?search_query=Marshall+Rosenberg+unmet+needs+conflict"
+      },
+      {
+        "type": "person",
+        "label": "Marshall Rosenberg",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-021",
+    "category": "Conflict & Repair",
+    "title": "Asking Instead of Demanding",
+    "prompt": "The final NVC step is a clear, doable request instead of a vague demand. Think of something you keep wishing I'd do — can you turn it into a specific, positive request right now?",
+    "followups": [
+      "What's the difference between a request and a demand to you?",
+      "How do you react when I phrase things as ultimatums?",
+      "What's one concrete thing you'd love me to start doing?"
+    ],
+    "spark": "Rosenberg distinguished requests from demands by one test: a request lets the other person say no without punishment.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Making requests not demands",
+        "url": "https://www.youtube.com/results?search_query=nonviolent+communication+requests+demands"
+      },
+      {
+        "type": "book",
+        "label": "Nonviolent Communication companion",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Workbook+Lucy+Leu"
+      }
+    ]
+  },
+  {
+    "id": "conflict-022",
+    "category": "Conflict & Repair",
+    "title": "Calling a Timeout",
+    "prompt": "When a fight overheats, a timeout can save it — but only if we both trust it isn't just avoidance. How would you want us to pause and, just as importantly, guarantee we come back?",
+    "followups": [
+      "What signal could either of us use to call time?",
+      "How do you soothe yourself during the break?",
+      "How do we make sure a pause doesn't become a silent standoff?"
+    ],
+    "spark": "Gottman's research shows it takes at least 20 minutes for a flooded body to physiologically calm down before productive talk is possible.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Self-soothing during conflict",
+        "url": "https://www.youtube.com/results?search_query=Gottman+self-soothing+timeout+flooding"
+      },
+      {
+        "type": "article",
+        "label": "Taking breaks during arguments",
+        "url": "https://news.google.com/search?q=how+to+take+a+timeout+during+argument+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-023",
+    "category": "Conflict & Repair",
+    "title": "How We Begin",
+    "prompt": "Gottman found that a conversation ends on the note it begins — 96% of the time. When you need to raise something hard with me, how do you tend to start, and does it get you what you want?",
+    "followups": [
+      "What's a 'soft startup' version of your last complaint?",
+      "How do you feel when I open with an accusation?",
+      "Could we agree to lead with 'I feel' instead of 'you always'?"
+    ],
+    "spark": "Gottman: you can predict the outcome of a conflict discussion from its first three minutes — 'harsh startups' rarely recover.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Soft startup technique",
+        "url": "https://www.youtube.com/results?search_query=Gottman+soft+startup+harsh+startup"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-024",
+    "category": "Conflict & Repair",
+    "title": "Taking Turns to Understand",
+    "prompt": "Some couples use a 'speaker-listener' ritual: one talks, the other only reflects back before responding. Would slowing down like that help us, or would it feel forced?",
+    "followups": [
+      "When do you most feel interrupted by me?",
+      "Could you summarize my view before arguing yours?",
+      "What would change if we each had to prove we understood first?"
+    ],
+    "spark": "In the speaker-listener technique, the listener must paraphrase the speaker's point to their satisfaction before earning the floor.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fighting for Your Marriage",
+        "url": "https://www.goodreads.com/search?q=Fighting+for+Your+Marriage+Howard+Markman"
+      },
+      {
+        "type": "video",
+        "label": "Speaker listener technique",
+        "url": "https://www.youtube.com/results?search_query=speaker+listener+technique+couples+communication"
+      },
+      {
+        "type": "article",
+        "label": "Reflective listening couples",
+        "url": "https://news.google.com/search?q=reflective+listening+technique+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-025",
+    "category": "Conflict & Repair",
+    "title": "What Our Anger Is Telling Us",
+    "prompt": "Harriet Lerner calls anger a signal worth listening to, not a problem to suppress. What has your anger at me been trying to tell you that you haven't fully said?",
+    "followups": [
+      "Do you tend to over-express anger or bottle it?",
+      "What would you say if you trusted I wouldn't get defensive?",
+      "What's the message under your most recent flash of anger?"
+    ],
+    "spark": "Harriet Lerner, in The Dance of Anger: 'Anger is a signal, and one worth listening to.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Dance of Anger",
+        "url": "https://www.goodreads.com/search?q=The+Dance+of+Anger+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "The dance of anger",
+        "url": "https://www.youtube.com/results?search_query=Harriet+Lerner+dance+of+anger"
+      },
+      {
+        "type": "person",
+        "label": "Harriet Lerner",
+        "url": "https://en.wikipedia.org/wiki/Harriet_Lerner"
+      }
+    ]
+  },
+  {
+    "id": "conflict-026",
+    "category": "Conflict & Repair",
+    "title": "Pursue and Withdraw",
+    "prompt": "In many couples, one chases connection during conflict while the other retreats — and each move fuels the other. Which role do you usually play with me, and what would help you break the loop?",
+    "followups": [
+      "What does the pursuer actually want in that moment?",
+      "What is the withdrawer protecting themselves from?",
+      "How could we interrupt the chase before it exhausts us?"
+    ],
+    "spark": "Sue Johnson calls this the 'protest polka' — a self-reinforcing cycle where pursuit triggers withdrawal, which triggers more pursuit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Pursue withdraw pattern",
+        "url": "https://www.youtube.com/results?search_query=Sue+Johnson+pursue+withdraw+cycle+EFT"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "conflict-027",
+    "category": "Conflict & Repair",
+    "title": "Winning the Argument, Losing the Night",
+    "prompt": "It's possible to win a point and still lose the evening. When have you 'won' a fight with me but felt worse afterward, and what would being on the same team have looked like?",
+    "followups": [
+      "What does it cost us when someone has to lose?",
+      "Can you drop a point you're technically right about?",
+      "How do we remember we're not opponents?"
+    ],
+    "spark": "Terry Real: 'You can be right, or you can be married.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Us: Getting Past You and Me",
+        "url": "https://www.goodreads.com/search?q=Us+Getting+Past+You+and+Me+Terry+Real"
+      },
+      {
+        "type": "video",
+        "label": "You can be right or married",
+        "url": "https://www.youtube.com/results?search_query=Terry+Real+you+can+be+right+or+you+can+be+married"
+      },
+      {
+        "type": "person",
+        "label": "Terrence Real",
+        "url": "https://en.wikipedia.org/wiki/Terrence_Real"
+      }
+    ]
+  },
+  {
+    "id": "conflict-028",
+    "category": "Conflict & Repair",
+    "title": "The Body in a Fight",
+    "prompt": "Before words go wrong, our bodies react — clenched jaw, racing heart, hot face. What does your body do when we argue, and could noticing it earlier change what happens next?",
+    "followups": [
+      "What's your first physical sign that you're getting flooded?",
+      "Would naming it out loud ('I'm getting overwhelmed') help?",
+      "How can I respond when I see your body tensing?"
+    ],
+    "spark": "Once flooded, the thinking brain goes partly offline — we lose access to humor, empathy, and problem-solving until the body settles.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "article",
+        "label": "Physiology of conflict",
+        "url": "https://news.google.com/search?q=physiological+flooding+fight+response+couples"
+      },
+      {
+        "type": "video",
+        "label": "Fight or flight in arguments",
+        "url": "https://www.youtube.com/results?search_query=nervous+system+flooding+conflict+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-029",
+    "category": "Conflict & Repair",
+    "title": "Letting Me Change Your Mind",
+    "prompt": "Gottman found that relationships thrive when each partner can be genuinely influenced by the other. When was the last time I actually changed your mind, and what made you open to it?",
+    "followups": [
+      "Whose opinion do you defer to on what topics?",
+      "Is there an area where you struggle to let me in?",
+      "What makes you feel my influence is respectful, not controlling?"
+    ],
+    "spark": "Gottman's research found that men who reject their partner's influence have an 81% chance of their marriage self-destructing.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Accepting influence Gottman",
+        "url": "https://www.youtube.com/results?search_query=Gottman+accepting+influence+marriage"
+      },
+      {
+        "type": "article",
+        "label": "Accepting influence research",
+        "url": "https://news.google.com/search?q=Gottman+accepting+influence+marriage+research"
+      }
+    ]
+  },
+  {
+    "id": "conflict-030",
+    "category": "Conflict & Repair",
+    "title": "The Fights We'll Always Have",
+    "prompt": "Gottman says 69% of relationship conflicts are perpetual — rooted in personality, never fully solved. What's one of our forever-fights, and how could we hold it with more humor and less dread?",
+    "followups": [
+      "What's the deeper difference under this recurring clash?",
+      "Can we move from gridlock to just dialogue about it?",
+      "What would peaceful coexistence with this issue look like?"
+    ],
+    "spark": "Gottman: 69% of a couple's problems are perpetual — the task isn't to solve them but to keep the dialogue alive and avoid gridlock.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Perpetual problems in marriage",
+        "url": "https://www.youtube.com/results?search_query=Gottman+perpetual+problems+solvable+problems"
+      },
+      {
+        "type": "article",
+        "label": "Perpetual conflicts couples",
+        "url": "https://news.google.com/search?q=perpetual+problems+relationships+Gottman+69+percent"
+      }
+    ]
+  },
+  {
+    "id": "conflict-031",
+    "category": "Conflict & Repair",
+    "title": "The Dream Behind the Position",
+    "prompt": "Gottman teaches that behind every stubborn position is a dream or a story that matters. Pick a topic we're gridlocked on — what's the deeper dream you're defending?",
+    "followups": [
+      "What childhood story is wrapped up in your position?",
+      "What would you feel you were giving up if you conceded?",
+      "Can you honor my dream even if you don't share it?"
+    ],
+    "spark": "Gottman calls it 'dreams within conflict' — gridlock usually means each partner has an unspoken life dream tangled in the issue.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Dreams within conflict",
+        "url": "https://www.youtube.com/results?search_query=Gottman+dreams+within+conflict+gridlock"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-032",
+    "category": "Conflict & Repair",
+    "title": "Processing After the Storm",
+    "prompt": "Gottman has a structured way to revisit a past fight once you're both calm — sharing how each of you felt without re-litigating who was right. Is there an old argument we never really closed?",
+    "followups": [
+      "Can you describe how you felt without blaming me?",
+      "What did you need then that you didn't get?",
+      "What would help us truly close the loop on it?"
+    ],
+    "spark": "Gottman's 'Aftermath of a Fight' tool has couples share feelings and perspectives without debating the facts of what 'really' happened.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Aftermath of a fight Gottman",
+        "url": "https://www.youtube.com/results?search_query=Gottman+aftermath+of+a+fight+processing"
+      },
+      {
+        "type": "article",
+        "label": "Repairing after arguments",
+        "url": "https://news.google.com/search?q=how+to+repair+after+a+fight+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-033",
+    "category": "Conflict & Repair",
+    "title": "Who Says Sorry First",
+    "prompt": "In most couples, one person more often makes the first move to reconcile. Is that you or me, and how do you feel about carrying — or not carrying — that role?",
+    "followups": [
+      "What makes it hard for you to reach out first?",
+      "Does keeping score of who apologizes create resentment?",
+      "Could we make the first move easier for each other?"
+    ],
+    "spark": "Studies of long-married couples find that a willingness to make the first repair move — regardless of fault — is a hallmark of resilient relationships.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "Who apologizes first",
+        "url": "https://www.youtube.com/results?search_query=who+should+apologize+first+relationship"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-034",
+    "category": "Conflict & Repair",
+    "title": "The Silent Treatment",
+    "prompt": "Silence can be a way to cool down or a way to punish. When one of us goes quiet after a conflict, how do you read it, and what do you wish the silence said instead?",
+    "followups": [
+      "Is your silence self-protection or a message?",
+      "How long is too long before we should reconnect?",
+      "What could break the ice without either of us losing face?"
+    ],
+    "spark": "Research links the demand-withdraw and 'silent treatment' pattern to lower satisfaction and higher anxiety for both partners.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The silent treatment in relationships",
+        "url": "https://news.google.com/search?q=silent+treatment+relationships+psychology+stonewalling"
+      },
+      {
+        "type": "video",
+        "label": "Why the silent treatment hurts",
+        "url": "https://www.youtube.com/results?search_query=silent+treatment+relationship+effects"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "conflict-035",
+    "category": "Conflict & Repair",
+    "title": "Fighting Like Our Parents",
+    "prompt": "We tend to import our family's conflict style without noticing. Whose arguing do you catch yourself imitating — a parent, a sibling — and is that the legacy you want?",
+    "followups": [
+      "What did conflict look like in your childhood home?",
+      "What did you vow never to do that you now sometimes do?",
+      "What's one better pattern we could start for ourselves?"
+    ],
+    "spark": "Attachment researchers find our earliest models of conflict — how caregivers fought or avoided fighting — quietly script our adult reactions.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "How family shapes conflict style",
+        "url": "https://www.youtube.com/results?search_query=family+of+origin+conflict+patterns+couples"
+      },
+      {
+        "type": "article",
+        "label": "Family of origin conflict",
+        "url": "https://news.google.com/search?q=family+of+origin+conflict+style+relationships"
+      }
+    ]
+  },
+  {
+    "id": "conflict-036",
+    "category": "Conflict & Repair",
+    "title": "Our Reconnection Ritual",
+    "prompt": "Every couple needs a way back to each other after a rupture — a phrase, a hug, a walk. What's our ritual of reconnection, and if we don't have one, what could it be?",
+    "followups": [
+      "What helps you feel close again after we've fought?",
+      "Would a small ritual make repair less awkward?",
+      "What's the fastest we've ever gone from cold to warm?"
+    ],
+    "spark": "Gottman found that happy couples aren't those who avoid rupture, but those with reliable rituals of repair and reconnection.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Reconnecting after conflict",
+        "url": "https://www.youtube.com/results?search_query=how+to+reconnect+after+a+fight+couples+ritual"
+      },
+      {
+        "type": "instagram",
+        "label": "Repair rituals",
+        "url": "https://www.instagram.com/explore/tags/relationshiprepair/"
+      }
+    ]
+  },
+  {
+    "id": "conflict-037",
+    "category": "Conflict & Repair",
+    "title": "The Ingredients of Sorry",
+    "prompt": "A complete apology names the specific wrong, shows you understand the impact, and changes future behavior. Which of those parts do I tend to skip, and which do you most need from me?",
+    "followups": [
+      "Do you need to hear the words, or see the change?",
+      "What does a hollow apology from me feel like?",
+      "What's one behavior my next apology should include a plan for?"
+    ],
+    "spark": "Lerner: over-apologizing can be as corrosive as never apologizing — a real apology is specific, not a reflexive 'sorry.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "Elements of a real apology",
+        "url": "https://www.youtube.com/results?search_query=elements+of+a+sincere+apology+psychology"
+      },
+      {
+        "type": "article",
+        "label": "How to apologize sincerely",
+        "url": "https://news.google.com/search?q=how+to+give+a+sincere+apology+relationship"
+      }
+    ]
+  },
+  {
+    "id": "conflict-038",
+    "category": "Conflict & Repair",
+    "title": "The Weight of Blame",
+    "prompt": "Blame feels like a finger pointed at who you are, not what you did. When do you feel most blamed by me, and how could I raise a problem without it feeling like an indictment?",
+    "followups": [
+      "What's the difference between accountability and blame to you?",
+      "How does being blamed change how you respond?",
+      "Can we describe a problem as 'ours' instead of 'yours'?"
+    ],
+    "spark": "NVC reframes blame as an unmet need in disguise — 'blame is a superficial expression of an unmet need.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Blame vs accountability",
+        "url": "https://www.youtube.com/results?search_query=blame+versus+accountability+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Blame in relationships",
+        "url": "https://news.google.com/search?q=blame+in+relationships+how+to+stop"
+      }
+    ]
+  },
+  {
+    "id": "conflict-039",
+    "category": "Conflict & Repair",
+    "title": "Keeping Score",
+    "prompt": "Some couples run an invisible tally of favors, wrongs, and who did more. Do we keep score, and what would it feel like to tear up the scorecard?",
+    "followups": [
+      "What are you secretly counting?",
+      "How does scorekeeping change how generous you feel?",
+      "What would 'no scoreboard' actually look like for us?"
+    ],
+    "spark": "Relationship researchers find that 'scorekeeping' — tracking who owes whom — predicts declining satisfaction over time.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Scorekeeping in relationships",
+        "url": "https://news.google.com/search?q=scorekeeping+relationships+resentment+research"
+      },
+      {
+        "type": "video",
+        "label": "Stop keeping score",
+        "url": "https://www.youtube.com/results?search_query=stop+keeping+score+in+relationship"
+      },
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-040",
+    "category": "Conflict & Repair",
+    "title": "Comfort Before Fixing",
+    "prompt": "When you're upset, sometimes I jump to solutions when you just wanted to be understood. How do I know when you want help solving it versus just wanting me to sit with you?",
+    "followups": [
+      "What phrase tells me you need comfort, not a fix?",
+      "When has my problem-solving made things worse?",
+      "How does it feel when I finally just listen?"
+    ],
+    "spark": "Rosenberg urged 'empathy first' — people rarely accept solutions until they feel their pain has been received.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Empathy before problem solving",
+        "url": "https://www.youtube.com/results?search_query=empathize+before+solving+relationship"
+      },
+      {
+        "type": "person",
+        "label": "Marshall Rosenberg",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-041",
+    "category": "Conflict & Repair",
+    "title": "The Story We Tell About Each Other",
+    "prompt": "Gottman found that once negativity takes over, we start reading neutral acts as hostile. Do you ever assume the worst about my intentions, and what would help you give me the benefit of the doubt?",
+    "followups": [
+      "When do you interpret my neutral tone as an attack?",
+      "What would rebuild your positive assumptions about me?",
+      "How can I make my good intentions more visible?"
+    ],
+    "spark": "Gottman calls it 'negative sentiment override' — when the relationship's mood is so sour that even kind gestures get read as negative.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Negative sentiment override",
+        "url": "https://www.youtube.com/results?search_query=Gottman+negative+sentiment+override+positive"
+      },
+      {
+        "type": "article",
+        "label": "Positive sentiment override",
+        "url": "https://news.google.com/search?q=positive+sentiment+override+Gottman+relationships"
+      }
+    ]
+  },
+  {
+    "id": "conflict-042",
+    "category": "Conflict & Repair",
+    "title": "Five to One",
+    "prompt": "Gottman found stable couples keep a ratio of five positive interactions to every negative one, even during conflict. How's our balance lately, and what small positives could we add back?",
+    "followups": [
+      "What's a tiny positive gesture we've let slip?",
+      "During a fight, can we still slip in warmth?",
+      "What would tip our ratio back toward the good?"
+    ],
+    "spark": "Gottman's 'magic ratio': happy couples maintain at least 5 positive interactions for every 1 negative — even mid-argument.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "The 5 to 1 ratio",
+        "url": "https://www.youtube.com/results?search_query=Gottman+5+to+1+magic+ratio+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Magic ratio relationships",
+        "url": "https://news.google.com/search?q=Gottman+magic+ratio+5+to+1"
+      }
+    ]
+  },
+  {
+    "id": "conflict-043",
+    "category": "Conflict & Repair",
+    "title": "The Softer Feeling Under the Hard One",
+    "prompt": "Anger is often armor over something tenderer — fear, hurt, loneliness. The next time I'm angry, what soft feeling do you think is hiding beneath it, and what's under yours?",
+    "followups": [
+      "What's easier to show me — anger or fear?",
+      "When has your anger actually been hurt in disguise?",
+      "How can we make room for the softer feeling to come out first?"
+    ],
+    "spark": "Emotionally Focused Therapy calls anger a 'secondary emotion' — a reaction that shields more vulnerable primary feelings like fear of abandonment.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Primary and secondary emotions EFT",
+        "url": "https://www.youtube.com/results?search_query=EFT+primary+secondary+emotions+couples"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "conflict-044",
+    "category": "Conflict & Repair",
+    "title": "The Wrong Time to Talk",
+    "prompt": "Even the right conversation at the wrong moment can blow up — hungry, tired, rushing out the door. When are we at our worst for hard talks, and when are we at our best?",
+    "followups": [
+      "What time of day should we never argue?",
+      "Could we agree to table things until a better window?",
+      "What conditions help us discuss hard things well?"
+    ],
+    "spark": "The acronym HALT — Hungry, Angry, Lonely, Tired — names four states in which almost no one handles conflict well.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Best time to discuss conflict",
+        "url": "https://news.google.com/search?q=best+time+to+have+hard+conversations+couples"
+      },
+      {
+        "type": "video",
+        "label": "HALT before you argue",
+        "url": "https://www.youtube.com/results?search_query=HALT+hungry+angry+lonely+tired+conflict"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-045",
+    "category": "Conflict & Repair",
+    "title": "Dragging Up the Past",
+    "prompt": "In the heat of a fight, old grievances can come flooding back as ammunition. Do we 'kitchen-sink' our arguments, and what would it take to keep one fight about one thing?",
+    "followups": [
+      "Why do old wounds resurface when we clash?",
+      "Does bringing up the past mean it was never resolved?",
+      "How can we flag when we're piling on?"
+    ],
+    "spark": "Therapists call it 'kitchen-sinking' — throwing every past grievance into one fight — and it reliably makes resolution impossible.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Stop kitchen sinking arguments",
+        "url": "https://www.youtube.com/results?search_query=kitchen+sinking+arguments+couples"
+      },
+      {
+        "type": "article",
+        "label": "Bringing up the past in fights",
+        "url": "https://news.google.com/search?q=bringing+up+the+past+arguments+relationship"
+      },
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-046",
+    "category": "Conflict & Repair",
+    "title": "Owning My Part",
+    "prompt": "In almost every conflict, both people own a slice — even a small one. In our most recurring fight, what's your honest share of it, and what would it feel like to name that first?",
+    "followups": [
+      "What's the hardest part for you to admit responsibility for?",
+      "How does it change things when someone owns their piece?",
+      "Can we each name one thing we contribute to the pattern?"
+    ],
+    "spark": "Gottman's antidote to defensiveness is radical: take responsibility for even 10% of the problem to unlock the other 90%.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Taking responsibility in conflict",
+        "url": "https://www.youtube.com/results?search_query=taking+responsibility+relationship+conflict+Gottman"
+      },
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "conflict-047",
+    "category": "Conflict & Repair",
+    "title": "Cooling Down Together",
+    "prompt": "Some couples reconnect physically after conflict — a hand on the back, sitting close — even before the words are fully worked out. Does touch help you reset, or do you need space first?",
+    "followups": [
+      "Does physical closeness soothe or crowd you after a fight?",
+      "What's the first bridge back — words or touch?",
+      "How can we ask for what we need when we're still raw?"
+    ],
+    "spark": "Physical soothing — a 20-second hug releases oxytocin — can lower the stress hormones that keep a conflict burning.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "The power of a hug after conflict",
+        "url": "https://www.youtube.com/results?search_query=oxytocin+hug+stress+reduction+couples"
+      },
+      {
+        "type": "article",
+        "label": "Physical touch after conflict",
+        "url": "https://news.google.com/search?q=physical+touch+repair+after+argument"
+      },
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      }
+    ]
+  },
+  {
+    "id": "conflict-048",
+    "category": "Conflict & Repair",
+    "title": "Impact vs. Intent",
+    "prompt": "I might not have meant to hurt you — but the hurt is still real. How do we hold both truths at once: that my intent was innocent and your pain is valid?",
+    "followups": [
+      "Does my saying 'I didn't mean to' help or dismiss you?",
+      "How can I honor the impact without defending the intent?",
+      "When has good intent not been enough for you?"
+    ],
+    "spark": "'Intent isn't magic': a well-meaning action can still cause real harm, and acknowledging impact matters more than defending intent.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Intent versus impact",
+        "url": "https://news.google.com/search?q=intent+versus+impact+relationships+communication"
+      },
+      {
+        "type": "video",
+        "label": "Impact over intent",
+        "url": "https://www.youtube.com/results?search_query=impact+versus+intent+conflict"
+      },
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-049",
+    "category": "Conflict & Repair",
+    "title": "The Peace That Isn't",
+    "prompt": "Some couples avoid conflict so thoroughly that real issues never surface. Do we ever keep the peace at the cost of the truth, and what are we not saying to avoid a fight?",
+    "followups": [
+      "What topic do we both tiptoe around?",
+      "Is our calm real harmony or just avoidance?",
+      "What would we gain by risking the harder conversation?"
+    ],
+    "spark": "Gottman notes conflict-avoidant couples can be happy — but only if avoidance is mutual and no vital need is being buried.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "article",
+        "label": "Conflict avoidance in relationships",
+        "url": "https://news.google.com/search?q=conflict+avoidance+relationships+costs"
+      },
+      {
+        "type": "video",
+        "label": "Avoiding conflict costs",
+        "url": "https://www.youtube.com/results?search_query=conflict+avoidant+couples+problems"
+      }
+    ]
+  },
+  {
+    "id": "conflict-050",
+    "category": "Conflict & Repair",
+    "title": "Finding the Grain of Truth",
+    "prompt": "Even in an unfair-feeling accusation, there's often a grain of truth worth hearing. When I criticize you, can you hunt for the 2% that's right instead of the 98% that stings?",
+    "followups": [
+      "What's a criticism of mine you dismissed but half-believed?",
+      "How would looking for the truth in it change your response?",
+      "Can you thank me for a hard piece of feedback?"
+    ],
+    "spark": "A classic conflict skill: instead of rejecting a criticism wholesale, find the kernel of truth and speak to that first.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Crucial Conversations",
+        "url": "https://www.goodreads.com/search?q=Crucial+Conversations+Kerry+Patterson"
+      },
+      {
+        "type": "video",
+        "label": "Finding truth in criticism",
+        "url": "https://www.youtube.com/results?search_query=finding+grain+of+truth+in+criticism+relationship"
+      },
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-051",
+    "category": "Conflict & Repair",
+    "title": "The Urge to Get Even",
+    "prompt": "When we're hurt, a quiet part of us can want the other to hurt too. Have you ever wanted to 'get even' with me, and what did that impulse actually cost us?",
+    "followups": [
+      "What does wanting revenge protect you from feeling?",
+      "How does an eye-for-an-eye escalate our fights?",
+      "What would choosing repair over retaliation look like?"
+    ],
+    "spark": "Researchers find retaliation offers a brief satisfaction but reliably prolongs conflict and deepens the original wound.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Revenge in relationships",
+        "url": "https://news.google.com/search?q=retaliation+in+relationships+psychology"
+      },
+      {
+        "type": "video",
+        "label": "Why revenge backfires",
+        "url": "https://www.youtube.com/results?search_query=psychology+of+revenge+relationships"
+      },
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      }
+    ]
+  },
+  {
+    "id": "conflict-052",
+    "category": "Conflict & Repair",
+    "title": "One of Us Runs Hot",
+    "prompt": "Often one partner is comfortable with heated debate while the other finds any raised voice alarming. Where do we each sit on that spectrum, and how do we meet in the middle?",
+    "followups": [
+      "Does a loud argument feel normal or frightening to you?",
+      "How do our different tolerances collide?",
+      "What volume and intensity feels safe for both of us?"
+    ],
+    "spark": "Gottman describes three stable conflict styles — volatile, validating, and conflict-avoidant — and trouble arises mostly when two styles clash.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Conflict styles volatile validating avoidant",
+        "url": "https://www.youtube.com/results?search_query=Gottman+conflict+styles+volatile+validating+avoidant"
+      },
+      {
+        "type": "article",
+        "label": "Different conflict styles couples",
+        "url": "https://news.google.com/search?q=mismatched+conflict+styles+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-053",
+    "category": "Conflict & Repair",
+    "title": "Forgiving Yourself",
+    "prompt": "Sometimes the hardest person to forgive after a fight is yourself. Is there something you did or said to me that you're still holding against your own self?",
+    "followups": [
+      "What do you find harder — forgiving me or forgiving you?",
+      "How does self-blame show up in how you treat me?",
+      "What would self-forgiveness free you to do differently?"
+    ],
+    "spark": "Self-compassion researcher Kristin Neff finds that people who forgive themselves are more, not less, accountable in relationships.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "Self-forgiveness",
+        "url": "https://www.youtube.com/results?search_query=self+forgiveness+self+compassion+Kristin+Neff"
+      },
+      {
+        "type": "person",
+        "label": "Kristin Neff",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Neff"
+      }
+    ]
+  },
+  {
+    "id": "conflict-054",
+    "category": "Conflict & Repair",
+    "title": "Rebuilding After a Breach",
+    "prompt": "After a real betrayal of trust — big or small — an apology is only the start. What does rebuilding trust with me actually require of us, step by step?",
+    "followups": [
+      "What would you need to see to trust me again?",
+      "How long is fair to let trust regrow?",
+      "What's one trust-building action we could start this week?"
+    ],
+    "spark": "Gottman's 'atone, attune, attach' sequence describes how couples rebuild after betrayal — apology, understanding, then renewed closeness.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "What Makes Love Last",
+        "url": "https://www.goodreads.com/search?q=What+Makes+Love+Last+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Rebuilding trust after betrayal",
+        "url": "https://www.youtube.com/results?search_query=Gottman+rebuilding+trust+atone+attune+attach"
+      },
+      {
+        "type": "article",
+        "label": "Rebuilding trust couples",
+        "url": "https://news.google.com/search?q=rebuilding+trust+after+breach+relationship"
+      }
+    ]
+  },
+  {
+    "id": "conflict-055",
+    "category": "Conflict & Repair",
+    "title": "The Need to Be Right",
+    "prompt": "For some of us, being right in an argument feels almost non-negotiable. How strong is your need to be right with me, and what does letting it go feel like?",
+    "followups": [
+      "What are you afraid happens if you're wrong?",
+      "When has needing to be right cost you closeness?",
+      "Could you try saying 'you might be right' and mean it?"
+    ],
+    "spark": "Terry Real observes that the drive to 'win' in intimate conflict is usually a defense against feeling one-down or ashamed.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The New Rules of Marriage",
+        "url": "https://www.goodreads.com/search?q=The+New+Rules+of+Marriage+Terry+Real"
+      },
+      {
+        "type": "video",
+        "label": "The need to be right",
+        "url": "https://www.youtube.com/results?search_query=need+to+be+right+relationships+Terry+Real"
+      },
+      {
+        "type": "person",
+        "label": "Terrence Real",
+        "url": "https://en.wikipedia.org/wiki/Terrence_Real"
+      }
+    ]
+  },
+  {
+    "id": "conflict-056",
+    "category": "Conflict & Repair",
+    "title": "Making It Safe to Disagree",
+    "prompt": "We only open up in a fight if we feel safe doing so. What makes it feel emotionally safe for you to disagree with me, and what quietly shuts you down?",
+    "followups": [
+      "What tone or look makes you go quiet?",
+      "What have I done that made it safe to be honest?",
+      "What's one thing I could do to lower your guard?"
+    ],
+    "spark": "Sue Johnson's work shows that felt safety — knowing your partner is emotionally accessible — is the foundation that lets couples fight and repair.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Emotional safety in relationships",
+        "url": "https://www.youtube.com/results?search_query=emotional+safety+couples+Sue+Johnson"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "conflict-057",
+    "category": "Conflict & Repair",
+    "title": "Too Soon, Too Late",
+    "prompt": "An apology offered too fast can feel like rushing past the hurt; too late, and the wound has hardened. When does an apology from me land best for you?",
+    "followups": [
+      "Do you need time to be angry before I say sorry?",
+      "Has a too-quick apology ever felt dismissive?",
+      "How do you like to signal you're ready to make up?"
+    ],
+    "spark": "Lerner cautions that a rushed apology can serve the apologizer's comfort more than the hurt partner's healing.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "Timing of an apology",
+        "url": "https://www.youtube.com/results?search_query=when+to+apologize+timing+relationship"
+      },
+      {
+        "type": "article",
+        "label": "Apology timing",
+        "url": "https://news.google.com/search?q=apology+timing+too+soon+too+late"
+      }
+    ]
+  },
+  {
+    "id": "conflict-058",
+    "category": "Conflict & Repair",
+    "title": "When Asking Becomes Nagging",
+    "prompt": "A request repeated a dozen times starts to feel like nagging to one of us and like being ignored to the other. What's the loop we get stuck in, and how could we break it?",
+    "followups": [
+      "What do you keep asking me for that isn't landing?",
+      "What makes you tune out a repeated request?",
+      "How can we track follow-through without policing each other?"
+    ],
+    "spark": "The demand-withdraw cycle often starts benign: one asks, the other delays, the asking intensifies, the withdrawing deepens.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Nagging and demand withdraw",
+        "url": "https://news.google.com/search?q=nagging+demand+withdraw+pattern+couples"
+      },
+      {
+        "type": "video",
+        "label": "Breaking the nagging cycle",
+        "url": "https://www.youtube.com/results?search_query=nagging+withdraw+cycle+relationship"
+      },
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-059",
+    "category": "Conflict & Repair",
+    "title": "Appreciation as Antidote",
+    "prompt": "Gottman found that a daily habit of expressed appreciation buffers couples against conflict. What have I done lately that you appreciated but didn't say out loud?",
+    "followups": [
+      "When did you last feel genuinely thanked by me?",
+      "How does feeling appreciated change how you fight?",
+      "Could we trade one appreciation before any hard talk?"
+    ],
+    "spark": "Gottman's 'fondness and admiration system' is a proven buffer — couples who regularly express appreciation weather conflict far better.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Fondness and admiration Gottman",
+        "url": "https://www.youtube.com/results?search_query=Gottman+fondness+admiration+appreciation"
+      },
+      {
+        "type": "instagram",
+        "label": "Daily appreciation",
+        "url": "https://www.instagram.com/explore/tags/gratitudeincouples/"
+      }
+    ]
+  },
+  {
+    "id": "conflict-060",
+    "category": "Conflict & Repair",
+    "title": "Honesty Without Cruelty",
+    "prompt": "Sometimes the truth needs saying even when it stings. How do we tell each other hard truths in a way that's honest but not harsh?",
+    "followups": [
+      "When has honesty from me felt like an attack?",
+      "How do you like difficult feedback delivered?",
+      "Where's the line between honest and unkind for you?"
+    ],
+    "spark": "NVC frames honest expression and empathy as two sides of the same practice — truth is meant to connect, not to wound.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Honest but kind communication",
+        "url": "https://www.youtube.com/results?search_query=honest+but+kind+feedback+relationship"
+      },
+      {
+        "type": "article",
+        "label": "Radical honesty relationships",
+        "url": "https://news.google.com/search?q=honesty+versus+kindness+relationships"
+      }
+    ]
+  },
+  {
+    "id": "conflict-061",
+    "category": "Conflict & Repair",
+    "title": "The Fight Under the Fight",
+    "prompt": "The dishes are rarely really about the dishes. Think of our last squabble over something small — what deeper feeling or need was it actually standing in for?",
+    "followups": [
+      "What's the real issue hiding behind our pettiest fights?",
+      "How do you tell a surface fight from a deep one?",
+      "Can we name the real thing before we argue the small thing?"
+    ],
+    "spark": "Therapists note that recurring fights over 'small' things — chores, money, lateness — are almost always proxies for feeling unseen, uncared for, or disrespected.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "What arguments are really about",
+        "url": "https://www.youtube.com/results?search_query=arguments+are+not+about+what+they+seem+couples"
+      },
+      {
+        "type": "article",
+        "label": "The fight beneath the fight",
+        "url": "https://news.google.com/search?q=surface+conflict+deeper+issue+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-062",
+    "category": "Conflict & Repair",
+    "title": "When Sorry Isn't Enough",
+    "prompt": "Sometimes one person has apologized and the other still can't quite move on. Is there a hurt where the apology happened but the healing hasn't — and what's still missing?",
+    "followups": [
+      "What would it take to finally close that chapter?",
+      "Do you need more than words to let it go?",
+      "Is there something you need to say that you've held back?"
+    ],
+    "spark": "Lerner: forgiveness is a process, not a switch — and pressuring someone to 'just forgive' can re-injure them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "When apology isn't enough",
+        "url": "https://www.youtube.com/results?search_query=apology+not+enough+forgiveness+relationship"
+      },
+      {
+        "type": "person",
+        "label": "Harriet Lerner",
+        "url": "https://en.wikipedia.org/wiki/Harriet_Lerner"
+      }
+    ]
+  },
+  {
+    "id": "conflict-063",
+    "category": "Conflict & Repair",
+    "title": "Laughing Mid-Fight",
+    "prompt": "Shared humor can defuse a fight in a single beat — or, mistimed, pour fuel on it. When has laughter saved us, and when has a joke landed exactly wrong?",
+    "followups": [
+      "What's our shared joke that instantly breaks tension?",
+      "When does humor feel like you're not taking me seriously?",
+      "Could we build a signal that says 'let's lighten this'?"
+    ],
+    "spark": "Gottman lists shared humor as one of the most effective repair attempts — a well-timed laugh can reset a couple's whole nervous system.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Humor as a repair attempt",
+        "url": "https://www.youtube.com/results?search_query=humor+repair+attempt+conflict+Gottman"
+      },
+      {
+        "type": "article",
+        "label": "Humor in relationships conflict",
+        "url": "https://news.google.com/search?q=humor+defusing+conflict+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-064",
+    "category": "Conflict & Repair",
+    "title": "Fighting Through a Screen",
+    "prompt": "Hard conversations over text lose tone, timing, and the chance to soften. Have our written arguments ever gone worse than they needed to, and what should we take offline?",
+    "followups": [
+      "What kinds of things should we never hash out by text?",
+      "How does a screen change how harsh we get?",
+      "Could we agree on a 'let's talk in person' signal?"
+    ],
+    "spark": "Studies show text-based conflict escalates faster: without tone and facial cues, we default to the most negative interpretation.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Fighting over text",
+        "url": "https://news.google.com/search?q=arguing+over+text+message+relationships+psychology"
+      },
+      {
+        "type": "video",
+        "label": "Why texting fights escalate",
+        "url": "https://www.youtube.com/results?search_query=texting+arguments+escalate+relationship"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-065",
+    "category": "Conflict & Repair",
+    "title": "Repair as a Team Sport",
+    "prompt": "Repair isn't one person's job — it's something we build together. What could each of us do to make bouncing back after conflict easier for the other?",
+    "followups": [
+      "What's your part in making repair smoother?",
+      "What's mine?",
+      "What would 'we're good at repair' look like a year from now?"
+    ],
+    "spark": "Gottman: the mark of a master couple isn't fewer fights, but faster, more reliable repair — a skill both partners share.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Repair as a shared skill",
+        "url": "https://www.youtube.com/results?search_query=repair+skill+couples+Gottman+masters"
+      },
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-066",
+    "category": "Conflict & Repair",
+    "title": "Digging In",
+    "prompt": "Once we've taken a position, pride can glue us to it even as we sense we're wrong. When have you dug in with me past the point of reason, and what would help you climb down gracefully?",
+    "followups": [
+      "What makes it hard to reverse yourself once you've committed?",
+      "How can I let you change your mind without gloating?",
+      "What would a graceful 'I've reconsidered' sound like?"
+    ],
+    "spark": "Psychologists call it 'commitment escalation' — the more publicly we stake out a position, the harder it becomes to abandon it.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Why we dig in during arguments",
+        "url": "https://www.youtube.com/results?search_query=why+we+dig+in+arguments+cognitive+dissonance"
+      },
+      {
+        "type": "article",
+        "label": "Stubbornness in relationships",
+        "url": "https://news.google.com/search?q=stubbornness+relationship+conflict+backing+down"
+      },
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      }
+    ]
+  },
+  {
+    "id": "conflict-067",
+    "category": "Conflict & Repair",
+    "title": "How We Fight About How We Fight",
+    "prompt": "Sometimes the meta-argument — 'you're overreacting,' 'you never listen' — swallows the real one. Do we get stuck fighting about the fight itself, and how could we step out of that loop?",
+    "followups": [
+      "When do we argue about the arguing?",
+      "How do we get back to the actual issue?",
+      "Can we agree on a word that means 'let's reset'?"
+    ],
+    "spark": "Meta-conflict — fighting about how you're fighting — is one of the fastest ways to lose the original thread entirely.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Meta conflict couples",
+        "url": "https://news.google.com/search?q=meta+conflict+fighting+about+fighting+couples"
+      },
+      {
+        "type": "video",
+        "label": "Fighting about how you fight",
+        "url": "https://www.youtube.com/results?search_query=meta+arguing+couples+reset"
+      },
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-068",
+    "category": "Conflict & Repair",
+    "title": "The Invisible Load",
+    "prompt": "Resentment often grows from an unequal, unseen load — the mental work of remembering, planning, worrying. Where does our balance feel off to you, and what have you carried silently?",
+    "followups": [
+      "What invisible work do you do that goes unnoticed?",
+      "How does carrying more quietly build resentment?",
+      "How could we make the load visible and fairer?"
+    ],
+    "spark": "The concept of the 'mental load' — the unseen labor of managing a household — is a leading source of quiet resentment in couples.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Fair Play",
+        "url": "https://www.goodreads.com/search?q=Fair+Play+Eve+Rodsky"
+      },
+      {
+        "type": "video",
+        "label": "The mental load explained",
+        "url": "https://www.youtube.com/results?search_query=mental+load+invisible+labor+couples"
+      },
+      {
+        "type": "article",
+        "label": "Invisible load resentment",
+        "url": "https://news.google.com/search?q=mental+load+resentment+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-069",
+    "category": "Conflict & Repair",
+    "title": "Space or Closeness After a Rupture",
+    "prompt": "After a fight, one of us may crave closeness while the other needs to retreat — and we can misread each other's need as rejection. What do you truly need in that raw hour, and how can I give it?",
+    "followups": [
+      "Does distance calm you or make you anxious?",
+      "How do you read it when I pull away versus lean in?",
+      "How can we ask for space without it feeling like abandonment?"
+    ],
+    "spark": "Attachment styles shape post-conflict needs: avoidant partners often need space to regulate, anxious partners need reassurance — mismatches feel like rejection.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Attachment styles after conflict",
+        "url": "https://www.youtube.com/results?search_query=attachment+styles+conflict+space+closeness"
+      },
+      {
+        "type": "article",
+        "label": "Needing space after a fight",
+        "url": "https://news.google.com/search?q=needing+space+after+argument+attachment"
+      }
+    ]
+  },
+  {
+    "id": "conflict-070",
+    "category": "Conflict & Repair",
+    "title": "Getting Curious Instead of Furious",
+    "prompt": "In the middle of a conflict, curiosity is a superpower: 'help me understand' instead of 'how dare you.' When have you managed to get curious with me mid-fight, and what did it unlock?",
+    "followups": [
+      "What question could you ask instead of firing back?",
+      "How does curiosity change the temperature of a fight?",
+      "What are you genuinely curious to understand about my side?"
+    ],
+    "spark": "A single genuine question — 'help me understand why this matters so much to you' — can turn a battle into a conversation.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Nonviolent Communication",
+        "url": "https://www.goodreads.com/search?q=Nonviolent+Communication+Marshall+Rosenberg"
+      },
+      {
+        "type": "video",
+        "label": "Get curious not furious",
+        "url": "https://www.youtube.com/results?search_query=get+curious+not+furious+conflict"
+      },
+      {
+        "type": "article",
+        "label": "Curiosity in conflict",
+        "url": "https://news.google.com/search?q=curiosity+de-escalates+conflict+relationship"
+      }
+    ]
+  },
+  {
+    "id": "conflict-071",
+    "category": "Conflict & Repair",
+    "title": "Our Last Big One",
+    "prompt": "Think about our most recent serious fight. Looking back with a cooler head, what do you understand now that you couldn't see in the heat of it?",
+    "followups": [
+      "What would you do differently if we replayed it?",
+      "What did you need most in that moment?",
+      "What did we actually do well, even then?"
+    ],
+    "spark": "Gottman's research finds that couples who can reflect on and narrate their conflicts — with perspective, not blame — tend to be the ones who last.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Reflecting on past conflict",
+        "url": "https://www.youtube.com/results?search_query=reflecting+on+arguments+perspective+couples"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-072",
+    "category": "Conflict & Repair",
+    "title": "The Words That Wound",
+    "prompt": "Certain words or phrases can cut deeper than others because of what they touch. What's something I've said in anger that stayed with you, and what words should be permanently off-limits?",
+    "followups": [
+      "What phrase from me lingers long after the fight?",
+      "Are there any 'never say this' words for you?",
+      "What could I say instead when I'm at my most frustrated?"
+    ],
+    "spark": "Gottman warns that words said in contempt during a fight — belittling names, 'you always,' 'you never' — leave the deepest scars.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "article",
+        "label": "Words that damage relationships",
+        "url": "https://news.google.com/search?q=words+that+damage+relationships+contempt"
+      },
+      {
+        "type": "video",
+        "label": "Things not to say in a fight",
+        "url": "https://www.youtube.com/results?search_query=things+never+to+say+in+an+argument+couple"
+      }
+    ]
+  },
+  {
+    "id": "conflict-073",
+    "category": "Conflict & Repair",
+    "title": "Why We Even Fight",
+    "prompt": "Not all conflict is a threat — some of it is intimacy trying to happen. What has fighting well actually taught us about each other that easy agreement never could?",
+    "followups": [
+      "What have our fights revealed that peace hid?",
+      "Can conflict be a sign we both still care?",
+      "What's a fight you're actually glad we had?"
+    ],
+    "spark": "Esther Perel: 'The quality of your relationships determines the quality of your life' — and how we fight is where that quality is forged.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mating in Captivity",
+        "url": "https://www.goodreads.com/search?q=Mating+in+Captivity+Esther+Perel"
+      },
+      {
+        "type": "video",
+        "label": "The upside of conflict",
+        "url": "https://www.youtube.com/results?search_query=Esther+Perel+productive+conflict+relationships"
+      },
+      {
+        "type": "person",
+        "label": "Esther Perel",
+        "url": "https://en.wikipedia.org/wiki/Esther_Perel"
+      }
+    ]
+  },
+  {
+    "id": "conflict-074",
+    "category": "Conflict & Repair",
+    "title": "Sorry Without Change",
+    "prompt": "An apology with no change behind it eventually stops meaning anything. Is there something I keep apologizing for but not changing, and what would real change look like to you?",
+    "followups": [
+      "Which of my 'sorries' have started to feel empty?",
+      "What matters more to you — the apology or the change?",
+      "What's one change you'd trade all future apologies for?"
+    ],
+    "spark": "Lerner: 'The best apologies are short, and they don't go on to include explanations that risk undoing them' — and they're backed by changed behavior.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why Won't You Apologize?",
+        "url": "https://www.goodreads.com/search?q=Why+Won't+You+Apologize+Harriet+Lerner"
+      },
+      {
+        "type": "video",
+        "label": "Apology without change",
+        "url": "https://www.youtube.com/results?search_query=apology+without+behavior+change+relationship"
+      },
+      {
+        "type": "person",
+        "label": "Harriet Lerner",
+        "url": "https://en.wikipedia.org/wiki/Harriet_Lerner"
+      }
+    ]
+  },
+  {
+    "id": "conflict-075",
+    "category": "Conflict & Repair",
+    "title": "Hearing the Hard Feedback",
+    "prompt": "It's hard to hear that someone we love finds something about us difficult. What's a piece of feedback about yourself you've resisted from me — and is there truth in it worth facing?",
+    "followups": [
+      "What feedback of mine stings because it might be true?",
+      "How can I offer it so you can actually receive it?",
+      "What would change if you leaned into it instead of away?"
+    ],
+    "spark": "Douglas Stone's work on feedback finds we reject truth mostly when it threatens our identity — 'this means I'm a bad partner.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Thanks for the Feedback",
+        "url": "https://www.goodreads.com/search?q=Thanks+for+the+Feedback+Douglas+Stone+Sheila+Heen"
+      },
+      {
+        "type": "video",
+        "label": "Receiving feedback well",
+        "url": "https://www.youtube.com/results?search_query=how+to+receive+feedback+relationships+Douglas+Stone"
+      },
+      {
+        "type": "article",
+        "label": "Receiving criticism from partner",
+        "url": "https://news.google.com/search?q=receiving+criticism+from+partner+defensiveness"
+      }
+    ]
+  },
+  {
+    "id": "conflict-076",
+    "category": "Conflict & Repair",
+    "title": "When Words Aren't Enough",
+    "prompt": "Some ruptures ask for more than a conversation — a change of habit, a shift in how we live. Is there a hurt between us that no talk alone can mend, and what action would it take?",
+    "followups": [
+      "What would show you I've truly heard the deeper message?",
+      "What action would mean more than any words?",
+      "What are we avoiding fixing because it's hard?"
+    ],
+    "spark": "Gottman distinguishes 'solvable' from 'perpetual' problems — and some ruptures need structural change, not just a better conversation.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "When talking isn't enough couples",
+        "url": "https://www.youtube.com/results?search_query=when+talking+isn't+enough+relationship+action"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-077",
+    "category": "Conflict & Repair",
+    "title": "The Shame That Fuels the Fight",
+    "prompt": "Terry Real says shame turns a disagreement toxic — we either collapse under it or puff up to escape it. When does shame sneak into our conflicts, and how does it change you?",
+    "followups": [
+      "Do you tend to shrink or inflate when you feel ashamed?",
+      "How can I disagree with you without shaming you?",
+      "What helps you stay grounded when shame flares?"
+    ],
+    "spark": "Terry Real describes shame as moving us 'one-down' (collapse) or 'one-up' (grandiosity) — neither of which allows real repair.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "I Don't Want to Talk About It",
+        "url": "https://www.goodreads.com/search?q=I+Dont+Want+to+Talk+About+It+Terry+Real"
+      },
+      {
+        "type": "video",
+        "label": "Shame in relationships Terry Real",
+        "url": "https://www.youtube.com/results?search_query=Terry+Real+shame+relationships+one+up+one+down"
+      },
+      {
+        "type": "person",
+        "label": "Terrence Real",
+        "url": "https://en.wikipedia.org/wiki/Terrence_Real"
+      }
+    ]
+  },
+  {
+    "id": "conflict-078",
+    "category": "Conflict & Repair",
+    "title": "From Gridlock to Dialogue",
+    "prompt": "Some of our differences we'll never resolve — but we can move from stuck and bitter to open and talking. What gridlocked issue could we agree to simply keep discussing without pressure to fix?",
+    "followups": [
+      "What would 'agreeing to keep talking' feel like here?",
+      "Can we hold this difference with curiosity instead of dread?",
+      "What's one small step from stuck toward moving?"
+    ],
+    "spark": "Gottman's goal for perpetual problems isn't resolution but 'moving from gridlock to dialogue' — keeping the conversation alive and affectionate.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Gridlock to dialogue Gottman",
+        "url": "https://www.youtube.com/results?search_query=Gottman+gridlock+to+dialogue+perpetual+problems"
+      },
+      {
+        "type": "book",
+        "label": "Fight Right",
+        "url": "https://www.goodreads.com/search?q=Fight+Right+Julie+Gottman+John+Gottman"
+      }
+    ]
+  },
+  {
+    "id": "conflict-079",
+    "category": "Conflict & Repair",
+    "title": "A State-of-the-Union Check-In",
+    "prompt": "Gottman recommends a weekly check-in where couples air grievances and appreciations before they fester. Would a regular ritual like that help us, and what would we want it to include?",
+    "followups": [
+      "What would make a weekly check-in feel safe, not scary?",
+      "What's one thing you'd raise if we did it this week?",
+      "How could we start each check-in with appreciation?"
+    ],
+    "spark": "Gottman's 'State of the Union' meeting: a weekly sit-down to process the good and the hard before small resentments compound.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "State of the union meeting Gottman",
+        "url": "https://www.youtube.com/results?search_query=Gottman+state+of+the+union+weekly+meeting+couples"
+      },
+      {
+        "type": "article",
+        "label": "Weekly relationship check in",
+        "url": "https://news.google.com/search?q=weekly+relationship+check+in+ritual+couples"
+      }
+    ]
+  },
+  {
+    "id": "conflict-080",
+    "category": "Conflict & Repair",
+    "title": "Our Promise to Repair",
+    "prompt": "No couple avoids rupture — but we can promise each other we'll always find the way back. If we made one shared vow about how we'll handle conflict from here on, what would it be?",
+    "followups": [
+      "What do you most want to protect when we fight?",
+      "What promise about repair could we both keep?",
+      "How do you want us to be remembered as a couple who handled the hard parts?"
+    ],
+    "spark": "Sue Johnson: 'The most functional couples... can reach out and repair, and they do it again and again.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Couples who repair well",
+        "url": "https://www.youtube.com/results?search_query=Sue+Johnson+repair+couples+again+and+again"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  }
+]

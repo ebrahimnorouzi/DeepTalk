@@ -1,0 +1,2722 @@
+[
+  {
+    "id": "world-001",
+    "category": "The World & Us",
+    "title": "The Phone Between Us",
+    "prompt": "Think about the last time one of us reached for a phone mid-conversation. What do our devices pull us toward, and what do they quietly pull us away from in each other?",
+    "followups": [
+      "What would a screen-free evening together actually feel like?",
+      "Whose attention do we give more freely — the screen's or each other's?",
+      "Is there a habit around phones we'd both secretly like to change?"
+    ],
+    "spark": "The average person checks their phone around 96 times a day — roughly once every ten waking minutes.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "book",
+        "label": "How to Break Up with Your Phone — Catherine Price",
+        "url": "https://www.goodreads.com/search?q=How+to+Break+Up+with+Your+Phone+Catherine+Price"
+      },
+      {
+        "type": "video",
+        "label": "Your phone is changing you",
+        "url": "https://www.youtube.com/results?search_query=how+smartphones+rewire+attention"
+      },
+      {
+        "type": "article",
+        "label": "Screen time and attention",
+        "url": "https://news.google.com/search?q=smartphone+attention+distraction+study"
+      }
+    ]
+  },
+  {
+    "id": "world-002",
+    "category": "The World & Us",
+    "title": "Our Curated Selves",
+    "prompt": "Social media asks us to perform a version of who we are. How honest do you think each of our online selves is, and what parts of us never make it onto a screen?",
+    "followups": [
+      "What would you never post, no matter what?",
+      "Do you think I come across differently online than in person?",
+      "Whose highlight reel makes you feel worst about your own life?"
+    ],
+    "spark": "\"We shape our tools, and thereafter our tools shape us.\" — often attributed to Marshall McLuhan.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Ten Arguments for Deleting Your Social Media Accounts — Jaron Lanier",
+        "url": "https://www.goodreads.com/search?q=Ten+Arguments+for+Deleting+Your+Social+Media+Accounts+Jaron+Lanier"
+      },
+      {
+        "type": "person",
+        "label": "Jaron Lanier",
+        "url": "https://en.wikipedia.org/wiki/Jaron_Lanier"
+      },
+      {
+        "type": "article",
+        "label": "Social media and identity",
+        "url": "https://news.google.com/search?q=social+media+curated+identity+mental+health"
+      },
+      {
+        "type": "instagram",
+        "label": "Digital wellbeing",
+        "url": "https://www.instagram.com/explore/tags/digitalwellbeing/"
+      }
+    ]
+  },
+  {
+    "id": "world-003",
+    "category": "The World & Us",
+    "title": "When the Machines Can Do It",
+    "prompt": "AI is starting to do work that once needed a person. If a machine could do your job tomorrow, how would you feel — relieved, threatened, or something more complicated?",
+    "followups": [
+      "What part of your work could no machine ever replace?",
+      "Would you trust an AI to make a decision that affected our family?",
+      "What would you do with your days if work stopped being necessary?"
+    ],
+    "spark": "Historian Yuval Noah Harari warns of the rise of a 'useless class' — people economically displaced not by rivals, but by algorithms.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "Will AI take your job",
+        "url": "https://www.youtube.com/results?search_query=future+of+work+AI+automation+jobs"
+      },
+      {
+        "type": "article",
+        "label": "AI and the future of jobs",
+        "url": "https://news.google.com/search?q=AI+automation+jobs+future+of+work"
+      }
+    ]
+  },
+  {
+    "id": "world-004",
+    "category": "The World & Us",
+    "title": "Nothing to Hide?",
+    "prompt": "We're tracked by apps, cameras, and companies more than any humans in history. Where's the line for each of us between convenience and being watched — and have we already crossed it?",
+    "followups": [
+      "What's one thing you wouldn't want any company to know about you?",
+      "Would you trade privacy for a longer, healthier life?",
+      "Do we owe our future kids a more private world than the one we have?"
+    ],
+    "spark": "\"Arguing that you don't care about privacy because you have nothing to hide is like saying you don't care about free speech because you have nothing to say.\" — Edward Snowden.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Age of Surveillance Capitalism — Shoshana Zuboff",
+        "url": "https://www.goodreads.com/search?q=The+Age+of+Surveillance+Capitalism+Shoshana+Zuboff"
+      },
+      {
+        "type": "person",
+        "label": "Edward Snowden",
+        "url": "https://en.wikipedia.org/wiki/Edward_Snowden"
+      },
+      {
+        "type": "video",
+        "label": "How companies track you",
+        "url": "https://www.youtube.com/results?search_query=surveillance+capitalism+data+tracking+explained"
+      },
+      {
+        "type": "article",
+        "label": "Privacy and surveillance",
+        "url": "https://news.google.com/search?q=data+privacy+surveillance+capitalism"
+      }
+    ]
+  },
+  {
+    "id": "world-005",
+    "category": "The World & Us",
+    "title": "The Weather of Our Lives",
+    "prompt": "Climate change can feel enormous and abstract. When you honestly sit with it, what do you feel — and how much does it shape the plans we make together?",
+    "followups": [
+      "Does the climate future change how you think about having kids?",
+      "What's one change we could actually make together, and one we probably won't?",
+      "Is optimism or realism the more useful attitude here?"
+    ],
+    "spark": "The last decade contained the ten hottest years ever recorded on Earth.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Uninhabitable Earth — David Wallace-Wells",
+        "url": "https://www.goodreads.com/search?q=The+Uninhabitable+Earth+David+Wallace-Wells"
+      },
+      {
+        "type": "video",
+        "label": "Climate change explained",
+        "url": "https://www.youtube.com/results?search_query=climate+change+explained+simply"
+      },
+      {
+        "type": "article",
+        "label": "Climate change latest",
+        "url": "https://news.google.com/search?q=climate+change+global+temperature+record"
+      },
+      {
+        "type": "instagram",
+        "label": "Climate voices",
+        "url": "https://www.instagram.com/explore/tags/climatechange/"
+      }
+    ]
+  },
+  {
+    "id": "world-006",
+    "category": "The World & Us",
+    "title": "Drinking from the Firehose",
+    "prompt": "There's more news in a single day now than a person once saw in a year. How does the constant stream of headlines make you feel, and does staying informed actually make us wiser?",
+    "followups": [
+      "When did the news last genuinely change your mind about something?",
+      "Would we be happier knowing less?",
+      "How do you decide what's worth caring about?"
+    ],
+    "spark": "A weekday edition of a major newspaper contains more information than the average person in the 1600s encountered in a lifetime.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "book",
+        "label": "Amusing Ourselves to Death — Neil Postman",
+        "url": "https://www.goodreads.com/search?q=Amusing+Ourselves+to+Death+Neil+Postman"
+      },
+      {
+        "type": "article",
+        "label": "News overload",
+        "url": "https://news.google.com/search?q=news+overload+information+fatigue"
+      },
+      {
+        "type": "podcast",
+        "label": "Media diet",
+        "url": "https://www.google.com/search?q=news+consumption+media+diet+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-007",
+    "category": "The World & Us",
+    "title": "The Cult of Busy",
+    "prompt": "Somewhere along the way, being busy became a badge of honor. Do we wear it too — and who taught us that our worth is measured by how much we produce?",
+    "followups": [
+      "When did you last feel proud of doing nothing?",
+      "Whose definition of 'success' are we actually chasing?",
+      "What would 'enough' look like for us?"
+    ],
+    "spark": "\"Time is the coin of your life. It is the only coin you have, and only you can determine how it will be spent.\" — Carl Sandburg.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks — Oliver Burkeman",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "person",
+        "label": "Oliver Burkeman",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "The cult of busyness",
+        "url": "https://www.youtube.com/results?search_query=cult+of+busy+productivity+culture"
+      },
+      {
+        "type": "article",
+        "label": "Hustle culture",
+        "url": "https://news.google.com/search?q=hustle+culture+burnout+work"
+      }
+    ]
+  },
+  {
+    "id": "world-008",
+    "category": "The World & Us",
+    "title": "Home Became the Office",
+    "prompt": "For many people, the walls between work and home have dissolved. Has that freed us or trapped us — and where does one of our days end and the other begin?",
+    "followups": [
+      "Can you fully switch off from work when you're with me?",
+      "What did the old commute give us that we didn't notice we'd lost?",
+      "If we could design the perfect balance, what would it look like?"
+    ],
+    "spark": "Remote workers report saving an average of 72 minutes a day once spent commuting — but many say the workday quietly grew longer.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "A World Without Email — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=A+World+Without+Email+Cal+Newport"
+      },
+      {
+        "type": "person",
+        "label": "Cal Newport",
+        "url": "https://en.wikipedia.org/wiki/Cal_Newport"
+      },
+      {
+        "type": "article",
+        "label": "Remote work culture",
+        "url": "https://news.google.com/search?q=remote+work+hybrid+work+culture"
+      },
+      {
+        "type": "podcast",
+        "label": "Work-life boundaries",
+        "url": "https://www.google.com/search?q=remote+work+life+balance+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-009",
+    "category": "The World & Us",
+    "title": "What's Even True Anymore",
+    "prompt": "Deepfakes, misinformation, and spin make it harder to know what's real. How do each of us decide what to believe, and has that gotten harder over our lifetimes?",
+    "followups": [
+      "Have you ever shared something online that turned out to be false?",
+      "Who do you actually trust to tell you the truth?",
+      "Does it matter if a comforting story is technically untrue?"
+    ],
+    "spark": "MIT researchers found false news stories spread six times faster on social media than true ones.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "How misinformation spreads",
+        "url": "https://www.youtube.com/results?search_query=how+misinformation+spreads+online"
+      },
+      {
+        "type": "article",
+        "label": "Misinformation and deepfakes",
+        "url": "https://news.google.com/search?q=misinformation+deepfakes+fact+checking"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      }
+    ]
+  },
+  {
+    "id": "world-010",
+    "category": "The World & Us",
+    "title": "The Great Unplugging",
+    "prompt": "Imagine we deleted every app and went dark for a month. What are you most afraid we'd miss — and what do you suspect we might finally rediscover?",
+    "followups": [
+      "What's the first thing you'd reach for out of habit?",
+      "Would we talk more, or run out of things to say?",
+      "Is there an app that adds nothing good to your life?"
+    ],
+    "spark": "Studies of short 'digital detoxes' show measurable drops in anxiety within just a few days offline.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Digital Minimalism — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Digital+Minimalism+Cal+Newport"
+      },
+      {
+        "type": "video",
+        "label": "I quit social media for 30 days",
+        "url": "https://www.youtube.com/results?search_query=digital+detox+30+days+experiment"
+      },
+      {
+        "type": "article",
+        "label": "Digital detox",
+        "url": "https://news.google.com/search?q=digital+detox+mental+health+benefits"
+      },
+      {
+        "type": "instagram",
+        "label": "Offline life",
+        "url": "https://www.instagram.com/explore/tags/digitaldetox/"
+      }
+    ]
+  },
+  {
+    "id": "world-011",
+    "category": "The World & Us",
+    "title": "Falling for the Algorithm",
+    "prompt": "People are forming real bonds with AI companions and chatbots. Is that a sad symptom of loneliness, a genuine new kind of relationship, or a little of both?",
+    "followups": [
+      "Could an AI ever understand you in a way a person couldn't?",
+      "Would it bother you if a lonely friend fell in love with an AI?",
+      "What can a person give you that no machine ever could?"
+    ],
+    "spark": "Millions of people now talk to AI companion apps daily — some for hours — describing the bond as a genuine friendship.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Falling in love with AI",
+        "url": "https://www.youtube.com/results?search_query=people+falling+in+love+with+AI+companions"
+      },
+      {
+        "type": "article",
+        "label": "AI companions and loneliness",
+        "url": "https://news.google.com/search?q=AI+companion+chatbot+relationships+loneliness"
+      },
+      {
+        "type": "person",
+        "label": "Sherry Turkle",
+        "url": "https://en.wikipedia.org/wiki/Sherry_Turkle"
+      }
+    ]
+  },
+  {
+    "id": "world-012",
+    "category": "The World & Us",
+    "title": "Love by Algorithm",
+    "prompt": "Most couples today meet through a screen and a swipe. If we'd had to rely only on chance — no apps, no algorithms — do you think we'd still have found each other?",
+    "followups": [
+      "What does an app get right about matching people, and what does it miss entirely?",
+      "Would you swipe right on your past self?",
+      "Has choosing from 'endless options' made people better or worse at commitment?"
+    ],
+    "spark": "Online dating is now the single most common way couples in many countries meet — overtaking friends, work, and family.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Modern Romance — Aziz Ansari",
+        "url": "https://www.goodreads.com/search?q=Modern+Romance+Aziz+Ansari"
+      },
+      {
+        "type": "video",
+        "label": "How dating apps changed love",
+        "url": "https://www.youtube.com/results?search_query=how+dating+apps+changed+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Dating apps and love",
+        "url": "https://news.google.com/search?q=online+dating+apps+how+couples+meet"
+      },
+      {
+        "type": "podcast",
+        "label": "Modern love",
+        "url": "https://www.google.com/search?q=modern+love+dating+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-013",
+    "category": "The World & Us",
+    "title": "The Invisible Editors",
+    "prompt": "Algorithms quietly decide what news, music, and ideas we each see. How much of what we think is really ours — and how much was chosen for us by a machine we've never met?",
+    "followups": [
+      "When did an algorithm last surprise you with something you loved?",
+      "Do you think we're being nudged toward becoming different people?",
+      "Whose feed would you least want to spend a week living inside?"
+    ],
+    "spark": "\"The medium is the message.\" — Marshall McLuhan argued the tools we use shape us more than the content they carry.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Filter Bubble — Eli Pariser",
+        "url": "https://www.goodreads.com/search?q=The+Filter+Bubble+Eli+Pariser"
+      },
+      {
+        "type": "person",
+        "label": "Marshall McLuhan",
+        "url": "https://en.wikipedia.org/wiki/Marshall_McLuhan"
+      },
+      {
+        "type": "video",
+        "label": "How algorithms shape you",
+        "url": "https://www.youtube.com/results?search_query=how+recommendation+algorithms+shape+what+you+see"
+      },
+      {
+        "type": "article",
+        "label": "Algorithms and society",
+        "url": "https://news.google.com/search?q=recommendation+algorithms+filter+bubble"
+      }
+    ]
+  },
+  {
+    "id": "world-014",
+    "category": "The World & Us",
+    "title": "The Public Square Trial",
+    "prompt": "Online, a single mistake can follow someone forever. Where's the line between holding people accountable and a kind of digital mob justice — and could either of us survive our worst day going viral?",
+    "followups": [
+      "Do people deserve to be defined by their worst moment?",
+      "Have you ever piled on, even quietly, with a like?",
+      "What would forgiveness look like in the age of screenshots?"
+    ],
+    "spark": "\"We are back to the shaming days of the 17th century, only now the town square is the entire internet.\" — inspired by Jon Ronson's reporting.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "So You've Been Publicly Shamed — Jon Ronson",
+        "url": "https://www.goodreads.com/search?q=So+You've+Been+Publicly+Shamed+Jon+Ronson"
+      },
+      {
+        "type": "person",
+        "label": "Jon Ronson",
+        "url": "https://en.wikipedia.org/wiki/Jon_Ronson"
+      },
+      {
+        "type": "video",
+        "label": "The price of public shaming",
+        "url": "https://www.youtube.com/results?search_query=public+shaming+cancel+culture+internet"
+      },
+      {
+        "type": "article",
+        "label": "Online shaming and accountability",
+        "url": "https://news.google.com/search?q=cancel+culture+public+shaming+online"
+      }
+    ]
+  },
+  {
+    "id": "world-015",
+    "category": "The World & Us",
+    "title": "Where Free Speech Ends",
+    "prompt": "We all believe in free speech — until someone says something we find hateful or false. Where would each of us honestly draw the line, and who should get to decide?",
+    "followups": [
+      "Should a private company be able to silence anyone it wants?",
+      "Is there an idea so dangerous it shouldn't be spoken?",
+      "Have you ever stayed quiet to avoid a fight online?"
+    ],
+    "spark": "\"I disapprove of what you say, but I will defend to the death your right to say it.\" — a line long used to summarize Voltaire's spirit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "On Liberty — John Stuart Mill",
+        "url": "https://www.goodreads.com/search?q=On+Liberty+John+Stuart+Mill"
+      },
+      {
+        "type": "video",
+        "label": "The free speech debate",
+        "url": "https://www.youtube.com/results?search_query=free+speech+debate+social+media+moderation"
+      },
+      {
+        "type": "article",
+        "label": "Free speech and moderation",
+        "url": "https://news.google.com/search?q=free+speech+online+content+moderation+debate"
+      },
+      {
+        "type": "person",
+        "label": "John Stuart Mill",
+        "url": "https://en.wikipedia.org/wiki/John_Stuart_Mill"
+      }
+    ]
+  },
+  {
+    "id": "world-016",
+    "category": "The World & Us",
+    "title": "The Widening Gap",
+    "prompt": "The gap between the richest and the rest keeps growing. Does that inequality bother each of us on a gut level, or does it feel like just how the world works?",
+    "followups": [
+      "Is there a level of wealth that's simply too much for one person?",
+      "Do you think hard work reliably leads to a good life anymore?",
+      "How much does luck explain where we each ended up?"
+    ],
+    "spark": "The richest 1% now own more wealth than the bottom 95% of humanity combined, according to Oxfam analyses.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Capital in the Twenty-First Century — Thomas Piketty",
+        "url": "https://www.goodreads.com/search?q=Capital+in+the+Twenty-First+Century+Thomas+Piketty"
+      },
+      {
+        "type": "person",
+        "label": "Thomas Piketty",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Piketty"
+      },
+      {
+        "type": "video",
+        "label": "Wealth inequality explained",
+        "url": "https://www.youtube.com/results?search_query=wealth+inequality+explained"
+      },
+      {
+        "type": "article",
+        "label": "Wealth inequality",
+        "url": "https://news.google.com/search?q=wealth+inequality+gap+richest"
+      }
+    ]
+  },
+  {
+    "id": "world-017",
+    "category": "The World & Us",
+    "title": "The Stuff We Buy",
+    "prompt": "We're surrounded by more things than any generation before us, yet the buying never quite satisfies. What are we really shopping for — and does either of us do it to fill something else?",
+    "followups": [
+      "What's the last purchase that genuinely made you happier a month later?",
+      "Could you go a season buying nothing but essentials?",
+      "What do we own that owns us back?"
+    ],
+    "spark": "The average home today contains around 300,000 items — while studies find clutter measurably raises stress hormones.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Life-Changing Magic of Tidying Up — Marie Kondo",
+        "url": "https://www.goodreads.com/search?q=The+Life-Changing+Magic+of+Tidying+Up+Marie+Kondo"
+      },
+      {
+        "type": "video",
+        "label": "The story of stuff",
+        "url": "https://www.youtube.com/results?search_query=story+of+stuff+consumerism+explained"
+      },
+      {
+        "type": "article",
+        "label": "Consumerism and happiness",
+        "url": "https://news.google.com/search?q=consumerism+materialism+happiness"
+      },
+      {
+        "type": "instagram",
+        "label": "Less is more",
+        "url": "https://www.instagram.com/explore/tags/minimalism/"
+      }
+    ]
+  },
+  {
+    "id": "world-018",
+    "category": "The World & Us",
+    "title": "Losing the Deep End",
+    "prompt": "Nicholas Carr argues the internet is retraining our brains to skim, not to think deeply. Have you noticed that in yourself — and when did you last lose yourself completely in a single, long idea?",
+    "followups": [
+      "When did you last read a whole book without checking your phone?",
+      "What kind of thinking do you miss being able to do?",
+      "Could we build a ritual that protects deep focus for both of us?"
+    ],
+    "spark": "\"What the Net seems to be doing is chipping away my capacity for concentration and contemplation.\" — Nicholas Carr, The Shallows.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "person",
+        "label": "Nicholas Carr",
+        "url": "https://en.wikipedia.org/wiki/Nicholas_Carr"
+      },
+      {
+        "type": "video",
+        "label": "Is the internet rewiring your brain",
+        "url": "https://www.youtube.com/results?search_query=internet+rewiring+brain+attention+span"
+      },
+      {
+        "type": "article",
+        "label": "Attention span and technology",
+        "url": "https://news.google.com/search?q=declining+attention+span+internet+focus"
+      }
+    ]
+  },
+  {
+    "id": "world-019",
+    "category": "The World & Us",
+    "title": "Outsourcing Our Memory",
+    "prompt": "We used to memorize phone numbers, directions, and facts; now we just ask a search bar. What have we gained by outsourcing our memory to machines — and what quiet skill have we let go?",
+    "followups": [
+      "What's something you used to know by heart and no longer do?",
+      "Does it matter if we know less, as long as we can look it up?",
+      "What's one thing you'd never want to forget how to do yourself?"
+    ],
+    "spark": "Psychologists call it the 'Google effect' — we increasingly remember where to find information rather than the information itself.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "video",
+        "label": "The Google effect on memory",
+        "url": "https://www.youtube.com/results?search_query=google+effect+memory+transactive+memory"
+      },
+      {
+        "type": "article",
+        "label": "Technology and memory",
+        "url": "https://news.google.com/search?q=google+effect+digital+amnesia+memory"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The Google effect",
+        "url": "https://en.wikipedia.org/wiki/Google_effect"
+      }
+    ]
+  },
+  {
+    "id": "world-020",
+    "category": "The World & Us",
+    "title": "Skimming vs Savoring",
+    "prompt": "Reading a novel and scrolling a feed use very different muscles. Which kind of attention do each of us live in more these days, and what would it take to reclaim the slower one together?",
+    "followups": [
+      "What's a book that once swallowed you whole?",
+      "Could we read the same thing and talk about it, like a two-person book club?",
+      "Do you think faster is always better?"
+    ],
+    "spark": "\"Once I was a scuba diver in the sea of words. Now I zip along the surface like a guy on a Jet Ski.\" — Nicholas Carr.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "book",
+        "label": "Reader, Come Home — Maryanne Wolf",
+        "url": "https://www.goodreads.com/search?q=Reader,+Come+Home+Maryanne+Wolf"
+      },
+      {
+        "type": "video",
+        "label": "Deep reading vs skimming",
+        "url": "https://www.youtube.com/results?search_query=deep+reading+vs+digital+skimming"
+      },
+      {
+        "type": "article",
+        "label": "Reading in the digital age",
+        "url": "https://news.google.com/search?q=deep+reading+digital+age+attention"
+      }
+    ]
+  },
+  {
+    "id": "world-021",
+    "category": "The World & Us",
+    "title": "The Price of Enough",
+    "prompt": "Money can buy comfort, but the link to happiness gets murky after a point. What does 'enough money' mean to each of us — and would more of it actually make our life together better?",
+    "followups": [
+      "What's something money genuinely bought that made you happier?",
+      "Would we change how we live if we suddenly had twice as much?",
+      "What's the cost of chasing more that people rarely count?"
+    ],
+    "spark": "Research suggests emotional wellbeing rises with income up to a point, then largely plateaus — money buys relief from misery more than joy.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "video",
+        "label": "Does money buy happiness",
+        "url": "https://www.youtube.com/results?search_query=does+money+buy+happiness+research"
+      },
+      {
+        "type": "article",
+        "label": "Money and happiness",
+        "url": "https://news.google.com/search?q=money+income+happiness+research"
+      },
+      {
+        "type": "podcast",
+        "label": "Money and meaning",
+        "url": "https://www.google.com/search?q=money+happiness+psychology+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-022",
+    "category": "The World & Us",
+    "title": "A World Without Work",
+    "prompt": "Automation may one day do most of the jobs humans do now. If we didn't have to work to survive, what would give each of our lives shape and meaning instead?",
+    "followups": [
+      "What would you do with a life you didn't have to earn?",
+      "Does work give you identity, or just a paycheck?",
+      "Would a world without jobs be a paradise or a crisis?"
+    ],
+    "spark": "Harari asks: when algorithms make many of us economically unnecessary, what will we do with our newfound, unwanted free time?",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "A world without work",
+        "url": "https://www.youtube.com/results?search_query=future+world+without+work+automation"
+      },
+      {
+        "type": "article",
+        "label": "Automation and universal basic income",
+        "url": "https://news.google.com/search?q=automation+future+of+work+basic+income"
+      }
+    ]
+  },
+  {
+    "id": "world-023",
+    "category": "The World & Us",
+    "title": "Editing the Human",
+    "prompt": "Gene editing may soon let parents choose traits for their children. If we could safely prevent a disease — or pick eye color, height, intelligence — how far would each of us be willing to go?",
+    "followups": [
+      "Where's the line between healing and designing a person?",
+      "Would a child feel loved or engineered?",
+      "Who should be allowed to make these choices — parents, doctors, or no one?"
+    ],
+    "spark": "Harari suggests the 21st century's great project may be upgrading humans into 'gods' — redesigning life itself.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "book",
+        "label": "The Code Breaker — Walter Isaacson",
+        "url": "https://www.goodreads.com/search?q=The+Code+Breaker+Walter+Isaacson"
+      },
+      {
+        "type": "video",
+        "label": "Designer babies and CRISPR",
+        "url": "https://www.youtube.com/results?search_query=CRISPR+gene+editing+designer+babies+ethics"
+      },
+      {
+        "type": "article",
+        "label": "Gene editing ethics",
+        "url": "https://news.google.com/search?q=CRISPR+gene+editing+ethics+designer+babies"
+      }
+    ]
+  },
+  {
+    "id": "world-024",
+    "category": "The World & Us",
+    "title": "The Cure for Death",
+    "prompt": "Some scientists now treat aging as a disease to be solved. If we could live to 150 in good health — or forever — would you want it, and would a life without an ending still feel precious?",
+    "followups": [
+      "Does knowing life ends make it more meaningful?",
+      "Would you want to grow old, or stay young indefinitely?",
+      "Who would you most want to keep by your side for centuries?"
+    ],
+    "spark": "\"Death is not a metaphysical necessity but a technical problem.\" — a provocation from Harari's Homo Deus.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "book",
+        "label": "Lifespan — David Sinclair",
+        "url": "https://www.goodreads.com/search?q=Lifespan+David+Sinclair"
+      },
+      {
+        "type": "video",
+        "label": "Can we cure aging",
+        "url": "https://www.youtube.com/results?search_query=can+science+cure+aging+longevity+research"
+      },
+      {
+        "type": "article",
+        "label": "Longevity science",
+        "url": "https://news.google.com/search?q=longevity+anti+aging+science+research"
+      }
+    ]
+  },
+  {
+    "id": "world-025",
+    "category": "The World & Us",
+    "title": "Data Is the New Oil",
+    "prompt": "Every click, like, and search we make is harvested and sold. If our attention and data are now the most valuable resource on Earth, what do each of us think we're really trading them for?",
+    "followups": [
+      "Do you feel like a customer of these apps, or the product?",
+      "What's your data actually worth to you?",
+      "Would you pay real money to never be tracked again?"
+    ],
+    "spark": "\"If you're not paying for the product, you are the product.\" — a warning popularized by the film The Social Dilemma.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Age of Surveillance Capitalism — Shoshana Zuboff",
+        "url": "https://www.goodreads.com/search?q=The+Age+of+Surveillance+Capitalism+Shoshana+Zuboff"
+      },
+      {
+        "type": "video",
+        "label": "The Social Dilemma",
+        "url": "https://www.youtube.com/results?search_query=The+Social+Dilemma+documentary+data"
+      },
+      {
+        "type": "article",
+        "label": "Data economy and privacy",
+        "url": "https://news.google.com/search?q=personal+data+economy+privacy+value"
+      },
+      {
+        "type": "person",
+        "label": "Shoshana Zuboff",
+        "url": "https://en.wikipedia.org/wiki/Shoshana_Zuboff"
+      }
+    ]
+  },
+  {
+    "id": "world-026",
+    "category": "The World & Us",
+    "title": "Our Digital Ghosts",
+    "prompt": "When we die, our photos, messages, and profiles may linger online for decades. What do each of us want to happen to our digital selves — and is a version of us that outlives us comforting or eerie?",
+    "followups": [
+      "Would you want your messages preserved or deleted?",
+      "Should a company be allowed to recreate a 'chatbot' of you?",
+      "What single thing would you want remembered offline, in the real world?"
+    ],
+    "spark": "By some estimates, dead users could outnumber living ones on major social platforms within this century.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "What happens to your data when you die",
+        "url": "https://www.youtube.com/results?search_query=what+happens+to+your+digital+life+after+death"
+      },
+      {
+        "type": "article",
+        "label": "Digital afterlife",
+        "url": "https://news.google.com/search?q=digital+afterlife+data+death+online+legacy"
+      },
+      {
+        "type": "podcast",
+        "label": "Death in the digital age",
+        "url": "https://www.google.com/search?q=digital+legacy+death+technology+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-027",
+    "category": "The World & Us",
+    "title": "Screens and the Next Generation",
+    "prompt": "Imagine raising a child in a world of endless screens. What rules would each of us want — and are we honestly modeling the relationship with technology we'd want them to have?",
+    "followups": [
+      "At what age would you give a child a smartphone?",
+      "What did our own childhoods have that theirs might not?",
+      "Do we practice what we'd preach to them?"
+    ],
+    "spark": "Some Silicon Valley executives who built these apps famously send their own children to low-tech, screen-free schools.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Anxious Generation — Jonathan Haidt",
+        "url": "https://www.goodreads.com/search?q=The+Anxious+Generation+Jonathan+Haidt"
+      },
+      {
+        "type": "person",
+        "label": "Jonathan Haidt",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Haidt"
+      },
+      {
+        "type": "video",
+        "label": "Kids and screens",
+        "url": "https://www.youtube.com/results?search_query=children+screen+time+smartphones+effects"
+      },
+      {
+        "type": "article",
+        "label": "Kids and technology",
+        "url": "https://news.google.com/search?q=children+screen+time+smartphones+mental+health"
+      }
+    ]
+  },
+  {
+    "id": "world-028",
+    "category": "The World & Us",
+    "title": "Trial by Screenshot",
+    "prompt": "A private moment can now become public evidence in seconds. Does living with that possibility change how each of us behaves — and are we all a little more guarded than humans used to be?",
+    "followups": [
+      "Do you censor yourself, knowing anything could be recorded?",
+      "Is there freedom in being unobserved that we're losing?",
+      "When did you last feel truly, unrecorded private?"
+    ],
+    "spark": "There are now more cameras than people in some cities — most of them in our own pockets.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Circle — Dave Eggers",
+        "url": "https://www.goodreads.com/search?q=The+Circle+Dave+Eggers"
+      },
+      {
+        "type": "video",
+        "label": "Life under constant surveillance",
+        "url": "https://www.youtube.com/results?search_query=living+under+constant+surveillance+cameras"
+      },
+      {
+        "type": "article",
+        "label": "Surveillance and privacy",
+        "url": "https://news.google.com/search?q=surveillance+cameras+privacy+society"
+      },
+      {
+        "type": "instagram",
+        "label": "Slow living",
+        "url": "https://www.instagram.com/explore/tags/slowliving/"
+      }
+    ]
+  },
+  {
+    "id": "world-029",
+    "category": "The World & Us",
+    "title": "The Great Divide",
+    "prompt": "Politics seems to split families, friends, even couples more than it used to. Have we grown more divided as a society — and how do each of us stay close to people who see the world differently?",
+    "followups": [
+      "Could you love someone who voted opposite to you?",
+      "When did you last change your mind after really listening?",
+      "Is disagreement a threat to us, or a sign we're both thinking?"
+    ],
+    "spark": "Studies find people are now more reluctant to have their child marry someone from the opposing political party than the opposing religion.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why We're Polarized — Ezra Klein",
+        "url": "https://www.goodreads.com/search?q=Why+We're+Polarized+Ezra+Klein"
+      },
+      {
+        "type": "person",
+        "label": "Ezra Klein",
+        "url": "https://en.wikipedia.org/wiki/Ezra_Klein"
+      },
+      {
+        "type": "video",
+        "label": "Why are we so polarized",
+        "url": "https://www.youtube.com/results?search_query=political+polarization+explained"
+      },
+      {
+        "type": "article",
+        "label": "Political polarization",
+        "url": "https://news.google.com/search?q=political+polarization+divide+society"
+      }
+    ]
+  },
+  {
+    "id": "world-030",
+    "category": "The World & Us",
+    "title": "Inside the Echo Chamber",
+    "prompt": "It's easy to end up hearing only voices that already agree with us. How would each of us know if we were trapped in an echo chamber — and when did we last truly seek out a view we dislike?",
+    "followups": [
+      "Whose opinions do you avoid, and why?",
+      "Could we deliberately read something we'd normally scroll past?",
+      "Is comfort or truth more important to you in what you consume?"
+    ],
+    "spark": "\"It is the mark of an educated mind to be able to entertain a thought without accepting it.\" — attributed to Aristotle.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Filter Bubble — Eli Pariser",
+        "url": "https://www.goodreads.com/search?q=The+Filter+Bubble+Eli+Pariser"
+      },
+      {
+        "type": "person",
+        "label": "Eli Pariser",
+        "url": "https://en.wikipedia.org/wiki/Eli_Pariser"
+      },
+      {
+        "type": "video",
+        "label": "How to escape your echo chamber",
+        "url": "https://www.youtube.com/results?search_query=how+to+escape+echo+chamber+filter+bubble"
+      },
+      {
+        "type": "article",
+        "label": "Echo chambers online",
+        "url": "https://news.google.com/search?q=echo+chamber+social+media+filter+bubble"
+      }
+    ]
+  },
+  {
+    "id": "world-031",
+    "category": "The World & Us",
+    "title": "The Meritocracy Myth",
+    "prompt": "We're told that anyone who works hard enough can succeed. Do each of us really believe that — or does where you're born still decide most of where you'll end up?",
+    "followups": [
+      "How much of your own path was effort, and how much was luck?",
+      "Does believing in meritocracy make winners arrogant and losers ashamed?",
+      "What would a fairer version of success look like?"
+    ],
+    "spark": "\"The relentless emphasis on rising and striving corrodes the common good.\" — Michael Sandel, The Tyranny of Merit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Tyranny of Merit — Michael Sandel",
+        "url": "https://www.goodreads.com/search?q=The+Tyranny+of+Merit+Michael+Sandel"
+      },
+      {
+        "type": "person",
+        "label": "Michael J. Sandel",
+        "url": "https://en.wikipedia.org/wiki/Michael_J._Sandel"
+      },
+      {
+        "type": "video",
+        "label": "The problem with meritocracy",
+        "url": "https://www.youtube.com/results?search_query=tyranny+of+merit+Michael+Sandel"
+      },
+      {
+        "type": "article",
+        "label": "Meritocracy debate",
+        "url": "https://news.google.com/search?q=meritocracy+inequality+opportunity"
+      }
+    ]
+  },
+  {
+    "id": "world-032",
+    "category": "The World & Us",
+    "title": "Money for Being Alive",
+    "prompt": "Some propose giving everyone a basic income, no strings attached. Would that free people to live fuller lives, or would each of us lose something we get from having to earn our keep?",
+    "followups": [
+      "What would you do if a check arrived every month, guaranteed?",
+      "Does work give dignity, or just money?",
+      "Would you still do your job if you didn't need the income?"
+    ],
+    "spark": "Every basic-income pilot from Finland to Kenya has faced the same fear — and mostly failed to find it: that people would simply stop working.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Utopia for Realists — Rutger Bregman",
+        "url": "https://www.goodreads.com/search?q=Utopia+for+Realists+Rutger+Bregman"
+      },
+      {
+        "type": "person",
+        "label": "Rutger Bregman",
+        "url": "https://en.wikipedia.org/wiki/Rutger_Bregman"
+      },
+      {
+        "type": "video",
+        "label": "Universal basic income explained",
+        "url": "https://www.youtube.com/results?search_query=universal+basic+income+explained"
+      },
+      {
+        "type": "article",
+        "label": "Universal basic income",
+        "url": "https://news.google.com/search?q=universal+basic+income+pilot+results"
+      }
+    ]
+  },
+  {
+    "id": "world-033",
+    "category": "The World & Us",
+    "title": "Everyone's a Freelancer",
+    "prompt": "More people than ever piece together a living from gigs and side hustles. Is this freedom or precarity — and does the trade of security for flexibility feel worth it to either of us?",
+    "followups": [
+      "Would you rather have one steady job or be your own boss?",
+      "What does 'job security' even mean to you anymore?",
+      "What would we risk if we bet everything on ourselves?"
+    ],
+    "spark": "In some economies, over a third of workers now earn income through gig or freelance platforms rather than a single employer.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Bullshit Jobs — David Graeber",
+        "url": "https://www.goodreads.com/search?q=Bullshit+Jobs+David+Graeber"
+      },
+      {
+        "type": "video",
+        "label": "The gig economy explained",
+        "url": "https://www.youtube.com/results?search_query=gig+economy+explained+pros+cons"
+      },
+      {
+        "type": "article",
+        "label": "Gig economy and work",
+        "url": "https://news.google.com/search?q=gig+economy+freelance+workers+rights"
+      },
+      {
+        "type": "podcast",
+        "label": "Future of work",
+        "url": "https://www.google.com/search?q=gig+economy+future+of+work+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-034",
+    "category": "The World & Us",
+    "title": "Running on Empty",
+    "prompt": "Burnout has become almost normal — a background hum in modern life. When did each of us last feel truly rested, and what is it we're all running so hard toward?",
+    "followups": [
+      "What does rest actually look like for you — not just collapsing?",
+      "Can you tell when I'm burning out before I can?",
+      "What would we have to give up to slow down?"
+    ],
+    "spark": "The World Health Organization now formally classifies burnout as an 'occupational phenomenon' — a sign of chronic, unmanaged stress.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Burnout — Emily Nagoski and Amelia Nagoski",
+        "url": "https://www.goodreads.com/search?q=Burnout+Emily+Nagoski+and+Amelia+Nagoski"
+      },
+      {
+        "type": "video",
+        "label": "How to recover from burnout",
+        "url": "https://www.youtube.com/results?search_query=how+to+recover+from+burnout"
+      },
+      {
+        "type": "article",
+        "label": "Burnout epidemic",
+        "url": "https://news.google.com/search?q=burnout+epidemic+work+stress"
+      },
+      {
+        "type": "podcast",
+        "label": "Rest and recovery",
+        "url": "https://www.google.com/search?q=burnout+recovery+rest+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-035",
+    "category": "The World & Us",
+    "title": "Redefining Success",
+    "prompt": "The world hands us a ready-made scoreboard: money, status, titles. If we threw it out and wrote our own definition of a successful life, what would each of us put at the top?",
+    "followups": [
+      "Whose approval are you still quietly chasing?",
+      "What would 'winning at life' look like just for us?",
+      "What would you regret not having done, if this were the end?"
+    ],
+    "spark": "\"For what shall it profit a man, if he shall gain the whole world, and lose his own soul?\" — an old question the modern race rarely stops to ask.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Four Thousand Weeks — Oliver Burkeman",
+        "url": "https://www.goodreads.com/search?q=Four+Thousand+Weeks+Oliver+Burkeman"
+      },
+      {
+        "type": "video",
+        "label": "Redefining success",
+        "url": "https://www.youtube.com/results?search_query=redefining+success+meaningful+life"
+      },
+      {
+        "type": "article",
+        "label": "Rethinking success",
+        "url": "https://news.google.com/search?q=rethinking+success+meaning+life"
+      },
+      {
+        "type": "podcast",
+        "label": "What is success",
+        "url": "https://www.google.com/search?q=meaning+of+success+life+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-036",
+    "category": "The World & Us",
+    "title": "Citizens of Everywhere",
+    "prompt": "The world feels smaller — we eat, watch, and befriend across borders. Do each of us feel more like citizens of a place, or of the whole planet, and what have we gained or lost in that shift?",
+    "followups": [
+      "Where does 'home' really live for you?",
+      "Has the world becoming one big culture made us richer or blander?",
+      "What local tradition would you fight to keep?"
+    ],
+    "spark": "\"For the first time in history, a single culture — the global culture — encompasses the entire world.\" — Yuval Noah Harari, Sapiens.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "Globalization explained",
+        "url": "https://www.youtube.com/results?search_query=globalization+culture+explained"
+      },
+      {
+        "type": "article",
+        "label": "Global culture and identity",
+        "url": "https://news.google.com/search?q=globalization+global+culture+identity"
+      }
+    ]
+  },
+  {
+    "id": "world-037",
+    "category": "The World & Us",
+    "title": "Lines on a Map",
+    "prompt": "Borders decide who's welcome and who's turned away, often by accident of birth. When each of us really thinks about migration, what feels fair — and how much of our own good fortune is just where we happened to be born?",
+    "followups": [
+      "If our roles were reversed, would we want the door opened?",
+      "What do we owe strangers fleeing hardship?",
+      "Are nations more like families or more like clubs?"
+    ],
+    "spark": "Roughly one in every 70 people on Earth has been forcibly displaced from home — the highest number ever recorded.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Line Becomes a River — Francisco Cantú",
+        "url": "https://www.goodreads.com/search?q=The+Line+Becomes+a+River+Francisco+Cantú"
+      },
+      {
+        "type": "video",
+        "label": "The global migration story",
+        "url": "https://www.youtube.com/results?search_query=global+migration+refugees+explained"
+      },
+      {
+        "type": "article",
+        "label": "Migration and borders",
+        "url": "https://news.google.com/search?q=migration+refugees+borders+policy"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Forced displacement",
+        "url": "https://en.wikipedia.org/wiki/Forced_displacement"
+      }
+    ]
+  },
+  {
+    "id": "world-038",
+    "category": "The World & Us",
+    "title": "Flag or Species",
+    "prompt": "We can feel loyalty to our country and to humanity at once, and sometimes they pull in opposite directions. When they clash, which way does each of us lean — and why?",
+    "followups": [
+      "Is patriotism a virtue, a comfort, or a risk?",
+      "Could you cheer for the whole species over your own nation?",
+      "What's worth being loyal to above a flag?"
+    ],
+    "spark": "Harari argues our biggest problems — pandemics, climate, AI — are global, but our politics is still stubbornly tribal.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "21 Lessons for the 21st Century — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=21+Lessons+for+the+21st+Century+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "Nationalism vs globalism",
+        "url": "https://www.youtube.com/results?search_query=nationalism+vs+globalism+debate"
+      },
+      {
+        "type": "article",
+        "label": "Nationalism and global cooperation",
+        "url": "https://news.google.com/search?q=nationalism+globalism+global+problems"
+      }
+    ]
+  },
+  {
+    "id": "world-039",
+    "category": "The World & Us",
+    "title": "Faith in a Secular Age",
+    "prompt": "Religion shapes billions of lives, yet many people now live without it. What role does faith — or its absence — play for each of us, and how do we make peace if we hold it differently?",
+    "followups": [
+      "What did you inherit about belief from your family?",
+      "Where do you turn in moments that feel sacred or unbearable?",
+      "Can two people with different beliefs raise a child in harmony?"
+    ],
+    "spark": "\"Religion is the most powerful never-ending story humans have ever told.\" — a theme running through Harari's Sapiens.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Religion in the modern world",
+        "url": "https://www.youtube.com/results?search_query=religion+secularization+modern+world"
+      },
+      {
+        "type": "article",
+        "label": "Religion and society",
+        "url": "https://news.google.com/search?q=religion+secular+society+belief+trends"
+      },
+      {
+        "type": "podcast",
+        "label": "Faith and doubt",
+        "url": "https://www.google.com/search?q=faith+religion+belief+modern+life+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-040",
+    "category": "The World & Us",
+    "title": "Meaning Without a Map",
+    "prompt": "For much of history, religion answered the big 'why are we here' questions. In a more secular world, where do each of us find meaning — and is it harder to build a life's purpose from scratch?",
+    "followups": [
+      "What gives your life meaning on an ordinary Tuesday?",
+      "Do you envy people with unshakeable belief?",
+      "What would you want said about your life at the end of it?"
+    ],
+    "spark": "\"Man is the only animal for whom his own existence is a problem which he has to solve.\" — Erich Fromm.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Man's Search for Meaning — Viktor Frankl",
+        "url": "https://www.goodreads.com/search?q=Man's+Search+for+Meaning+Viktor+Frankl"
+      },
+      {
+        "type": "person",
+        "label": "Viktor Frankl",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "type": "video",
+        "label": "Finding meaning in a secular world",
+        "url": "https://www.youtube.com/results?search_query=finding+meaning+secular+life+purpose"
+      },
+      {
+        "type": "article",
+        "label": "Meaning and modern life",
+        "url": "https://news.google.com/search?q=meaning+purpose+secular+modern+life"
+      }
+    ]
+  },
+  {
+    "id": "world-041",
+    "category": "The World & Us",
+    "title": "The Stories That Bind Us",
+    "prompt": "Harari says humans cooperate in millions because we believe in shared stories — nations, money, laws that exist only in our minds. Which invented stories do each of us live by without ever questioning?",
+    "followups": [
+      "What's a 'made-up' thing you treat as completely real?",
+      "Which shared story do you think holds our society together most?",
+      "What happens to a story when people stop believing it?"
+    ],
+    "spark": "\"There are no gods, no nations, no money and no human rights, except in the common imagination of human beings.\" — Yuval Noah Harari, Sapiens.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "How stories built civilization",
+        "url": "https://www.youtube.com/results?search_query=Sapiens+shared+myths+cooperation+Harari"
+      },
+      {
+        "type": "article",
+        "label": "Shared myths and society",
+        "url": "https://news.google.com/search?q=shared+myths+stories+society+cooperation"
+      }
+    ]
+  },
+  {
+    "id": "world-042",
+    "category": "The World & Us",
+    "title": "The Fiction We Trust",
+    "prompt": "Money only works because we all agree to pretend it has value. When each of us really thinks about that, how much of the economy feels solid — and how much feels like collective belief?",
+    "followups": [
+      "Would you trust a currency you couldn't hold?",
+      "What gives money its power over us?",
+      "What do you value that money genuinely can't touch?"
+    ],
+    "spark": "\"Money is the most universal and most efficient system of mutual trust ever devised.\" — Yuval Noah Harari, Sapiens.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "book",
+        "label": "The Ascent of Money — Niall Ferguson",
+        "url": "https://www.goodreads.com/search?q=The+Ascent+of+Money+Niall+Ferguson"
+      },
+      {
+        "type": "video",
+        "label": "What is money really",
+        "url": "https://www.youtube.com/results?search_query=what+is+money+history+explained"
+      },
+      {
+        "type": "article",
+        "label": "The nature of money",
+        "url": "https://news.google.com/search?q=money+trust+value+economy+history"
+      }
+    ]
+  },
+  {
+    "id": "world-043",
+    "category": "The World & Us",
+    "title": "Are We Better Off?",
+    "prompt": "By many measures — health, violence, poverty — life has improved dramatically, yet it rarely feels that way. Do each of us believe the world is getting better, and why is progress so hard to feel?",
+    "followups": [
+      "Is your gut more optimistic or pessimistic about humanity?",
+      "What genuine progress do we take completely for granted?",
+      "Why does bad news feel truer than good news?"
+    ],
+    "spark": "Extreme poverty has fallen from over 90% of humanity two centuries ago to under 10% today — a fact most people guess wrong.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Factfulness — Hans Rosling",
+        "url": "https://www.goodreads.com/search?q=Factfulness+Hans+Rosling"
+      },
+      {
+        "type": "person",
+        "label": "Hans Rosling",
+        "url": "https://en.wikipedia.org/wiki/Hans_Rosling"
+      },
+      {
+        "type": "video",
+        "label": "Is the world getting better",
+        "url": "https://www.youtube.com/results?search_query=is+the+world+getting+better+data"
+      },
+      {
+        "type": "article",
+        "label": "Global progress",
+        "url": "https://news.google.com/search?q=global+progress+poverty+health+improving"
+      }
+    ]
+  },
+  {
+    "id": "world-044",
+    "category": "The World & Us",
+    "title": "The Pull of the Past",
+    "prompt": "It's tempting to believe things were simpler and better 'back then.' What era does each of us feel nostalgic for — and is that longing honest, or a trick our memory plays?",
+    "followups": [
+      "What from your childhood do you wish still existed?",
+      "Is nostalgia a comfort or a cage?",
+      "What about the present would you be sad to give up?"
+    ],
+    "spark": "Psychologists find nostalgia isn't just sentimental — it reliably boosts mood, meaning, and social connection.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "video",
+        "label": "The psychology of nostalgia",
+        "url": "https://www.youtube.com/results?search_query=psychology+of+nostalgia+explained"
+      },
+      {
+        "type": "article",
+        "label": "Nostalgia and modern life",
+        "url": "https://news.google.com/search?q=nostalgia+psychology+modern+life"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Nostalgia",
+        "url": "https://en.wikipedia.org/wiki/Nostalgia"
+      }
+    ]
+  },
+  {
+    "id": "world-045",
+    "category": "The World & Us",
+    "title": "Alone Together",
+    "prompt": "We're more connected than ever, yet loneliness is rising across the world. How can we be surrounded by 'friends' online and still feel unseen — and do each of us ever feel that paradox?",
+    "followups": [
+      "When do you feel most connected to me, and to others?",
+      "Has technology made your friendships deeper or thinner?",
+      "What's the difference between being contacted and being known?"
+    ],
+    "spark": "\"We expect more from technology and less from each other.\" — Sherry Turkle, Alone Together.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Alone Together — Sherry Turkle",
+        "url": "https://www.goodreads.com/search?q=Alone+Together+Sherry+Turkle"
+      },
+      {
+        "type": "person",
+        "label": "Sherry Turkle",
+        "url": "https://en.wikipedia.org/wiki/Sherry_Turkle"
+      },
+      {
+        "type": "video",
+        "label": "Connected but alone",
+        "url": "https://www.youtube.com/results?search_query=Sherry+Turkle+connected+but+alone"
+      },
+      {
+        "type": "article",
+        "label": "Loneliness epidemic",
+        "url": "https://news.google.com/search?q=loneliness+epidemic+technology+connection"
+      }
+    ]
+  },
+  {
+    "id": "world-046",
+    "category": "The World & Us",
+    "title": "Face to Face",
+    "prompt": "A voice call, a video, a text, a real hug — each carries something the others can't. What does in-person connection give each of us that no screen has ever managed to replace?",
+    "followups": [
+      "When did a screen leave you feeling more distant, not closer?",
+      "What's a conversation you'd only ever have in person?",
+      "Could we protect more real, undistracted time together?"
+    ],
+    "spark": "Roughly 90% of human communication is nonverbal — tone, expression, touch — most of which a text strips away.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Reclaiming Conversation — Sherry Turkle",
+        "url": "https://www.goodreads.com/search?q=Reclaiming+Conversation+Sherry+Turkle"
+      },
+      {
+        "type": "person",
+        "label": "Sherry Turkle",
+        "url": "https://en.wikipedia.org/wiki/Sherry_Turkle"
+      },
+      {
+        "type": "video",
+        "label": "The power of face to face",
+        "url": "https://www.youtube.com/results?search_query=importance+of+face+to+face+conversation"
+      },
+      {
+        "type": "article",
+        "label": "Digital vs in person connection",
+        "url": "https://news.google.com/search?q=face+to+face+vs+digital+connection"
+      }
+    ]
+  },
+  {
+    "id": "world-047",
+    "category": "The World & Us",
+    "title": "Living or Recording",
+    "prompt": "We photograph sunsets, meals, and milestones almost reflexively now. Does capturing a moment help us keep it — or does it quietly pull each of us out of actually living it?",
+    "followups": [
+      "What's a memory you're glad you have no photo of?",
+      "Do you experience things differently when a camera's out?",
+      "Could we agree to put the phones away for certain moments?"
+    ],
+    "spark": "Studies call it the 'photo-taking impairment effect' — people who photograph an experience often remember it less well.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "video",
+        "label": "Are we living through a screen",
+        "url": "https://www.youtube.com/results?search_query=photographing+experiences+memory+effect"
+      },
+      {
+        "type": "article",
+        "label": "Photography and memory",
+        "url": "https://news.google.com/search?q=photo+taking+impairment+memory+experience"
+      },
+      {
+        "type": "instagram",
+        "label": "Present moment",
+        "url": "https://www.instagram.com/explore/tags/bepresent/"
+      }
+    ]
+  },
+  {
+    "id": "world-048",
+    "category": "The World & Us",
+    "title": "The Business of You",
+    "prompt": "Influencers have turned their whole lives into a product. Is that a savvy new kind of work, a little dystopian, or both — and could either of us imagine monetizing our own private moments?",
+    "followups": [
+      "Would you ever share our relationship online for an audience?",
+      "What's the cost of turning your life into content?",
+      "Where would you draw the line between yourself and your 'brand'?"
+    ],
+    "spark": "In recent surveys, being a YouTuber or influencer ranks among the most desired careers for children — ahead of astronaut.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Trick Mirror — Jia Tolentino",
+        "url": "https://www.goodreads.com/search?q=Trick+Mirror+Jia+Tolentino"
+      },
+      {
+        "type": "person",
+        "label": "Jia Tolentino",
+        "url": "https://en.wikipedia.org/wiki/Jia_Tolentino"
+      },
+      {
+        "type": "video",
+        "label": "The dark side of influencer culture",
+        "url": "https://www.youtube.com/results?search_query=influencer+culture+explained+downsides"
+      },
+      {
+        "type": "article",
+        "label": "Influencer economy",
+        "url": "https://news.google.com/search?q=influencer+creator+economy+culture"
+      }
+    ]
+  },
+  {
+    "id": "world-049",
+    "category": "The World & Us",
+    "title": "The Comparison Trap",
+    "prompt": "Feeds serve us an endless parade of other people's best moments. How does that comparison shape how each of us feels about our own life — and how do we tell envy from inspiration?",
+    "followups": [
+      "Whose posts leave you feeling worse, and why do you keep watching?",
+      "What in our real life would look enviable to a stranger?",
+      "Is there a comparison you're ready to let go of?"
+    ],
+    "spark": "\"Comparison is the thief of joy.\" — a line often attributed to Theodore Roosevelt.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Comparison Cure — Lucy Sheridan",
+        "url": "https://www.goodreads.com/search?q=The+Comparison+Cure+Lucy+Sheridan"
+      },
+      {
+        "type": "video",
+        "label": "Social comparison and social media",
+        "url": "https://www.youtube.com/results?search_query=social+comparison+social+media+happiness"
+      },
+      {
+        "type": "article",
+        "label": "Comparison and social media",
+        "url": "https://news.google.com/search?q=social+media+comparison+mental+health"
+      },
+      {
+        "type": "instagram",
+        "label": "Real not perfect",
+        "url": "https://www.instagram.com/explore/tags/authenticity/"
+      }
+    ]
+  },
+  {
+    "id": "world-050",
+    "category": "The World & Us",
+    "title": "Behind the Filter",
+    "prompt": "Filters and edited images have reshaped what we think faces and bodies should look like. How have these invisible standards touched each of us, and what would it mean to make peace with our unfiltered selves?",
+    "followups": [
+      "Whose beauty standard are we measuring ourselves against?",
+      "What do you find beautiful that the algorithm would never promote?",
+      "How would you want a child to feel about their own reflection?"
+    ],
+    "spark": "Cosmetic surgeons report patients now arrive asking to look like filtered versions of themselves — a phenomenon dubbed 'Snapchat dysmorphia.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Beauty Sick — Renee Engeln",
+        "url": "https://www.goodreads.com/search?q=Beauty+Sick+Renee+Engeln"
+      },
+      {
+        "type": "video",
+        "label": "How filters change beauty standards",
+        "url": "https://www.youtube.com/results?search_query=filters+beauty+standards+social+media"
+      },
+      {
+        "type": "article",
+        "label": "Filters and body image",
+        "url": "https://news.google.com/search?q=beauty+filters+body+image+self+esteem"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Snapchat dysmorphia",
+        "url": "https://en.wikipedia.org/wiki/Snapchat_dysmorphia"
+      }
+    ]
+  },
+  {
+    "id": "world-051",
+    "category": "The World & Us",
+    "title": "The Mask of Anonymity",
+    "prompt": "Online, people can say things they'd never say to your face. Does hiding behind a screen reveal who we really are — or turn otherwise decent people into someone crueler?",
+    "followups": [
+      "Have you ever typed something you'd never say aloud?",
+      "Does anonymity make people freer or worse?",
+      "Would the internet be kinder if everyone used their real name?"
+    ],
+    "spark": "\"Give a man a mask and he'll tell you the truth.\" — a line often attributed to Oscar Wilde.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "So You've Been Publicly Shamed — Jon Ronson",
+        "url": "https://www.goodreads.com/search?q=So+You've+Been+Publicly+Shamed+Jon+Ronson"
+      },
+      {
+        "type": "video",
+        "label": "The psychology of online anonymity",
+        "url": "https://www.youtube.com/results?search_query=online+disinhibition+anonymity+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Anonymity and online behavior",
+        "url": "https://news.google.com/search?q=online+anonymity+behavior+toxicity"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Online disinhibition effect",
+        "url": "https://en.wikipedia.org/wiki/Online_disinhibition_effect"
+      }
+    ]
+  },
+  {
+    "id": "world-052",
+    "category": "The World & Us",
+    "title": "Feeding the Trolls",
+    "prompt": "Cruelty online can feel like a spectator sport. Why do each of us think ordinary people join pile-ons — and have we ever felt the pull to strike back at a stranger from behind a screen?",
+    "followups": [
+      "What's the meanest thing you've witnessed online?",
+      "Is it possible to argue on the internet and change anyone's mind?",
+      "How do you protect your own peace from all the noise?"
+    ],
+    "spark": "Researchers find that a small fraction of accounts generate the vast majority of toxic online conflict — the rest of us mostly watch.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Hype Machine — Sinan Aral",
+        "url": "https://www.goodreads.com/search?q=The+Hype+Machine+Sinan+Aral"
+      },
+      {
+        "type": "video",
+        "label": "Why people troll online",
+        "url": "https://www.youtube.com/results?search_query=why+people+troll+online+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Online toxicity",
+        "url": "https://news.google.com/search?q=online+trolling+toxicity+social+media"
+      },
+      {
+        "type": "person",
+        "label": "Sinan Aral",
+        "url": "https://en.wikipedia.org/wiki/Sinan_Aral"
+      }
+    ]
+  },
+  {
+    "id": "world-053",
+    "category": "The World & Us",
+    "title": "Kindness at Scale",
+    "prompt": "For all its cruelty, the internet also lets strangers rally around someone in need in minutes. When has each of us seen technology bring out humanity's best — and does the good outweigh the ugly?",
+    "followups": [
+      "What's the kindest thing you've seen happen online?",
+      "Can a stranger's message really change someone's day?",
+      "Where do you go online to feel better about people?"
+    ],
+    "spark": "Crowdfunding platforms now move billions of dollars a year from strangers to strangers, often for medical bills and disaster relief.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Humankind — Rutger Bregman",
+        "url": "https://www.goodreads.com/search?q=Humankind+Rutger+Bregman"
+      },
+      {
+        "type": "person",
+        "label": "Rutger Bregman",
+        "url": "https://en.wikipedia.org/wiki/Rutger_Bregman"
+      },
+      {
+        "type": "video",
+        "label": "The internet's better side",
+        "url": "https://www.youtube.com/results?search_query=internet+kindness+strangers+helping"
+      },
+      {
+        "type": "article",
+        "label": "Online generosity",
+        "url": "https://news.google.com/search?q=crowdfunding+online+kindness+strangers"
+      }
+    ]
+  },
+  {
+    "id": "world-054",
+    "category": "The World & Us",
+    "title": "When Family Believes It",
+    "prompt": "Almost everyone now has a relative who's fallen down some online rabbit hole. How do each of us stay close to someone whose version of reality has drifted far from ours?",
+    "followups": [
+      "Have you ever lost respect for someone over what they shared?",
+      "Is it kinder to argue or to let it go?",
+      "How would you want me to react if you started believing something false?"
+    ],
+    "spark": "Facts alone rarely change minds — psychologists find belief is bound up with identity and belonging, not just evidence.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "21 Lessons for the 21st Century — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=21+Lessons+for+the+21st+Century+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "How to talk to conspiracy believers",
+        "url": "https://www.youtube.com/results?search_query=how+to+talk+to+family+conspiracy+theories"
+      },
+      {
+        "type": "article",
+        "label": "Misinformation and families",
+        "url": "https://news.google.com/search?q=family+misinformation+conspiracy+conversations"
+      },
+      {
+        "type": "podcast",
+        "label": "Rabbit holes",
+        "url": "https://www.google.com/search?q=conspiracy+theories+family+misinformation+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-055",
+    "category": "The World & Us",
+    "title": "Who Do We Trust?",
+    "prompt": "Trust in experts, institutions, and the media has eroded for many people. Where does each of us place our trust now — and is skepticism keeping us sharp or leaving us adrift?",
+    "followups": [
+      "Whose word do you take without checking?",
+      "When is doubt healthy, and when does it become corrosive?",
+      "Has your trust in institutions grown or shrunk over your life?"
+    ],
+    "spark": "Global trust surveys find fewer than half of people now trust their government, media, or business leaders to do what's right.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Death of Expertise — Tom Nichols",
+        "url": "https://www.goodreads.com/search?q=The+Death+of+Expertise+Tom+Nichols"
+      },
+      {
+        "type": "person",
+        "label": "Tom Nichols",
+        "url": "https://en.wikipedia.org/wiki/Tom_Nichols"
+      },
+      {
+        "type": "video",
+        "label": "Why we stopped trusting experts",
+        "url": "https://www.youtube.com/results?search_query=decline+of+trust+in+experts+institutions"
+      },
+      {
+        "type": "article",
+        "label": "Trust in institutions",
+        "url": "https://news.google.com/search?q=declining+trust+institutions+experts+media"
+      }
+    ]
+  },
+  {
+    "id": "world-056",
+    "category": "The World & Us",
+    "title": "Head vs Heart",
+    "prompt": "Some decisions call for data; others call for gut feeling. When the evidence and our emotions disagree, which does each of us tend to follow — and has that ever cost us?",
+    "followups": [
+      "When did your gut turn out to be wiser than the facts?",
+      "When did the facts save you from your feelings?",
+      "Do you trust my head or my heart more, and why?"
+    ],
+    "spark": "\"The heart has its reasons of which reason knows nothing.\" — Blaise Pascal.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Thinking, Fast and Slow — Daniel Kahneman",
+        "url": "https://www.goodreads.com/search?q=Thinking,+Fast+and+Slow+Daniel+Kahneman"
+      },
+      {
+        "type": "person",
+        "label": "Daniel Kahneman",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+      },
+      {
+        "type": "video",
+        "label": "Emotion vs logic in decisions",
+        "url": "https://www.youtube.com/results?search_query=emotion+vs+logic+decision+making"
+      },
+      {
+        "type": "article",
+        "label": "Reason and emotion",
+        "url": "https://news.google.com/search?q=reason+emotion+decision+making+psychology"
+      }
+    ]
+  },
+  {
+    "id": "world-057",
+    "category": "The World & Us",
+    "title": "The Comfort of Conspiracy",
+    "prompt": "Conspiracy theories can be strangely comforting — they promise that someone, at least, is in control. Why do each of us think they spread so fast, and can we feel their pull without believing them?",
+    "followups": [
+      "Is a hidden villain less scary than pure randomness?",
+      "Have you ever half-believed something you knew was unlikely?",
+      "What makes some people immune and others susceptible?"
+    ],
+    "spark": "Psychologists find conspiracy beliefs often rise when people feel powerless — the theory restores a sense of order and agency.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Why we believe conspiracy theories",
+        "url": "https://www.youtube.com/results?search_query=psychology+of+conspiracy+theories+why+we+believe"
+      },
+      {
+        "type": "article",
+        "label": "Conspiracy theories psychology",
+        "url": "https://news.google.com/search?q=conspiracy+theories+psychology+why+spread"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Conspiracy theory",
+        "url": "https://en.wikipedia.org/wiki/Conspiracy_theory"
+      }
+    ]
+  },
+  {
+    "id": "world-058",
+    "category": "The World & Us",
+    "title": "Reaching for the Stars",
+    "prompt": "Billions are being spent to send humans to Mars while problems pile up at home. Is space exploration a noble leap for our species or a distraction from Earth — and where does each of us land?",
+    "followups": [
+      "Should we fix this planet before eyeing another?",
+      "What does the dream of space say about human nature?",
+      "Would you go, if you could never come back?"
+    ],
+    "spark": "\"Earth is the cradle of humanity, but one cannot live in the cradle forever.\" — Konstantin Tsiolkovsky.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Overview Effect — Frank White",
+        "url": "https://www.goodreads.com/search?q=The+Overview+Effect+Frank+White"
+      },
+      {
+        "type": "video",
+        "label": "Should we colonize Mars",
+        "url": "https://www.youtube.com/results?search_query=should+we+colonize+Mars+debate"
+      },
+      {
+        "type": "article",
+        "label": "Space exploration debate",
+        "url": "https://news.google.com/search?q=space+exploration+Mars+cost+priorities"
+      },
+      {
+        "type": "person",
+        "label": "Carl Sagan",
+        "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
+      }
+    ]
+  },
+  {
+    "id": "world-059",
+    "category": "The World & Us",
+    "title": "What Billions Buy",
+    "prompt": "A handful of individuals now hold more wealth than entire nations. Do each of us see extreme fortune as earned reward, a systemic failure, or simply a fact of life — and would we act differently in their shoes?",
+    "followups": [
+      "Should anyone be allowed to become a billionaire?",
+      "If you had a billion, what would you actually do with it?",
+      "Does great wealth come with great obligation?"
+    ],
+    "spark": "The world's few hundred billionaires hold enough combined wealth to end extreme global poverty many times over.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Davos Man — Peter S. Goodman",
+        "url": "https://www.goodreads.com/search?q=Davos+Man+Peter+S.+Goodman"
+      },
+      {
+        "type": "video",
+        "label": "Should billionaires exist",
+        "url": "https://www.youtube.com/results?search_query=should+billionaires+exist+debate"
+      },
+      {
+        "type": "article",
+        "label": "Billionaires and wealth",
+        "url": "https://news.google.com/search?q=billionaires+wealth+inequality+debate"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Billionaire",
+        "url": "https://en.wikipedia.org/wiki/Billionaire"
+      }
+    ]
+  },
+  {
+    "id": "world-060",
+    "category": "The World & Us",
+    "title": "The Ethics of Giving",
+    "prompt": "If we wanted to do the most good with what we have, how should we give — and do each of us think we're obligated to help strangers, or only free to if we choose?",
+    "followups": [
+      "Is it better to give to one person you see or many you never will?",
+      "How much of what we have could we give away without real pain?",
+      "What cause would you defend with your last dollar?"
+    ],
+    "spark": "Philosopher Peter Singer argues that if we can prevent great suffering at little cost to ourselves, we are morally bound to do it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Life You Can Save — Peter Singer",
+        "url": "https://www.goodreads.com/search?q=The+Life+You+Can+Save+Peter+Singer"
+      },
+      {
+        "type": "person",
+        "label": "Peter Singer",
+        "url": "https://en.wikipedia.org/wiki/Peter_Singer"
+      },
+      {
+        "type": "video",
+        "label": "How to do the most good",
+        "url": "https://www.youtube.com/results?search_query=effective+altruism+doing+the+most+good"
+      },
+      {
+        "type": "article",
+        "label": "Effective altruism and giving",
+        "url": "https://news.google.com/search?q=effective+altruism+charity+giving"
+      }
+    ]
+  },
+  {
+    "id": "world-061",
+    "category": "The World & Us",
+    "title": "Shopping with a Conscience",
+    "prompt": "Nearly everything we buy has a hidden cost — to workers, animals, or the planet. How much does that shape what each of us purchases, and is 'ethical consumption' real or just a comforting story?",
+    "followups": [
+      "What do you buy that you try not to think too hard about?",
+      "Can our small choices actually add up to anything?",
+      "Is it fair to put this burden on shoppers instead of companies?"
+    ],
+    "spark": "Producing a single cotton t-shirt can take around 2,700 liters of water — roughly what one person drinks in three years.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "The true cost of fast fashion",
+        "url": "https://www.youtube.com/results?search_query=true+cost+fast+fashion+documentary"
+      },
+      {
+        "type": "article",
+        "label": "Ethical consumption",
+        "url": "https://news.google.com/search?q=ethical+consumption+fast+fashion+sustainability"
+      },
+      {
+        "type": "instagram",
+        "label": "Conscious living",
+        "url": "https://www.instagram.com/explore/tags/sustainableliving/"
+      }
+    ]
+  },
+  {
+    "id": "world-062",
+    "category": "The World & Us",
+    "title": "The Meat on Our Plates",
+    "prompt": "Most of us eat animals without thinking much about it. When each of us really faces where our food comes from, does it change anything — and where do we draw our own lines?",
+    "followups": [
+      "Could you give up meat, and would you want to?",
+      "Is there a difference between eating an animal and mistreating one?",
+      "Would you eat lab-grown meat if it were identical?"
+    ],
+    "spark": "Livestock farming produces roughly as much greenhouse gas as all the world's cars, planes, and ships combined.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Eating Animals — Jonathan Safran Foer",
+        "url": "https://www.goodreads.com/search?q=Eating+Animals+Jonathan+Safran+Foer"
+      },
+      {
+        "type": "person",
+        "label": "Jonathan Safran Foer",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Safran_Foer"
+      },
+      {
+        "type": "video",
+        "label": "Should we stop eating meat",
+        "url": "https://www.youtube.com/results?search_query=environmental+cost+of+eating+meat"
+      },
+      {
+        "type": "article",
+        "label": "Meat and the environment",
+        "url": "https://news.google.com/search?q=meat+consumption+environment+ethics"
+      }
+    ]
+  },
+  {
+    "id": "world-063",
+    "category": "The World & Us",
+    "title": "Do Animals Count?",
+    "prompt": "We adore some animals, eat others, and experiment on more. What do each of us really believe we owe the creatures we share the planet with — and are our lines consistent or convenient?",
+    "followups": [
+      "Why do we love dogs and eat pigs?",
+      "Do animals have rights, or just deserve kindness?",
+      "Where would you draw the line — mammals, fish, insects?"
+    ],
+    "spark": "\"The question is not, Can they reason? nor, Can they talk? but, Can they suffer?\" — Jeremy Bentham.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Peter Singer",
+        "url": "https://en.wikipedia.org/wiki/Peter_Singer"
+      },
+      {
+        "type": "video",
+        "label": "Do animals have rights",
+        "url": "https://www.youtube.com/results?search_query=animal+rights+philosophy+debate"
+      },
+      {
+        "type": "article",
+        "label": "Animal rights and ethics",
+        "url": "https://news.google.com/search?q=animal+rights+ethics+welfare+debate"
+      }
+    ]
+  },
+  {
+    "id": "world-064",
+    "category": "The World & Us",
+    "title": "My Small Part",
+    "prompt": "The planet's problems dwarf anything one household can do, which makes it easy to do nothing. What responsibility does each of us feel personally — and where's the line between doing our part and pointless guilt?",
+    "followups": [
+      "Does recycling matter, or is that a comforting illusion?",
+      "What one habit would we change if we took this seriously?",
+      "Is it fair that individuals carry guilt for a systemic problem?"
+    ],
+    "spark": "Just 100 companies have been the source of more than 70% of global industrial greenhouse gas emissions since 1988.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Uninhabitable Earth — David Wallace-Wells",
+        "url": "https://www.goodreads.com/search?q=The+Uninhabitable+Earth+David+Wallace-Wells"
+      },
+      {
+        "type": "video",
+        "label": "Does individual action matter climate",
+        "url": "https://www.youtube.com/results?search_query=individual+action+climate+change+matter"
+      },
+      {
+        "type": "article",
+        "label": "Personal responsibility and climate",
+        "url": "https://news.google.com/search?q=individual+action+climate+responsibility"
+      },
+      {
+        "type": "instagram",
+        "label": "Everyday green",
+        "url": "https://www.instagram.com/explore/tags/zerowaste/"
+      }
+    ]
+  },
+  {
+    "id": "world-065",
+    "category": "The World & Us",
+    "title": "A Child in This World",
+    "prompt": "Bringing a child into a world of climate anxiety and rapid change is a profound choice. How do each of us feel when we picture it — hopeful, hesitant, torn — and what future would we be handing them?",
+    "followups": [
+      "What kind of world would you want to promise a child?",
+      "Does the state of the world change your feelings about parenthood?",
+      "What would you most want to pass on, and protect them from?"
+    ],
+    "spark": "A growing number of young adults cite climate change as a real factor in whether they choose to have children.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Having kids in a changing world",
+        "url": "https://www.youtube.com/results?search_query=having+children+climate+change+decision"
+      },
+      {
+        "type": "article",
+        "label": "Climate and having children",
+        "url": "https://news.google.com/search?q=climate+anxiety+having+children+decision"
+      },
+      {
+        "type": "podcast",
+        "label": "Parenthood and the future",
+        "url": "https://www.google.com/search?q=deciding+to+have+children+future+world+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-066",
+    "category": "The World & Us",
+    "title": "Hope or Dread",
+    "prompt": "When each of us pictures the world our grandchildren might inherit, which feeling comes first — hope or dread? And how much does that outlook quietly steer the way we live now?",
+    "followups": [
+      "Are you an optimist or a pessimist, deep down?",
+      "What gives you genuine hope about the future?",
+      "Does dread ever stop you from acting, or push you to?"
+    ],
+    "spark": "\"Optimism is a strategy for making a better future. If you don't believe it can be better, you're unlikely to step up.\" — Noam Chomsky.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Factfulness — Hans Rosling",
+        "url": "https://www.goodreads.com/search?q=Factfulness+Hans+Rosling"
+      },
+      {
+        "type": "person",
+        "label": "Hans Rosling",
+        "url": "https://en.wikipedia.org/wiki/Hans_Rosling"
+      },
+      {
+        "type": "video",
+        "label": "Optimism vs pessimism about the future",
+        "url": "https://www.youtube.com/results?search_query=optimism+pessimism+future+humanity"
+      },
+      {
+        "type": "article",
+        "label": "The future of humanity",
+        "url": "https://news.google.com/search?q=future+of+humanity+optimism+pessimism"
+      }
+    ]
+  },
+  {
+    "id": "world-067",
+    "category": "The World & Us",
+    "title": "What We Owe Tomorrow",
+    "prompt": "The choices we make ripple to people not yet born, who get no say. What do each of us believe we owe future generations — and how much should their interests weigh against our own comfort today?",
+    "followups": [
+      "Should the unborn have a voice in today's decisions?",
+      "What would you sacrifice now for someone you'll never meet?",
+      "How do we balance living well today with protecting tomorrow?"
+    ],
+    "spark": "\"We do not inherit the Earth from our ancestors; we borrow it from our children.\" — a proverb popularized in the environmental movement.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "What We Owe the Future — William MacAskill",
+        "url": "https://www.goodreads.com/search?q=What+We+Owe+the+Future+William+MacAskill"
+      },
+      {
+        "type": "person",
+        "label": "William MacAskill",
+        "url": "https://en.wikipedia.org/wiki/William_MacAskill"
+      },
+      {
+        "type": "video",
+        "label": "Longtermism explained",
+        "url": "https://www.youtube.com/results?search_query=longtermism+future+generations+ethics"
+      },
+      {
+        "type": "article",
+        "label": "Future generations ethics",
+        "url": "https://news.google.com/search?q=obligations+to+future+generations+ethics"
+      }
+    ]
+  },
+  {
+    "id": "world-068",
+    "category": "The World & Us",
+    "title": "When Machines Make Art",
+    "prompt": "AI can now paint, compose, and write in seconds. Does that thrill or unsettle each of us — and is something made by a machine still art if it moves us to tears?",
+    "followups": [
+      "Would you hang an AI painting you loved on our wall?",
+      "Does knowing a human made something change how it feels?",
+      "What can human creativity do that a machine never will?"
+    ],
+    "spark": "An AI-generated artwork once won a state fair's fine-art competition — before the judges realized no human had painted it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Can AI make real art",
+        "url": "https://www.youtube.com/results?search_query=can+AI+create+real+art+debate"
+      },
+      {
+        "type": "article",
+        "label": "AI art and creativity",
+        "url": "https://news.google.com/search?q=AI+generated+art+creativity+debate"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Generative art",
+        "url": "https://en.wikipedia.org/wiki/Generative_art"
+      }
+    ]
+  },
+  {
+    "id": "world-069",
+    "category": "The World & Us",
+    "title": "What Makes Us Human",
+    "prompt": "As machines grow more capable, the question of what's uniquely human gets sharper. When each of us strips it all down, what do we believe no algorithm will ever truly possess?",
+    "followups": [
+      "Is it love, creativity, suffering — or something we can't name?",
+      "Would you still feel special in a world full of smarter machines?",
+      "What human flaw would you refuse to trade away?"
+    ],
+    "spark": "\"The real question is not whether machines think but whether men do.\" — B. F. Skinner.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      },
+      {
+        "type": "video",
+        "label": "What makes us human in the age of AI",
+        "url": "https://www.youtube.com/results?search_query=what+makes+us+human+age+of+AI"
+      },
+      {
+        "type": "article",
+        "label": "Humanity and artificial intelligence",
+        "url": "https://news.google.com/search?q=what+makes+us+human+AI+consciousness"
+      }
+    ]
+  },
+  {
+    "id": "world-070",
+    "category": "The World & Us",
+    "title": "The Job Only a Human Should Do",
+    "prompt": "Some work we might happily hand to machines; other roles feel like they should stay human. Which job would each of us never want a robot to do — and what is it about being human that the task really needs?",
+    "followups": [
+      "Would you want a robot as your nurse, judge, or teacher?",
+      "What's lost when a machine does a deeply human job?",
+      "Where should we draw the line, and who decides?"
+    ],
+    "spark": "Even as AI spreads, surveys show people strongly prefer a human for care, judgment, and comfort — and a machine for speed and data.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "21 Lessons for the 21st Century — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=21+Lessons+for+the+21st+Century+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Jobs robots should never do",
+        "url": "https://www.youtube.com/results?search_query=jobs+that+should+stay+human+AI+automation"
+      },
+      {
+        "type": "article",
+        "label": "AI in human roles",
+        "url": "https://news.google.com/search?q=AI+replacing+human+jobs+care+judgment"
+      },
+      {
+        "type": "person",
+        "label": "Yuval Noah Harari",
+        "url": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+      }
+    ]
+  },
+  {
+    "id": "world-071",
+    "category": "The World & Us",
+    "title": "Truth or Comfort",
+    "prompt": "Sometimes a hard truth hurts more than a gentle illusion. When it comes to the big things, does each of us want to be told the comforting version or the honest one — and do we offer each other the same?",
+    "followups": [
+      "Would you want to know a painful truth, even if nothing could change it?",
+      "Have you ever protected me from a truth I should have heard?",
+      "Is there such a thing as a kind lie?"
+    ],
+    "spark": "\"The truth will set you free, but first it will make you miserable.\" — often attributed to James A. Garfield.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Sapiens — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Sapiens+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Do we prefer comfort over truth",
+        "url": "https://www.youtube.com/results?search_query=comforting+lies+vs+harsh+truths+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Truth and self-deception",
+        "url": "https://news.google.com/search?q=truth+comfort+self+deception+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Hard truths",
+        "url": "https://www.google.com/search?q=honesty+truth+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-072",
+    "category": "The World & Us",
+    "title": "The Locked Phone",
+    "prompt": "Our phones now hold our most private selves. In a committed relationship, how much digital privacy does each of us think is healthy — and where's the line between trust and secrecy?",
+    "followups": [
+      "Would you hand me your unlocked phone without a second thought?",
+      "Is wanting some privacy the same as hiding something?",
+      "What deserves to stay private even between us?"
+    ],
+    "spark": "Surveys find couples increasingly disagree on 'phone privacy' — whether checking a partner's messages is a betrayal or a fair expectation.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Age of Surveillance Capitalism — Shoshana Zuboff",
+        "url": "https://www.goodreads.com/search?q=The+Age+of+Surveillance+Capitalism+Shoshana+Zuboff"
+      },
+      {
+        "type": "video",
+        "label": "Privacy in relationships and phones",
+        "url": "https://www.youtube.com/results?search_query=phone+privacy+in+relationships+trust"
+      },
+      {
+        "type": "article",
+        "label": "Digital privacy in couples",
+        "url": "https://news.google.com/search?q=phone+privacy+relationships+trust+couples"
+      },
+      {
+        "type": "podcast",
+        "label": "Trust and technology",
+        "url": "https://www.google.com/search?q=phones+trust+relationships+privacy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "world-073",
+    "category": "The World & Us",
+    "title": "The Measured Life",
+    "prompt": "We track our steps, sleep, heart rate, and moods with glowing precision. Does turning ourselves into data help each of us live better — or quietly reduce a rich life to a set of numbers?",
+    "followups": [
+      "What do you love (or hate) about being able to measure yourself?",
+      "Has a number ever made you feel worse than no number would have?",
+      "Is there a part of life you'd never want to quantify?"
+    ],
+    "spark": "\"Not everything that counts can be counted, and not everything that can be counted counts.\" — often attributed to Albert Einstein.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Homo Deus — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=Homo+Deus+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "The quantified self movement",
+        "url": "https://www.youtube.com/results?search_query=quantified+self+tracking+data+life"
+      },
+      {
+        "type": "article",
+        "label": "Self-tracking and wellbeing",
+        "url": "https://news.google.com/search?q=quantified+self+tracking+wellbeing"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Quantified self",
+        "url": "https://en.wikipedia.org/wiki/Quantified_self"
+      }
+    ]
+  },
+  {
+    "id": "world-074",
+    "category": "The World & Us",
+    "title": "Present or Absent",
+    "prompt": "It's easy to be in the same room while one of us is really somewhere else — inside a screen. When do each of us feel most truly present with the other, and what pulls us away most often?",
+    "followups": [
+      "What does it feel like when I'm physically here but mentally gone?",
+      "What's one ritual that always brings us fully back to each other?",
+      "Which distraction would be hardest for you to give up for me?"
+    ],
+    "spark": "Researchers coined the term 'phubbing' — phone-snubbing a partner — and link it to lower relationship satisfaction.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Reclaiming Conversation — Sherry Turkle",
+        "url": "https://www.goodreads.com/search?q=Reclaiming+Conversation+Sherry+Turkle"
+      },
+      {
+        "type": "person",
+        "label": "Sherry Turkle",
+        "url": "https://en.wikipedia.org/wiki/Sherry_Turkle"
+      },
+      {
+        "type": "video",
+        "label": "Phubbing and relationships",
+        "url": "https://www.youtube.com/results?search_query=phubbing+phone+snubbing+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Phones and presence in couples",
+        "url": "https://news.google.com/search?q=phubbing+phones+relationship+satisfaction"
+      }
+    ]
+  },
+  {
+    "id": "world-075",
+    "category": "The World & Us",
+    "title": "The Death of Boredom",
+    "prompt": "There's no such thing as waiting anymore — every idle second gets filled with a screen. What have each of us lost now that boredom has all but vanished, and when did we last just let our minds wander?",
+    "followups": [
+      "When did you last do absolutely nothing, on purpose?",
+      "Do your best ideas come when you're busy or when you're bored?",
+      "Could we reclaim a little boredom together?"
+    ],
+    "spark": "\"Boredom is the dream bird that hatches the egg of experience.\" — Walter Benjamin, on the creativity that idleness allows.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Bored and Brilliant — Manoush Zomorodi",
+        "url": "https://www.goodreads.com/search?q=Bored+and+Brilliant+Manoush+Zomorodi"
+      },
+      {
+        "type": "person",
+        "label": "Manoush Zomorodi",
+        "url": "https://en.wikipedia.org/wiki/Manoush_Zomorodi"
+      },
+      {
+        "type": "video",
+        "label": "Why boredom is good for you",
+        "url": "https://www.youtube.com/results?search_query=why+boredom+is+good+creativity"
+      },
+      {
+        "type": "article",
+        "label": "The lost art of boredom",
+        "url": "https://news.google.com/search?q=boredom+creativity+smartphones+lost"
+      }
+    ]
+  },
+  {
+    "id": "world-076",
+    "category": "The World & Us",
+    "title": "In Praise of Silence",
+    "prompt": "Real quiet and solitude have become surprisingly rare. What does each of us do with silence when it comes — fill it fast, or savor it — and when did we last sit in stillness without reaching for anything?",
+    "followups": [
+      "Are you comfortable being alone with your own thoughts?",
+      "What comes up for you when the noise finally stops?",
+      "Could we build more quiet into our life together?"
+    ],
+    "spark": "In one striking study, many people chose to give themselves mild electric shocks rather than sit alone quietly with their thoughts for 15 minutes.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Silence — Thich Nhat Hanh",
+        "url": "https://www.goodreads.com/search?q=Silence+Thich+Nhat+Hanh"
+      },
+      {
+        "type": "person",
+        "label": "Thich Nhat Hanh",
+        "url": "https://en.wikipedia.org/wiki/Thich_Nhat_Hanh"
+      },
+      {
+        "type": "video",
+        "label": "The importance of solitude",
+        "url": "https://www.youtube.com/results?search_query=importance+of+solitude+silence+mind"
+      },
+      {
+        "type": "article",
+        "label": "Solitude and silence",
+        "url": "https://news.google.com/search?q=value+of+solitude+silence+modern+life"
+      }
+    ]
+  },
+  {
+    "id": "world-077",
+    "category": "The World & Us",
+    "title": "The Speed of Everything",
+    "prompt": "Life keeps accelerating — faster food, faster replies, faster everything. Does the pace of the modern world energize each of us or exhaust us, and what would 'slowing down' actually require of us?",
+    "followups": [
+      "When does life feel too fast for you?",
+      "What's one thing you refuse to rush?",
+      "What would a genuinely slower life cost us — and buy us?"
+    ],
+    "spark": "\"We are living in the age of acceleration — everything is speeding up except our capacity to keep pace.\" — a theme of the 'slow movement.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "In Praise of Slowness — Carl Honoré",
+        "url": "https://www.goodreads.com/search?q=In+Praise+of+Slowness+Carl+Honoré"
+      },
+      {
+        "type": "person",
+        "label": "Carl Honoré",
+        "url": "https://en.wikipedia.org/wiki/Carl_Honoré"
+      },
+      {
+        "type": "video",
+        "label": "The slow movement",
+        "url": "https://www.youtube.com/results?search_query=slow+movement+slow+living+explained"
+      },
+      {
+        "type": "article",
+        "label": "Slowing down modern life",
+        "url": "https://news.google.com/search?q=slow+living+pace+of+modern+life"
+      }
+    ]
+  },
+  {
+    "id": "world-078",
+    "category": "The World & Us",
+    "title": "Information Isn't Wisdom",
+    "prompt": "We can access nearly all of human knowledge in our pockets, yet wisdom feels no more common. Why does more information rarely make us wiser — and where do each of us actually learn how to live?",
+    "followups": [
+      "Who's the wisest person you know, and what makes them wise?",
+      "Has all this information made you a better thinker or just a faster one?",
+      "What kind of knowing can't be Googled?"
+    ],
+    "spark": "\"Where is the wisdom we have lost in knowledge? Where is the knowledge we have lost in information?\" — T. S. Eliot, 1934.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Shallows — Nicholas Carr",
+        "url": "https://www.goodreads.com/search?q=The+Shallows+Nicholas+Carr"
+      },
+      {
+        "type": "book",
+        "label": "21 Lessons for the 21st Century — Yuval Noah Harari",
+        "url": "https://www.goodreads.com/search?q=21+Lessons+for+the+21st+Century+Yuval+Noah+Harari"
+      },
+      {
+        "type": "video",
+        "label": "Information vs wisdom",
+        "url": "https://www.youtube.com/results?search_query=information+knowledge+wisdom+difference"
+      },
+      {
+        "type": "article",
+        "label": "Information overload and wisdom",
+        "url": "https://news.google.com/search?q=information+overload+wisdom+knowledge"
+      }
+    ]
+  },
+  {
+    "id": "world-079",
+    "category": "The World & Us",
+    "title": "If We Ran the World",
+    "prompt": "Give each of us a blank page and the power to design society from scratch. What's the first rule you'd write, and what does that single choice reveal about what you value most?",
+    "followups": [
+      "What would you keep exactly as it is?",
+      "What's one thing you'd abolish overnight?",
+      "Would your utopia and mine be able to coexist?"
+    ],
+    "spark": "\"A map of the world that does not include Utopia is not worth even glancing at.\" — Oscar Wilde.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Utopia for Realists — Rutger Bregman",
+        "url": "https://www.goodreads.com/search?q=Utopia+for+Realists+Rutger+Bregman"
+      },
+      {
+        "type": "person",
+        "label": "Rutger Bregman",
+        "url": "https://en.wikipedia.org/wiki/Rutger_Bregman"
+      },
+      {
+        "type": "video",
+        "label": "What would your utopia look like",
+        "url": "https://www.youtube.com/results?search_query=designing+a+utopia+society+thought+experiment"
+      },
+      {
+        "type": "article",
+        "label": "Utopian thinking",
+        "url": "https://news.google.com/search?q=utopia+society+design+ideas+future"
+      }
+    ]
+  },
+  {
+    "id": "world-080",
+    "category": "The World & Us",
+    "title": "One Thing to Change",
+    "prompt": "Of everything wrong with the world right now, imagine each of us could fix exactly one thing overnight. What would you choose — and what does that choice say about the kind of world you long for?",
+    "followups": [
+      "Why that one, above all the others?",
+      "Is your choice about your own life, or the whole world?",
+      "What could we start doing, in some small way, this week?"
+    ],
+    "spark": "\"Never doubt that a small group of thoughtful, committed citizens can change the world; indeed, it's the only thing that ever has.\" — attributed to Margaret Mead.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Humankind — Rutger Bregman",
+        "url": "https://www.goodreads.com/search?q=Humankind+Rutger+Bregman"
+      },
+      {
+        "type": "person",
+        "label": "Margaret Mead",
+        "url": "https://en.wikipedia.org/wiki/Margaret_Mead"
+      },
+      {
+        "type": "video",
+        "label": "How to change the world",
+        "url": "https://www.youtube.com/results?search_query=how+one+person+can+change+the+world"
+      },
+      {
+        "type": "article",
+        "label": "Changing the world",
+        "url": "https://news.google.com/search?q=how+individuals+can+change+the+world"
+      }
+    ]
+  }
+]
