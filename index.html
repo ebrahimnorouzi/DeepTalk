@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#12101f" />
+<title>DeepTalk · A question a day for two</title>
+<meta name="description" content="A beautiful daily discussion card for couples — three years of thoughtful questions, sparks, and rabbit holes to explore together." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%AC%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+<div class="aurora" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="blob b3"></span>
+  <span class="grain"></span>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">💬</span>
+    <span class="brand-name">Deep<b>Talk</b></span>
+  </div>
+  <div class="topbar-actions">
+    <button id="streakBtn" class="pill ghost" title="Your talking streak">
+      <span class="flame">🔥</span><span id="streakCount">0</span>
+    </button>
+    <button id="themeBtn" class="pill ghost" title="Switch mood" aria-label="Switch theme">
+      <span id="themeIcon">🌙</span>
+    </button>
+  </div>
+</header>
+
+<main class="stage">
+  <div class="date-strip">
+    <span id="dateLabel">—</span>
+    <span class="dot">•</span>
+    <span id="dayCounter">Day — of —</span>
+  </div>
+
+  <!-- The card -->
+  <section id="card" class="card" aria-live="polite">
+    <div class="card-inner">
+      <div class="card-head">
+        <span id="cardCategory" class="chip">Loading…</span>
+        <span id="cardSpark" class="spark"></span>
+      </div>
+
+      <h1 id="cardTitle" class="card-title">Warming up the conversation…</h1>
+      <p id="cardPrompt" class="card-prompt">Fetching today's question for the two of you.</p>
+
+      <div id="followWrap" class="follow">
+        <button id="followToggle" class="follow-toggle" aria-expanded="false">
+          <span>Go deeper</span><span class="chev">⌄</span>
+        </button>
+        <ul id="followList" class="follow-list" hidden></ul>
+      </div>
+
+      <div id="resourceWrap" class="resources" hidden>
+        <div class="resources-label">Wander further together</div>
+        <div id="resourceList" class="resource-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Controls -->
+  <nav class="controls">
+    <button id="prevBtn" class="pill ghost" title="Yesterday">‹ Prev</button>
+    <button id="randomBtn" class="pill primary" title="Surprise us">🎲 Surprise us</button>
+    <button id="todayBtn" class="pill ghost" title="Back to today">Today</button>
+    <button id="nextBtn" class="pill ghost" title="Tomorrow">Next ›</button>
+  </nav>
+
+  <div class="secondary-controls">
+    <div class="filter">
+      <label for="catFilter" class="filter-label">Mood</label>
+      <select id="catFilter" class="select"></select>
+    </div>
+    <button id="shareBtn" class="pill tiny ghost" title="Copy today's question">🔗 Share</button>
+    <button id="doneBtn" class="pill tiny ghost" title="Mark as talked about">✓ We talked</button>
+  </div>
+</main>
+
+<!-- Run-out overlay -->
+<div id="runout" class="runout" hidden>
+  <div class="runout-card">
+    <div class="runout-emoji">🎉</div>
+    <h2>You did it — three whole years of talking.</h2>
+    <p>You've reached the end of the deck. That's over a thousand conversations you chose to have with each other. Time to refill the well with new questions.</p>
+    <p class="runout-hint">Open the repository and run the "refresh content" step, or ask to top up the database. Your streak and history are safe.</p>
+    <button id="runoutClose" class="pill primary">Revisit a favourite instead</button>
+  </div>
+</div>
+
+<footer class="footer">
+  <span>Made for slow evenings & long drives.</span>
+  <span id="progressMini" class="progress-mini"></span>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "gratitude-001",
+    "category": "Gratitude & Wonder",
+    "title": "The Unsaid Compliment",
+    "prompt": "What is something you genuinely admire about me that you don't think you've ever said out loud? Take a moment to really find it, then say it plainly.",
+    "followups": [
+      "Why do you think it went unspoken until now?",
+      "How does it feel to hear it said directly?",
+      "What stops us from voicing the good things more often?"
+    ],
+    "spark": "Janice Kaplan found that couples say 'thank you' to strangers more often than to each other.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "podcast",
+        "label": "On Being: gratitude",
+        "url": "https://www.google.com/search?q=On+Being+gratitude+relationships+podcast"
+      },
+      {
+        "type": "article",
+        "label": "Saying thanks to a partner",
+        "url": "https://news.google.com/search?q=expressing+gratitude+to+your+partner+research"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-002",
+    "category": "Gratitude & Wonder",
+    "title": "First Thing I Noticed",
+    "prompt": "Cast your mind back to when we first met: what was the very first thing about me that made you look twice, and does that same quality still move you today?",
+    "followups": [
+      "Has what you love about it changed over time?",
+      "What would you name that quality now?",
+      "Did I know it was one of my best features?"
+    ],
+    "spark": "Psychologists call the glow of early attention 'positive illusions' — and couples who keep them tend to last longer.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "The science of attraction",
+        "url": "https://www.youtube.com/results?search_query=science+of+attraction+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Positive illusions in love",
+        "url": "https://news.google.com/search?q=positive+illusions+couples+happiness"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-003",
+    "category": "Gratitude & Wonder",
+    "title": "A Delight I Almost Missed",
+    "prompt": "Ross Gay writes a small essay each day about a delight he nearly overlooked. What tiny, easily-missed delight did you notice today, and what made it glow?",
+    "followups": [
+      "Why do the small delights slip past us so easily?",
+      "Could we make a habit of naming one each day?",
+      "What delight of mine would you like to steal?"
+    ],
+    "spark": "Ross Gay wrote 'The Book of Delights' by recording one small joy every day for a year.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "person",
+        "label": "Ross Gay",
+        "url": "https://en.wikipedia.org/wiki/Ross_Gay"
+      },
+      {
+        "type": "instagram",
+        "label": "Everyday delights",
+        "url": "https://www.instagram.com/explore/tags/everydaymoments/"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-004",
+    "category": "Gratitude & Wonder",
+    "title": "The Ordinary Miracle",
+    "prompt": "Look around the room we're in right now: what ordinary object or habit here would you actually miss terribly if it vanished, and why does it matter more than it seems?",
+    "followups": [
+      "When did you last feel grateful for something this ordinary?",
+      "What makes the everyday so easy to overlook?",
+      "What would our home feel like without it?"
+    ],
+    "spark": "Positive psychologist Martin Seligman found that savoring the ordinary raises lasting happiness more than chasing the extraordinary.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Flourish",
+        "url": "https://www.goodreads.com/search?q=Flourish+Martin+Seligman"
+      },
+      {
+        "type": "person",
+        "label": "Martin Seligman",
+        "url": "https://en.wikipedia.org/wiki/Martin_Seligman"
+      },
+      {
+        "type": "video",
+        "label": "The good life and savoring",
+        "url": "https://www.youtube.com/results?search_query=Martin+Seligman+savoring+happiness"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-005",
+    "category": "Gratitude & Wonder",
+    "title": "Three Blessings",
+    "prompt": "Seligman's 'Three Good Things' exercise asks you to name three things that went well today and why. Let's each do it out loud right now, slowly.",
+    "followups": [
+      "Which of your three surprised you most?",
+      "What role did I play in any of them?",
+      "Could this become our nightly ritual?"
+    ],
+    "spark": "In Seligman's studies, writing down three good things each night lifted happiness for six months straight.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Positive psychology",
+        "url": "https://en.wikipedia.org/wiki/Positive_psychology"
+      },
+      {
+        "type": "book",
+        "label": "Authentic Happiness",
+        "url": "https://www.goodreads.com/search?q=Authentic+Happiness+Martin+Seligman"
+      },
+      {
+        "type": "video",
+        "label": "Three good things exercise",
+        "url": "https://www.youtube.com/results?search_query=three+good+things+gratitude+exercise"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-006",
+    "category": "Gratitude & Wonder",
+    "title": "What Your Hands Do",
+    "prompt": "Watch my hands for a moment. What is something my hands do — for you, for us, for others — that you're quietly thankful for?",
+    "followups": [
+      "When did you first notice this?",
+      "What do your own hands do that you're proud of?",
+      "How could we thank each other's small labors more?"
+    ],
+    "spark": "Ross Gay often notices gratitude in the body — the specific, physical tenderness of another person's care.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude and everyday acts",
+        "url": "https://news.google.com/search?q=small+acts+of+care+gratitude+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "Everyday acts of love",
+        "url": "https://www.google.com/search?q=everyday+acts+of+love+couples+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-007",
+    "category": "Gratitude & Wonder",
+    "title": "The Awe You Chase",
+    "prompt": "When was the last time something stopped you in your tracks with sheer awe — a view, a piece of music, a night sky? Describe it so vividly I can feel it too.",
+    "followups": [
+      "What is it about awe that we keep seeking?",
+      "When did we last feel awe together?",
+      "Where could we go to feel it again?"
+    ],
+    "spark": "Researcher Dacher Keltner found that even brief moments of awe make people kinder and more generous.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Awe",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      },
+      {
+        "type": "person",
+        "label": "Dacher Keltner",
+        "url": "https://en.wikipedia.org/wiki/Dacher_Keltner"
+      },
+      {
+        "type": "video",
+        "label": "The science of awe",
+        "url": "https://www.youtube.com/results?search_query=Dacher+Keltner+science+of+awe"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-008",
+    "category": "Gratitude & Wonder",
+    "title": "A Letter I Never Sent",
+    "prompt": "If you wrote a thank-you letter to me for one thing I did years ago that I probably don't even remember, what would it say?",
+    "followups": [
+      "Why did that moment stay with you?",
+      "What kept you from telling me at the time?",
+      "How does it feel to finally deliver it?"
+    ],
+    "spark": "Studies on 'gratitude letters' show that delivering one in person spikes happiness for both people for weeks.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Thanks!",
+        "url": "https://www.goodreads.com/search?q=Thanks+Robert+Emmons+gratitude"
+      },
+      {
+        "type": "person",
+        "label": "Robert Emmons",
+        "url": "https://en.wikipedia.org/wiki/Robert_Emmons"
+      },
+      {
+        "type": "video",
+        "label": "The gratitude experiment",
+        "url": "https://www.youtube.com/results?search_query=gratitude+letter+experiment+happiness"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-009",
+    "category": "Gratitude & Wonder",
+    "title": "Small Joys Inventory",
+    "prompt": "Let's each name five absurdly small joys — the first sip of coffee, warm laundry, a green light. What made your list, and which do we share?",
+    "followups": [
+      "Which small joy could you not live without?",
+      "When did you last savor one instead of rushing past?",
+      "What small joy have I introduced you to?"
+    ],
+    "spark": "Ross Gay argues that attending to delight is a discipline — one that grows the more you practice it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "instagram",
+        "label": "Little pleasures",
+        "url": "https://www.instagram.com/explore/tags/littlethingsinlife/"
+      },
+      {
+        "type": "article",
+        "label": "Savoring small pleasures",
+        "url": "https://news.google.com/search?q=savoring+small+pleasures+wellbeing"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-010",
+    "category": "Gratitude & Wonder",
+    "title": "Beauty I Walk Past",
+    "prompt": "There's a kind of beauty on our everyday route — a tree, a building, a face — that we no longer see. What beauty have we stopped noticing, and how could we see it fresh?",
+    "followups": [
+      "Why does familiarity dull beauty?",
+      "What would a stranger notice here that we don't?",
+      "Could we take a 'beauty walk' this week?"
+    ],
+    "spark": "The Japanese practice of 'shinrin-yoku', forest bathing, is built on slowly re-noticing natural beauty.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Shinrin-yoku",
+        "url": "https://en.wikipedia.org/wiki/Nature_therapy"
+      },
+      {
+        "type": "video",
+        "label": "Forest bathing",
+        "url": "https://www.youtube.com/results?search_query=forest+bathing+shinrin+yoku"
+      },
+      {
+        "type": "article",
+        "label": "Noticing beauty daily",
+        "url": "https://news.google.com/search?q=noticing+everyday+beauty+mindfulness"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-011",
+    "category": "Gratitude & Wonder",
+    "title": "You at Your Best",
+    "prompt": "Describe a moment when you saw me at my absolute best — glowing, alive, fully myself. What was I doing, and what did it reveal about who I am?",
+    "followups": [
+      "How often do you think I get to be that version of myself?",
+      "What could we do to summon it more?",
+      "Did I know you were watching?"
+    ],
+    "spark": "Seligman's research on 'signature strengths' shows we flourish when we're seen using what we do best.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Character Strengths and Virtues",
+        "url": "https://www.goodreads.com/search?q=Character+Strengths+and+Virtues+Seligman+Peterson"
+      },
+      {
+        "type": "person",
+        "label": "Martin Seligman",
+        "url": "https://en.wikipedia.org/wiki/Martin_Seligman"
+      },
+      {
+        "type": "video",
+        "label": "Signature strengths",
+        "url": "https://www.youtube.com/results?search_query=signature+strengths+positive+psychology"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-012",
+    "category": "Gratitude & Wonder",
+    "title": "The Gratitude We Forget",
+    "prompt": "What is something about your own life — your health, your history, your luck — that you take for granted but would be devastated to lose?",
+    "followups": [
+      "When did you last feel thankful for it?",
+      "What flipped it from invisible to precious?",
+      "How can I help you remember it?"
+    ],
+    "spark": "Janice Kaplan spent a year practicing gratitude and found it changed her marriage before it changed anything else.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "person",
+        "label": "Janice Kaplan",
+        "url": "https://en.wikipedia.org/wiki/Janice_Kaplan"
+      },
+      {
+        "type": "podcast",
+        "label": "A year of gratitude",
+        "url": "https://www.google.com/search?q=Janice+Kaplan+gratitude+diaries+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-013",
+    "category": "Gratitude & Wonder",
+    "title": "Affirmation Out Loud",
+    "prompt": "Turn to me and finish this sentence, meaning every word: 'One thing I want you to never doubt about yourself is...' Then let me sit with it.",
+    "followups": [
+      "Why did you choose that particular reassurance?",
+      "What makes it hard to believe about myself?",
+      "How can you remind me of it on hard days?"
+    ],
+    "spark": "Affirmations land deepest when they come from someone who knows us — specific, witnessed, and true.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "Words of affirmation",
+        "url": "https://www.youtube.com/results?search_query=words+of+affirmation+love+language"
+      },
+      {
+        "type": "article",
+        "label": "The power of affirmation",
+        "url": "https://news.google.com/search?q=power+of+affirmation+relationships"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-014",
+    "category": "Gratitude & Wonder",
+    "title": "A Season of Us",
+    "prompt": "Which season of our relationship are you most grateful we lived through — even the hard ones — and what did it give us that we couldn't have gotten any other way?",
+    "followups": [
+      "What did you learn to appreciate only in hindsight?",
+      "Would you relive it if you could?",
+      "What season are we in now?"
+    ],
+    "spark": "Gratitude researchers find that reframing past hardship as meaningful is one of the strongest predictors of resilience.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Option B",
+        "url": "https://www.goodreads.com/search?q=Option+B+Sheryl+Sandberg+Adam+Grant"
+      },
+      {
+        "type": "video",
+        "label": "Finding meaning in hardship",
+        "url": "https://www.youtube.com/results?search_query=finding+meaning+after+adversity+resilience"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude and resilience",
+        "url": "https://news.google.com/search?q=gratitude+resilience+research+couples"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-015",
+    "category": "Gratitude & Wonder",
+    "title": "The Wonder of You",
+    "prompt": "There is something about the way your mind works that I still find genuinely astonishing. Let me tell you what it is — and then you tell me yours about me.",
+    "followups": [
+      "Do you see that quality in yourself?",
+      "When did I first notice it in you?",
+      "What wonder about me still surprises you?"
+    ],
+    "spark": "Ross Gay reminds us that delight often lives in the specificity of another person — their odd, singular way of being.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "The wonder of being known",
+        "url": "https://news.google.com/search?q=being+deeply+known+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "The art of noticing",
+        "url": "https://www.google.com/search?q=the+art+of+noticing+wonder+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-016",
+    "category": "Gratitude & Wonder",
+    "title": "Thank You for the Boring Days",
+    "prompt": "So much of love is unglamorous — dishes, errands, quiet Tuesdays. What is one ordinary, unremarkable part of our life together that you're secretly grateful for?",
+    "followups": [
+      "Why do the boring days matter so much?",
+      "What would you miss if our life got more exciting?",
+      "How can we honor the ordinary?"
+    ],
+    "spark": "Andy Warhol said, 'You need to let the little things that would ordinarily bore you suddenly thrill you.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Andy Warhol",
+        "url": "https://en.wikipedia.org/wiki/Andy_Warhol"
+      },
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude for ordinary days",
+        "url": "https://news.google.com/search?q=gratitude+ordinary+everyday+life"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-017",
+    "category": "Gratitude & Wonder",
+    "title": "The Kindness of Strangers",
+    "prompt": "Tell me about a time a stranger's small kindness moved you more than it should have. What did it awaken, and did you ever pass it on?",
+    "followups": [
+      "Why do stranger kindnesses stick with us?",
+      "Have we ever been that stranger for someone?",
+      "How could we create more of these?"
+    ],
+    "spark": "Studies show that witnessing kindness — even a stranger's — triggers 'moral elevation,' a warm, uplifting glow.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Elevation (emotion)",
+        "url": "https://en.wikipedia.org/wiki/Elevation_(emotion)"
+      },
+      {
+        "type": "video",
+        "label": "Random acts of kindness",
+        "url": "https://www.youtube.com/results?search_query=random+acts+of+kindness+stories"
+      },
+      {
+        "type": "article",
+        "label": "The ripple of kindness",
+        "url": "https://news.google.com/search?q=kindness+ripple+effect+research"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-018",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for the Argument",
+    "prompt": "Is there a disagreement or conflict between us that you're actually grateful for now — one that cleared something out and made us better?",
+    "followups": [
+      "What shifted because of it?",
+      "Could we have gotten there without the friction?",
+      "What did you appreciate about how I handled it?"
+    ],
+    "spark": "Relationship researcher John Gottman found that repair after conflict, not the absence of conflict, predicts lasting love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Conflict and repair",
+        "url": "https://www.youtube.com/results?search_query=Gottman+repair+attempts+relationships"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-019",
+    "category": "Gratitude & Wonder",
+    "title": "The View From Old Age",
+    "prompt": "Imagine we're eighty, looking back at this exact year of our lives. What about right now do you think we'll be most grateful we didn't take for granted?",
+    "followups": [
+      "What are we at risk of overlooking?",
+      "What would our older selves tell us to savor?",
+      "How can we live more like we already know?"
+    ],
+    "spark": "Bronnie Ware, a hospice nurse, found the dying most regret not letting themselves be happier — and not staying in touch with joy.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Top Five Regrets of the Dying",
+        "url": "https://www.goodreads.com/search?q=Top+Five+Regrets+of+the+Dying+Bronnie+Ware"
+      },
+      {
+        "type": "person",
+        "label": "Bronnie Ware",
+        "url": "https://en.wikipedia.org/wiki/Bronnie_Ware"
+      },
+      {
+        "type": "article",
+        "label": "Lessons from the dying",
+        "url": "https://news.google.com/search?q=regrets+of+the+dying+gratitude"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-020",
+    "category": "Gratitude & Wonder",
+    "title": "A Body I'm Thankful For",
+    "prompt": "When did you last feel genuine gratitude toward your own body — not for how it looked, but for what it let you do or feel?",
+    "followups": [
+      "What has your body carried you through?",
+      "How could you thank it more often?",
+      "What do you love that my body lets us do together?"
+    ],
+    "spark": "Gratitude toward the body — its breath, movement, senses — is a cornerstone of many contemplative traditions.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "video",
+        "label": "Gratitude for the body",
+        "url": "https://www.youtube.com/results?search_query=gratitude+for+your+body+meditation"
+      },
+      {
+        "type": "article",
+        "label": "Embodied gratitude",
+        "url": "https://news.google.com/search?q=embodied+gratitude+wellbeing"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-021",
+    "category": "Gratitude & Wonder",
+    "title": "The Person Who Shaped You",
+    "prompt": "Who is someone you rarely thank but should — a teacher, a relative, an old friend who quietly shaped who you became? What would you say to them?",
+    "followups": [
+      "Why haven't you told them?",
+      "What did they give you that you carry still?",
+      "Could we actually reach out to them this week?"
+    ],
+    "spark": "Robert Emmons calls gratitude 'affirming the goodness in one's life and recognizing its sources outside the self.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Gratitude Works!",
+        "url": "https://www.goodreads.com/search?q=Gratitude+Works+Robert+Emmons"
+      },
+      {
+        "type": "person",
+        "label": "Robert Emmons",
+        "url": "https://en.wikipedia.org/wiki/Robert_Emmons"
+      },
+      {
+        "type": "podcast",
+        "label": "Who shaped you",
+        "url": "https://www.google.com/search?q=gratitude+mentors+who+shaped+us+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-022",
+    "category": "Gratitude & Wonder",
+    "title": "Savoring in Slow Motion",
+    "prompt": "Think of a recent perfect moment — a meal, a laugh, a touch. Replay it for me in slow motion, detail by detail, the way you'd savor a favorite song.",
+    "followups": [
+      "What detail do you keep returning to?",
+      "Why do we rush past moments like this?",
+      "Can we build in more time to savor together?"
+    ],
+    "spark": "Psychologist Fred Bryant defines 'savoring' as the deliberate act of attending to and prolonging positive experience.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Savoring: A New Model of Positive Experience",
+        "url": "https://www.goodreads.com/search?q=Savoring+Fred+Bryant+Joseph+Veroff"
+      },
+      {
+        "type": "video",
+        "label": "How to savor",
+        "url": "https://www.youtube.com/results?search_query=how+to+savor+positive+experiences+psychology"
+      },
+      {
+        "type": "article",
+        "label": "The art of savoring",
+        "url": "https://news.google.com/search?q=savoring+positive+experiences+research"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-023",
+    "category": "Gratitude & Wonder",
+    "title": "What I Love That Annoys Me",
+    "prompt": "What is a quirk of mine that occasionally drives you a little crazy but that you would also, honestly, never want me to lose?",
+    "followups": [
+      "Why do you love it despite yourself?",
+      "When did the annoyance turn to affection?",
+      "What quirk of yours do I feel the same way about?"
+    ],
+    "spark": "Ross Gay finds delight precisely in the imperfect, human, and slightly ridiculous specifics of people.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "Loving the quirks",
+        "url": "https://news.google.com/search?q=loving+your+partner+quirks+relationships"
+      },
+      {
+        "type": "video",
+        "label": "Why we love imperfections",
+        "url": "https://www.youtube.com/results?search_query=why+we+love+imperfections+attraction"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-024",
+    "category": "Gratitude & Wonder",
+    "title": "The Gift I Didn't Ask For",
+    "prompt": "What is something you never asked for but received from me — a habit, a perspective, an opening — that quietly changed your life?",
+    "followups": [
+      "When did you realize it had changed you?",
+      "Would you have chosen it if I'd offered?",
+      "What have I received the same way from you?"
+    ],
+    "spark": "Kaplan writes that gratitude works best when we look for the gifts hidden inside the everyday, not just the obvious ones.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "person",
+        "label": "Janice Kaplan",
+        "url": "https://en.wikipedia.org/wiki/Janice_Kaplan"
+      },
+      {
+        "type": "article",
+        "label": "Unexpected gifts in relationships",
+        "url": "https://news.google.com/search?q=unexpected+gifts+partner+changed+me"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-025",
+    "category": "Gratitude & Wonder",
+    "title": "A Meal Worth Blessing",
+    "prompt": "If you paused to give real thanks before a meal — not out of habit but out of wonder at everyone whose work put it on the table — who would you thank?",
+    "followups": [
+      "How many hands touched this food?",
+      "Does knowing that change how it tastes?",
+      "Could we start a small ritual of thanks?"
+    ],
+    "spark": "It's estimated that a single meal can involve the labor of hundreds of people across the globe, most of them invisible to us.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Grace (prayer)",
+        "url": "https://en.wikipedia.org/wiki/Grace_(prayer)"
+      },
+      {
+        "type": "video",
+        "label": "Where food comes from",
+        "url": "https://www.youtube.com/results?search_query=the+journey+of+food+to+your+table"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude before meals",
+        "url": "https://news.google.com/search?q=gratitude+before+meals+mindful+eating"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-026",
+    "category": "Gratitude & Wonder",
+    "title": "The Compliment You Keep",
+    "prompt": "What is the best compliment anyone has ever given you — the one you still quietly replay? Who said it, and why did it land so deeply?",
+    "followups": [
+      "What did it tell you that you needed to hear?",
+      "Do you believe it?",
+      "What's a compliment I could give you that would land like that?"
+    ],
+    "spark": "Research shows we remember genuine, specific praise far longer than generic flattery — the specificity is the gift.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "video",
+        "label": "How to give a great compliment",
+        "url": "https://www.youtube.com/results?search_query=how+to+give+a+meaningful+compliment"
+      },
+      {
+        "type": "article",
+        "label": "Why specific praise matters",
+        "url": "https://news.google.com/search?q=specific+praise+vs+generic+praise+research"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-027",
+    "category": "Gratitude & Wonder",
+    "title": "Wonder at the Very Small",
+    "prompt": "Under a microscope or up close, the tiniest things become astonishing — a snowflake, a leaf's veins, an insect's wing. What small marvel has recently filled you with wonder?",
+    "followups": [
+      "When did you last look closely at anything?",
+      "Why does scale change our sense of wonder?",
+      "What could we go examine up close together?"
+    ],
+    "spark": "Rachel Carson wrote that a child's 'sense of wonder' need never fade if we keep company with someone who shares it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Sense of Wonder",
+        "url": "https://www.goodreads.com/search?q=The+Sense+of+Wonder+Rachel+Carson"
+      },
+      {
+        "type": "person",
+        "label": "Rachel Carson",
+        "url": "https://en.wikipedia.org/wiki/Rachel_Carson"
+      },
+      {
+        "type": "video",
+        "label": "The hidden world up close",
+        "url": "https://www.youtube.com/results?search_query=macro+photography+tiny+world+wonder"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-028",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for Who I'm Becoming",
+    "prompt": "Look at who I'm becoming, not just who I am. What growth in me over our time together are you proud and grateful to have witnessed?",
+    "followups": [
+      "What helped that growth along?",
+      "What growth in you am I grateful for?",
+      "Where do you hope we each grow next?"
+    ],
+    "spark": "Seligman argues that flourishing includes 'accomplishment' and growth — we thrive when someone celebrates our becoming.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Flourish",
+        "url": "https://www.goodreads.com/search?q=Flourish+Martin+Seligman"
+      },
+      {
+        "type": "person",
+        "label": "Martin Seligman",
+        "url": "https://en.wikipedia.org/wiki/Martin_Seligman"
+      },
+      {
+        "type": "article",
+        "label": "Celebrating a partner's growth",
+        "url": "https://news.google.com/search?q=celebrating+partner+growth+relationships"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-029",
+    "category": "Gratitude & Wonder",
+    "title": "The Night Sky Reset",
+    "prompt": "When you look up at a sky full of stars and feel your own smallness, is it frightening or freeing? What does that cosmic perspective do to your everyday worries?",
+    "followups": [
+      "When did you last really look up?",
+      "Does smallness comfort or unsettle you?",
+      "Could we go stargaze together soon?"
+    ],
+    "spark": "Astronauts describe the 'overview effect' — seeing Earth from space triggers overwhelming awe and a sense of unity.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Overview effect",
+        "url": "https://en.wikipedia.org/wiki/Overview_effect"
+      },
+      {
+        "type": "video",
+        "label": "The overview effect",
+        "url": "https://www.youtube.com/results?search_query=overview+effect+astronauts+awe"
+      },
+      {
+        "type": "book",
+        "label": "Awe",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-030",
+    "category": "Gratitude & Wonder",
+    "title": "A Song of Thanks",
+    "prompt": "If you had to choose one song that captures how grateful you are for your life right now, what would it be — and can you tell me why it fits?",
+    "followups": [
+      "What lyric says it best?",
+      "When did this song find you?",
+      "Could this be 'our' gratitude song?"
+    ],
+    "spark": "Music activates the brain's reward and memory centers at once, which is why a grateful song can move us to tears.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Songs about gratitude",
+        "url": "https://www.youtube.com/results?search_query=best+songs+about+gratitude+and+thankfulness"
+      },
+      {
+        "type": "article",
+        "label": "Why music moves us",
+        "url": "https://news.google.com/search?q=why+music+evokes+strong+emotion+neuroscience"
+      },
+      {
+        "type": "podcast",
+        "label": "Music and gratitude",
+        "url": "https://www.google.com/search?q=music+gratitude+emotion+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-031",
+    "category": "Gratitude & Wonder",
+    "title": "The Thing You Do Every Day",
+    "prompt": "There's something small you do for me nearly every day that I may never have thanked you for properly. Let me name it now, and tell you what it means.",
+    "followups": [
+      "Did you know I noticed?",
+      "What made you start doing it?",
+      "What daily thing do I do that you'd like to thank?"
+    ],
+    "spark": "Kaplan discovered that noticing a partner's routine efforts — not just grand gestures — transformed her gratitude practice.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "person",
+        "label": "Janice Kaplan",
+        "url": "https://en.wikipedia.org/wiki/Janice_Kaplan"
+      },
+      {
+        "type": "article",
+        "label": "Noticing daily efforts",
+        "url": "https://news.google.com/search?q=appreciating+partner+daily+efforts"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-032",
+    "category": "Gratitude & Wonder",
+    "title": "Awe in Another's Skill",
+    "prompt": "When did you last watch someone do something so skillfully — a musician, an athlete, a craftsperson — that it gave you goosebumps? What was it about their mastery?",
+    "followups": [
+      "Why does mastery move us?",
+      "What skill of mine gives you that feeling?",
+      "What would you love to become masterful at?"
+    ],
+    "spark": "Dacher Keltner's research names 'moral beauty' and human skill as two of the most common everyday sources of awe.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Awe",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      },
+      {
+        "type": "person",
+        "label": "Dacher Keltner",
+        "url": "https://en.wikipedia.org/wiki/Dacher_Keltner"
+      },
+      {
+        "type": "video",
+        "label": "The awe of human skill",
+        "url": "https://www.youtube.com/results?search_query=awe+watching+human+mastery+skill"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-033",
+    "category": "Gratitude & Wonder",
+    "title": "What Home Feels Like",
+    "prompt": "Close your eyes and picture the feeling of coming home to me. What sensations make up that feeling, and what are you grateful is waiting there?",
+    "followups": [
+      "When did this place start feeling like home?",
+      "What one thing makes it home more than anything?",
+      "How do I make you feel at home?"
+    ],
+    "spark": "Maya Angelou wrote, 'The ache for home lives in all of us, the safe place where we can go as we are.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Maya Angelou",
+        "url": "https://en.wikipedia.org/wiki/Maya_Angelou"
+      },
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "What makes a home",
+        "url": "https://news.google.com/search?q=what+makes+a+house+feel+like+home+belonging"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-034",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful I Was Wrong",
+    "prompt": "Think of a belief you once held about love, life, or yourself that turned out to be beautifully wrong. Are you grateful you were mistaken?",
+    "followups": [
+      "What changed your mind?",
+      "How did being wrong free you?",
+      "What belief might you still be wrong about?"
+    ],
+    "spark": "Adam Grant argues that the joy of being wrong is a sign of intellectual and emotional growth, not failure.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Think Again",
+        "url": "https://www.goodreads.com/search?q=Think+Again+Adam+Grant"
+      },
+      {
+        "type": "person",
+        "label": "Adam Grant",
+        "url": "https://en.wikipedia.org/wiki/Adam_Grant"
+      },
+      {
+        "type": "video",
+        "label": "The joy of being wrong",
+        "url": "https://www.youtube.com/results?search_query=Adam+Grant+joy+of+being+wrong"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-035",
+    "category": "Gratitude & Wonder",
+    "title": "The Sound I Love",
+    "prompt": "Of all the sounds in our shared life — your laugh, rain on the window, a kettle, a certain door — which sound fills you with the most quiet contentment?",
+    "followups": [
+      "Why that sound?",
+      "What memory is it tied to?",
+      "What sound of mine would you keep forever?"
+    ],
+    "spark": "Ross Gay's delights are often sensory and specific — a birdcall, a laugh, the exact texture of a moment.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "instagram",
+        "label": "Sounds of home",
+        "url": "https://www.instagram.com/explore/tags/cozyathome/"
+      },
+      {
+        "type": "article",
+        "label": "The comfort of familiar sounds",
+        "url": "https://news.google.com/search?q=comforting+familiar+sounds+psychology"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-036",
+    "category": "Gratitude & Wonder",
+    "title": "A Debt of Gratitude",
+    "prompt": "Is there someone to whom you feel a debt of gratitude you can never fully repay? What did they do, and how do you carry that debt?",
+    "followups": [
+      "Does the debt feel heavy or warm?",
+      "How do you honor it?",
+      "Could paying it forward count as repayment?"
+    ],
+    "spark": "The word 'gratitude' shares a root with 'grace' — an unearned gift that asks only to be passed on.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Gratitude",
+        "url": "https://en.wikipedia.org/wiki/Gratitude"
+      },
+      {
+        "type": "book",
+        "label": "Thanks!",
+        "url": "https://www.goodreads.com/search?q=Thanks+Robert+Emmons+gratitude"
+      },
+      {
+        "type": "video",
+        "label": "Paying it forward",
+        "url": "https://www.youtube.com/results?search_query=paying+it+forward+gratitude+stories"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-037",
+    "category": "Gratitude & Wonder",
+    "title": "The Beauty of Your Face",
+    "prompt": "I want to tell you something specific and true about your face — not flattery, but something I actually love looking at. May I, slowly?",
+    "followups": [
+      "Do you see it the way I do?",
+      "When do you feel most beautiful?",
+      "What about my face do you love to look at?"
+    ],
+    "spark": "Neuroscience shows we're wired to find the faces of those we love more beautiful over time, not less.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "How love changes perception",
+        "url": "https://www.youtube.com/results?search_query=love+changes+how+we+see+partner+beautiful"
+      },
+      {
+        "type": "article",
+        "label": "Beauty in familiar faces",
+        "url": "https://news.google.com/search?q=familiar+faces+more+attractive+research"
+      },
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-038",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for the Rain",
+    "prompt": "Can you find genuine gratitude for something you usually complain about — rain, traffic, cold, a chore? Try to reframe it into a gift, out loud.",
+    "followups": [
+      "Was the reframe hard or freeing?",
+      "What did the complaint cost you?",
+      "Could we make a game of reframing together?"
+    ],
+    "spark": "Studies on 'gratitude reappraisal' show that reframing annoyances measurably lowers stress and lifts mood.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "video",
+        "label": "Reframing daily annoyances",
+        "url": "https://www.youtube.com/results?search_query=reframing+annoyances+gratitude+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude and stress",
+        "url": "https://news.google.com/search?q=gratitude+reduces+stress+research"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-039",
+    "category": "Gratitude & Wonder",
+    "title": "The Laugh I Live For",
+    "prompt": "Describe my laugh — the real one, the one that catches me off guard. What does it do to you when you hear it, and when did you last cause it?",
+    "followups": [
+      "What makes me laugh like that?",
+      "When did you first hear it?",
+      "How can we chase more of it?"
+    ],
+    "spark": "Shared laughter releases endorphins and synchronizes couples' emotions — it's one of intimacy's quiet superpowers.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "The science of laughter",
+        "url": "https://www.youtube.com/results?search_query=science+of+laughter+bonding+couples"
+      },
+      {
+        "type": "article",
+        "label": "Laughter and intimacy",
+        "url": "https://news.google.com/search?q=shared+laughter+relationship+closeness"
+      },
+      {
+        "type": "instagram",
+        "label": "Moments of joy",
+        "url": "https://www.instagram.com/explore/tags/belly laughs/"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-040",
+    "category": "Gratitude & Wonder",
+    "title": "A Wonder You'd Show a Child",
+    "prompt": "If you could show a wide-eyed child one thing in the world guaranteed to fill them with wonder, what would you choose — and does it still fill you too?",
+    "followups": [
+      "When did you last feel it yourself?",
+      "Have we lost or kept our childlike wonder?",
+      "How do we protect that sense in each other?"
+    ],
+    "spark": "Rachel Carson believed that keeping wonder alive requires 'the companionship of at least one adult who can share it.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Sense of Wonder",
+        "url": "https://www.goodreads.com/search?q=The+Sense+of+Wonder+Rachel+Carson"
+      },
+      {
+        "type": "person",
+        "label": "Rachel Carson",
+        "url": "https://en.wikipedia.org/wiki/Rachel_Carson"
+      },
+      {
+        "type": "video",
+        "label": "Seeing the world like a child",
+        "url": "https://www.youtube.com/results?search_query=childlike+wonder+seeing+world+fresh"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-041",
+    "category": "Gratitude & Wonder",
+    "title": "Thankful for the Timing",
+    "prompt": "So much of us depended on timing — a chance meeting, a moment we almost missed. What piece of lucky timing are you most grateful for in our story?",
+    "followups": [
+      "What if the timing had been off?",
+      "Do you believe it was luck or something else?",
+      "What's the smallest coincidence that changed everything?"
+    ],
+    "spark": "Kaplan writes that gratitude often means marveling at the improbable chain of chances that gave us our life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "article",
+        "label": "The role of chance in love",
+        "url": "https://news.google.com/search?q=chance+and+timing+how+couples+meet"
+      },
+      {
+        "type": "podcast",
+        "label": "Lucky timing stories",
+        "url": "https://www.google.com/search?q=how+couples+met+lucky+timing+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-042",
+    "category": "Gratitude & Wonder",
+    "title": "The Affirmation I Need",
+    "prompt": "What is an affirmation you wish you heard more — from me, from the world, from yourself? Say it aloud as if it were already true.",
+    "followups": [
+      "What would change if you believed it fully?",
+      "How can I say it to you more often?",
+      "What affirmation do you think I secretly need?"
+    ],
+    "spark": "Self-affirmation research shows that voicing our core values buffers us against stress and self-doubt.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Self-affirmation",
+        "url": "https://en.wikipedia.org/wiki/Self-affirmation"
+      },
+      {
+        "type": "video",
+        "label": "The science of affirmations",
+        "url": "https://www.youtube.com/results?search_query=science+of+affirmations+self+worth"
+      },
+      {
+        "type": "article",
+        "label": "Affirmations that work",
+        "url": "https://news.google.com/search?q=affirmations+that+actually+work+research"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-043",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for Your Flaws",
+    "prompt": "Name one of your own imperfections that you've come to be grateful for — something 'broken' that turned out to be a gift or a doorway.",
+    "followups": [
+      "How did you make peace with it?",
+      "What did it teach you?",
+      "What flaw of mine do you cherish?"
+    ],
+    "spark": "The Japanese art of kintsugi mends broken pottery with gold, treating the cracks as the most beautiful part.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Kintsugi",
+        "url": "https://en.wikipedia.org/wiki/Kintsugi"
+      },
+      {
+        "type": "video",
+        "label": "The beauty of kintsugi",
+        "url": "https://www.youtube.com/results?search_query=kintsugi+gold+repair+philosophy"
+      },
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-044",
+    "category": "Gratitude & Wonder",
+    "title": "The Best Part of My Day",
+    "prompt": "What is, honestly, your favorite part of an ordinary day with me — a moment so small you might feel silly naming it, but it's the truth?",
+    "followups": [
+      "Why that moment above all?",
+      "Have you ever told me?",
+      "What's my favorite part, do you think?"
+    ],
+    "spark": "Ross Gay's whole project rests on the radical idea that the smallest daily moments deserve our full attention.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "person",
+        "label": "Ross Gay",
+        "url": "https://en.wikipedia.org/wiki/Ross_Gay"
+      },
+      {
+        "type": "instagram",
+        "label": "Everyday togetherness",
+        "url": "https://www.instagram.com/explore/tags/everydaylove/"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-045",
+    "category": "Gratitude & Wonder",
+    "title": "Wonder at Being Alive",
+    "prompt": "The odds of you existing at all are staggeringly small. When you actually sit with the improbability of being alive right now, what rises up in you?",
+    "followups": [
+      "Does it feel like luck, gift, or mystery?",
+      "How does it change today's problems?",
+      "What will you do with this improbable life?"
+    ],
+    "spark": "Biologist Richard Dawkins wrote, 'We are going to die, and that makes us the lucky ones,' for most possible people never get born.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Unweaving the Rainbow",
+        "url": "https://www.goodreads.com/search?q=Unweaving+the+Rainbow+Richard+Dawkins"
+      },
+      {
+        "type": "video",
+        "label": "The improbability of you",
+        "url": "https://www.youtube.com/results?search_query=improbability+of+being+born+alive"
+      },
+      {
+        "type": "article",
+        "label": "The gift of existence",
+        "url": "https://news.google.com/search?q=gratitude+for+being+alive+existence"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-046",
+    "category": "Gratitude & Wonder",
+    "title": "Celebrating a Win Together",
+    "prompt": "Think of a recent win of mine, big or small. Instead of a quick 'nice,' really celebrate it with me now — what about it deserves a toast?",
+    "followups": [
+      "Why does it matter that we celebrate together?",
+      "Did I let myself enjoy it?",
+      "How do you like your own wins celebrated?"
+    ],
+    "spark": "Gable's research on 'active-constructive responding' shows that how we celebrate a partner's good news predicts relationship health.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Active constructive responding",
+        "url": "https://www.youtube.com/results?search_query=active+constructive+responding+relationships"
+      },
+      {
+        "type": "article",
+        "label": "Celebrating good news together",
+        "url": "https://news.google.com/search?q=capitalizing+good+news+couples+research"
+      },
+      {
+        "type": "book",
+        "label": "Flourish",
+        "url": "https://www.goodreads.com/search?q=Flourish+Martin+Seligman"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-047",
+    "category": "Gratitude & Wonder",
+    "title": "The Meal We Keep Returning To",
+    "prompt": "Is there a food or meal that instantly floods you with gratitude and memory? Walk me through it — the taste, the table, the people.",
+    "followups": [
+      "Who is at that table with you?",
+      "Could we recreate it?",
+      "What meal will we one day remember this way?"
+    ],
+    "spark": "M.F.K. Fisher wrote that our need for food is bound up with 'our need for love, and the warmth of it.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "M. F. K. Fisher",
+        "url": "https://en.wikipedia.org/wiki/M._F._K._Fisher"
+      },
+      {
+        "type": "book",
+        "label": "The Gastronomical Me",
+        "url": "https://www.goodreads.com/search?q=The+Gastronomical+Me+MFK+Fisher"
+      },
+      {
+        "type": "article",
+        "label": "Food and memory",
+        "url": "https://news.google.com/search?q=food+memory+nostalgia+emotion"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-048",
+    "category": "Gratitude & Wonder",
+    "title": "The Encourager",
+    "prompt": "When you doubted yourself most, whose voice pulled you back up? What did they say, and have you ever thanked them for it?",
+    "followups": [
+      "Do you still hear their words?",
+      "Could I be that voice for you now?",
+      "Whose encourager have you been?"
+    ],
+    "spark": "Robert Emmons found that recalling who helped us through hard times is one of gratitude's most healing acts.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Gratitude Works!",
+        "url": "https://www.goodreads.com/search?q=Gratitude+Works+Robert+Emmons"
+      },
+      {
+        "type": "person",
+        "label": "Robert Emmons",
+        "url": "https://en.wikipedia.org/wiki/Robert_Emmons"
+      },
+      {
+        "type": "podcast",
+        "label": "Voices that lifted us",
+        "url": "https://www.google.com/search?q=who+believed+in+you+gratitude+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-049",
+    "category": "Gratitude & Wonder",
+    "title": "A Delight in Nature",
+    "prompt": "What is one small piece of the natural world — a bird, a flower, a certain light — that reliably delights you, and when did you last stop for it?",
+    "followups": [
+      "Why does nature deliver delight so freely?",
+      "Do we make enough time for it?",
+      "What natural delight could we go find together?"
+    ],
+    "spark": "Ross Gay, also a gardener, finds many of his delights in the patient, generous rhythms of the natural world.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "instagram",
+        "label": "Nature's small joys",
+        "url": "https://www.instagram.com/explore/tags/naturelovers/"
+      },
+      {
+        "type": "video",
+        "label": "Everyday nature wonder",
+        "url": "https://www.youtube.com/results?search_query=finding+wonder+in+everyday+nature"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-050",
+    "category": "Gratitude & Wonder",
+    "title": "The Thing I'd Say at Your Toast",
+    "prompt": "If you had to stand up and give a toast honoring me in front of everyone we love, what's the one true thing you'd most want them to know about me?",
+    "followups": [
+      "Why that, above everything?",
+      "Would it surprise the room?",
+      "Would it surprise me?"
+    ],
+    "spark": "Public appreciation, research shows, deepens both the giver's and receiver's sense of the bond's meaning.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "How to give a heartfelt toast",
+        "url": "https://www.youtube.com/results?search_query=how+to+give+a+heartfelt+toast+to+your+partner"
+      },
+      {
+        "type": "article",
+        "label": "Public appreciation and love",
+        "url": "https://news.google.com/search?q=public+gratitude+appreciation+relationships"
+      },
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-051",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for Silence Together",
+    "prompt": "There's a particular comfort in being quiet together, needing to say nothing. When do you most treasure our shared silence, and what does it hold?",
+    "followups": [
+      "When did silence start feeling safe with me?",
+      "What does our silence say?",
+      "Do you crave more of it?"
+    ],
+    "spark": "Being comfortable in silence together is one of the strongest signals of secure, easy intimacy.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The intimacy of silence",
+        "url": "https://news.google.com/search?q=comfortable+silence+intimacy+relationships"
+      },
+      {
+        "type": "video",
+        "label": "Why couples enjoy silence",
+        "url": "https://www.youtube.com/results?search_query=comfortable+silence+sign+of+strong+relationship"
+      },
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-052",
+    "category": "Gratitude & Wonder",
+    "title": "The Book That Changed You",
+    "prompt": "Which book, film, or piece of art are you most grateful to have encountered — the one that rearranged something inside you? What did it open?",
+    "followups": [
+      "When did it find you?",
+      "How did it change you?",
+      "Should we experience it together?"
+    ],
+    "spark": "Kaplan's gratitude year included thanking the artists and authors whose work quietly shaped her inner life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "article",
+        "label": "Books that change lives",
+        "url": "https://news.google.com/search?q=books+that+changed+my+life+stories"
+      },
+      {
+        "type": "podcast",
+        "label": "Life-changing books",
+        "url": "https://www.google.com/search?q=life+changing+books+episode+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-053",
+    "category": "Gratitude & Wonder",
+    "title": "Awe in a City",
+    "prompt": "Even in the everyday human-made world — a bridge, a train station, a skyline at dusk — there's awe if we look. What human creation has stopped you cold?",
+    "followups": [
+      "What is it about human ingenuity that moves you?",
+      "Where have we felt this together?",
+      "What would you love to stand beneath someday?"
+    ],
+    "spark": "Keltner's studies show that grand architecture and collective human achievement are potent, underrated sources of awe.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Awe",
+        "url": "https://www.goodreads.com/search?q=Awe+Dacher+Keltner"
+      },
+      {
+        "type": "video",
+        "label": "Awe-inspiring architecture",
+        "url": "https://www.youtube.com/results?search_query=most+awe+inspiring+architecture+world"
+      },
+      {
+        "type": "article",
+        "label": "Awe in the built world",
+        "url": "https://news.google.com/search?q=awe+architecture+human+achievement"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-054",
+    "category": "Gratitude & Wonder",
+    "title": "The Gratitude Jar",
+    "prompt": "Imagine we kept a jar and wrote one thing we're grateful for each day for a year. What would you most want to find in there when we read them all?",
+    "followups": [
+      "Which day this week would make the jar?",
+      "Should we actually start one?",
+      "What would you hope I wrote about you?"
+    ],
+    "spark": "Gratitude jars work because re-reading past blessings compounds the joy — you get grateful for the gratitude itself.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Making a gratitude jar",
+        "url": "https://www.youtube.com/results?search_query=how+to+make+a+gratitude+jar+couples"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude journaling benefits",
+        "url": "https://news.google.com/search?q=gratitude+journal+benefits+research"
+      },
+      {
+        "type": "book",
+        "label": "Gratitude Works!",
+        "url": "https://www.goodreads.com/search?q=Gratitude+Works+Robert+Emmons"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-055",
+    "category": "Gratitude & Wonder",
+    "title": "The Sacrifice You Made",
+    "prompt": "Is there a sacrifice you've made for us — small or large, seen or unseen — that you've never asked me to acknowledge? Let me acknowledge it now.",
+    "followups": [
+      "Was it hard to give up?",
+      "Did you want it noticed?",
+      "What sacrifice of mine would you like to name?"
+    ],
+    "spark": "Unspoken sacrifices, researchers find, quietly nourish relationships only when they're eventually seen and thanked.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Sacrifice in relationships",
+        "url": "https://news.google.com/search?q=sacrifice+in+relationships+appreciation+research"
+      },
+      {
+        "type": "video",
+        "label": "Seeing your partner's sacrifices",
+        "url": "https://www.youtube.com/results?search_query=recognizing+partner+sacrifices+love"
+      },
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-056",
+    "category": "Gratitude & Wonder",
+    "title": "A Delight You'd Bottle",
+    "prompt": "If you could bottle one feeling to open on a hard day, which delight or moment of joy from our life would you seal inside?",
+    "followups": [
+      "Why that feeling above all?",
+      "When did you last feel it?",
+      "How do we make more of it?"
+    ],
+    "spark": "Ross Gay suggests that naming our delights is itself a way of bottling them — they last longer once spoken.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "person",
+        "label": "Ross Gay",
+        "url": "https://en.wikipedia.org/wiki/Ross_Gay"
+      },
+      {
+        "type": "instagram",
+        "label": "Bottled joy",
+        "url": "https://www.instagram.com/explore/tags/purejoy/"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-057",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for Second Chances",
+    "prompt": "Where in your life are you most thankful you got a second chance — a relationship, a career, a version of yourself you thought was lost?",
+    "followups": [
+      "Who or what gave you that chance?",
+      "How did you use it?",
+      "Have you offered second chances as freely as you've received them?"
+    ],
+    "spark": "Gratitude for second chances, Emmons finds, deepens humility — the sense that we didn't get here alone.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Gratitude Works!",
+        "url": "https://www.goodreads.com/search?q=Gratitude+Works+Robert+Emmons"
+      },
+      {
+        "type": "video",
+        "label": "Stories of second chances",
+        "url": "https://www.youtube.com/results?search_query=second+chances+that+changed+lives"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude and humility",
+        "url": "https://news.google.com/search?q=gratitude+humility+research+connection"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-058",
+    "category": "Gratitude & Wonder",
+    "title": "The Small Thing You Rescued",
+    "prompt": "What is something small and precious — a memory, a tradition, an object — that you've quietly kept alive that could easily have been lost?",
+    "followups": [
+      "Why did you protect it?",
+      "What would its loss have cost?",
+      "What should we keep alive together?"
+    ],
+    "spark": "Ross Gay writes that delight is partly an act of preservation — noticing so that the fleeting thing isn't lost.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "Keeping traditions alive",
+        "url": "https://news.google.com/search?q=keeping+family+traditions+alive+meaning"
+      },
+      {
+        "type": "instagram",
+        "label": "Kept treasures",
+        "url": "https://www.instagram.com/explore/tags/keepsakes/"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-059",
+    "category": "Gratitude & Wonder",
+    "title": "Thankful for Your Ambition",
+    "prompt": "What is a dream or ambition of yours that I'm genuinely grateful you have — even the parts that pull you away from me sometimes?",
+    "followups": [
+      "How can I support it better?",
+      "What do you need from me to chase it?",
+      "What dream of mine are you grateful for?"
+    ],
+    "spark": "Seligman includes 'meaning' and 'accomplishment' in flourishing — supporting a partner's purpose is an act of love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Flourish",
+        "url": "https://www.goodreads.com/search?q=Flourish+Martin+Seligman"
+      },
+      {
+        "type": "person",
+        "label": "Martin Seligman",
+        "url": "https://en.wikipedia.org/wiki/Martin_Seligman"
+      },
+      {
+        "type": "article",
+        "label": "Supporting a partner's dreams",
+        "url": "https://news.google.com/search?q=supporting+partner+ambitions+goals+relationship"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-060",
+    "category": "Gratitude & Wonder",
+    "title": "The Weather of Your Heart",
+    "prompt": "What's one thing I do that reliably changes the weather inside you — turns a grey mood bright? Have you ever told me it works?",
+    "followups": [
+      "When did you first notice its effect?",
+      "Should I do it more?",
+      "What of yours changes my weather?"
+    ],
+    "spark": "Emotions are 'contagious' between close partners — a phenomenon researchers call emotional co-regulation.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Emotional contagion",
+        "url": "https://en.wikipedia.org/wiki/Emotional_contagion"
+      },
+      {
+        "type": "video",
+        "label": "How couples regulate emotions",
+        "url": "https://www.youtube.com/results?search_query=emotional+co-regulation+couples"
+      },
+      {
+        "type": "article",
+        "label": "Lifting a partner's mood",
+        "url": "https://news.google.com/search?q=how+partners+lift+each+other's+mood"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-061",
+    "category": "Gratitude & Wonder",
+    "title": "A Gratitude Toward the Past",
+    "prompt": "Is there a hard chapter of your past that you can now look back on with something like gratitude? What did it forge in you?",
+    "followups": [
+      "When did the gratitude arrive?",
+      "Could you feel it at the time?",
+      "How does it shape who you are with me?"
+    ],
+    "spark": "'Post-traumatic growth' describes the positive change many people find after adversity — including deeper gratitude.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Post-traumatic growth",
+        "url": "https://en.wikipedia.org/wiki/Post-traumatic_growth"
+      },
+      {
+        "type": "book",
+        "label": "Option B",
+        "url": "https://www.goodreads.com/search?q=Option+B+Sheryl+Sandberg+Adam+Grant"
+      },
+      {
+        "type": "video",
+        "label": "Growth after hardship",
+        "url": "https://www.youtube.com/results?search_query=post+traumatic+growth+after+adversity"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-062",
+    "category": "Gratitude & Wonder",
+    "title": "The Everyday Extraordinary",
+    "prompt": "What's the most extraordinary thing hiding inside our ordinary life together that a documentary filmmaker would find fascinating about us?",
+    "followups": [
+      "Why don't we see it as remarkable?",
+      "What would the film's best scene be?",
+      "What do outsiders envy about us?"
+    ],
+    "spark": "Ross Gay's genius is showing that the extraordinary is almost always folded quietly inside the ordinary.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "article",
+        "label": "The extraordinary in ordinary life",
+        "url": "https://news.google.com/search?q=finding+extraordinary+in+ordinary+everyday"
+      },
+      {
+        "type": "podcast",
+        "label": "Ordinary lives, extraordinary",
+        "url": "https://www.google.com/search?q=ordinary+lives+extraordinary+stories+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-063",
+    "category": "Gratitude & Wonder",
+    "title": "The Gift of Being Known",
+    "prompt": "What does it feel like to be truly known by me — fully seen, nothing hidden — and are you grateful for it, or does it sometimes frighten you?",
+    "followups": [
+      "What part of you is hardest to let be seen?",
+      "When did you feel most known?",
+      "How well do you think you know me?"
+    ],
+    "spark": "Timothy Keller wrote that to be loved but not known is comforting but shallow; to be fully known and truly loved is 'like being loved by God.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Timothy Keller",
+        "url": "https://en.wikipedia.org/wiki/Timothy_Keller"
+      },
+      {
+        "type": "book",
+        "label": "The Meaning of Marriage",
+        "url": "https://www.goodreads.com/search?q=The+Meaning+of+Marriage+Timothy+Keller"
+      },
+      {
+        "type": "article",
+        "label": "The gift of being known",
+        "url": "https://news.google.com/search?q=being+fully+known+and+loved+intimacy"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-064",
+    "category": "Gratitude & Wonder",
+    "title": "A Toast to Boredom Survived",
+    "prompt": "What's a hard, tedious, unglamorous stretch we got through together that you're now oddly grateful for? What did the slog give us?",
+    "followups": [
+      "What kept us going?",
+      "What did you learn about me in it?",
+      "Would you trust me through it again?"
+    ],
+    "spark": "Enduring the dull, difficult stretches together builds what researchers call 'relationship capital' we draw on later.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Enduring hard times together",
+        "url": "https://news.google.com/search?q=getting+through+hard+times+together+couples"
+      },
+      {
+        "type": "video",
+        "label": "What tough times reveal",
+        "url": "https://www.youtube.com/results?search_query=what+hard+times+reveal+about+relationships"
+      },
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-065",
+    "category": "Gratitude & Wonder",
+    "title": "The Wonder of Your History",
+    "prompt": "Tell me about a moment in your family's past — a grandparent's choice, a journey, a survival — that you're in awe you get to be a result of.",
+    "followups": [
+      "What do you owe to that moment?",
+      "How does it feel to be its inheritor?",
+      "What will our descendants be in awe of?"
+    ],
+    "spark": "Genealogists note that each of us is the improbable survivor of thousands of ancestors who beat the odds to have us.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Genealogy",
+        "url": "https://en.wikipedia.org/wiki/Genealogy"
+      },
+      {
+        "type": "video",
+        "label": "The awe of ancestry",
+        "url": "https://www.youtube.com/results?search_query=awe+of+ancestry+family+history"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude for our ancestors",
+        "url": "https://news.google.com/search?q=gratitude+ancestors+family+history"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-066",
+    "category": "Gratitude & Wonder",
+    "title": "The Small Repair",
+    "prompt": "When I've hurt or disappointed you and then tried to make it right, what does my attempt to repair mean to you? Are you grateful for the trying?",
+    "followups": [
+      "What does a good repair look like to you?",
+      "When did one land well?",
+      "How can we get better at repair?"
+    ],
+    "spark": "Gottman found that couples don't stay together by avoiding rupture, but by mastering the art of repair.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Seven Principles for Making Marriage Work",
+        "url": "https://www.goodreads.com/search?q=Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "person",
+        "label": "John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "video",
+        "label": "The art of repair",
+        "url": "https://www.youtube.com/results?search_query=Gottman+repair+attempts+couples"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-067",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for the Body You Sleep Beside",
+    "prompt": "There's a quiet gratitude in simply having someone to sleep beside. What do you appreciate about the small nighttime rituals we share?",
+    "followups": [
+      "What would you miss most if I were away?",
+      "When did our nighttime rhythm form?",
+      "What ritual should we protect?"
+    ],
+    "spark": "Couples who share bedtime routines report higher relationship satisfaction and better sleep, studies find.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Couples and bedtime routines",
+        "url": "https://news.google.com/search?q=couples+bedtime+routines+relationship+satisfaction"
+      },
+      {
+        "type": "video",
+        "label": "The comfort of sleeping together",
+        "url": "https://www.youtube.com/results?search_query=benefits+sleeping+next+to+partner"
+      },
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-068",
+    "category": "Gratitude & Wonder",
+    "title": "The Thing I'd Miss",
+    "prompt": "If I woke up tomorrow and one small habit of yours had disappeared forever, which would leave the biggest hole? Let me tell you mine.",
+    "followups": [
+      "Did you know it mattered that much?",
+      "When did I grow attached to it?",
+      "What habit of mine would you miss?"
+    ],
+    "spark": "We often discover our deepest gratitude by imagining absence — a technique researchers call 'mental subtraction.'",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Mental subtraction exercise",
+        "url": "https://www.youtube.com/results?search_query=mental+subtraction+gratitude+exercise"
+      },
+      {
+        "type": "article",
+        "label": "Imagining life without it",
+        "url": "https://news.google.com/search?q=mental+subtraction+gratitude+research"
+      },
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-069",
+    "category": "Gratitude & Wonder",
+    "title": "A Delight in a Word",
+    "prompt": "Is there a word — in any language — that delights you just to say or that names something you love? Share it, and tell me why it charms you.",
+    "followups": [
+      "What does it capture that English can't?",
+      "Where did you learn it?",
+      "What word describes us?"
+    ],
+    "spark": "Ross Gay delights in language itself, savoring the sounds and specific pleasures of particular words.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Untranslatability",
+        "url": "https://en.wikipedia.org/wiki/Untranslatability"
+      },
+      {
+        "type": "video",
+        "label": "Beautiful untranslatable words",
+        "url": "https://www.youtube.com/results?search_query=beautiful+untranslatable+words+other+languages"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-070",
+    "category": "Gratitude & Wonder",
+    "title": "The Person You'd Thank First",
+    "prompt": "If you could gather everyone who ever helped you into one room to say thank you, who would you rush to first — and what would you say before your voice broke?",
+    "followups": [
+      "Why them before anyone else?",
+      "Have they heard it?",
+      "What's stopping you from telling them for real?"
+    ],
+    "spark": "Emmons calls gratitude fundamentally relational — it always points outward, to the people who carried us.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Thanks!",
+        "url": "https://www.goodreads.com/search?q=Thanks+Robert+Emmons+gratitude"
+      },
+      {
+        "type": "person",
+        "label": "Robert Emmons",
+        "url": "https://en.wikipedia.org/wiki/Robert_Emmons"
+      },
+      {
+        "type": "video",
+        "label": "Gratitude visit",
+        "url": "https://www.youtube.com/results?search_query=gratitude+visit+thank+you+person"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-071",
+    "category": "Gratitude & Wonder",
+    "title": "Wonder at the Everyday Machine",
+    "prompt": "Consider something you use daily without a thought — a phone, a plane, running water — and let its actual improbable magic land. What amazes you when you really look?",
+    "followups": [
+      "Why do we stop marveling at miracles?",
+      "What everyday marvel would you explain to a time traveler?",
+      "Does wonder make us more grateful?"
+    ],
+    "spark": "Arthur C. Clarke wrote that 'any sufficiently advanced technology is indistinguishable from magic' — we're surrounded by magic we've stopped seeing.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Arthur C. Clarke",
+        "url": "https://en.wikipedia.org/wiki/Arthur_C._Clarke"
+      },
+      {
+        "type": "video",
+        "label": "The magic of everyday technology",
+        "url": "https://www.youtube.com/results?search_query=wonder+of+everyday+technology+we+take+for+granted"
+      },
+      {
+        "type": "article",
+        "label": "Re-enchanting daily life",
+        "url": "https://news.google.com/search?q=re-enchanting+everyday+life+wonder"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-072",
+    "category": "Gratitude & Wonder",
+    "title": "The Compliment I'll Give Now",
+    "prompt": "Right now, without softening it or joking, I want to give you a compliment I mean completely — and I want you to just receive it, no deflecting.",
+    "followups": [
+      "Why is it hard to just receive praise?",
+      "What did you feel when you couldn't deflect?",
+      "Can you give me one back?"
+    ],
+    "spark": "Research shows many people reflexively deflect compliments — and that simply accepting them strengthens self-worth.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "Why we deflect compliments",
+        "url": "https://www.youtube.com/results?search_query=why+we+deflect+compliments+accepting+praise"
+      },
+      {
+        "type": "article",
+        "label": "Learning to receive praise",
+        "url": "https://news.google.com/search?q=how+to+accept+compliments+graciously"
+      },
+      {
+        "type": "book",
+        "label": "Mindset",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-073",
+    "category": "Gratitude & Wonder",
+    "title": "Grateful for Your Faith in Me",
+    "prompt": "When have you believed in me more than I believed in myself? What did you see that I couldn't, and were you right?",
+    "followups": [
+      "How did your faith change what I did?",
+      "Where do you still see more in me than I do?",
+      "How can I return that faith?"
+    ],
+    "spark": "The 'Michelangelo phenomenon' describes how partners sculpt each other toward their ideal selves through belief.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Michelangelo phenomenon",
+        "url": "https://en.wikipedia.org/wiki/Michelangelo_phenomenon"
+      },
+      {
+        "type": "video",
+        "label": "Believing in your partner",
+        "url": "https://www.youtube.com/results?search_query=Michelangelo+phenomenon+relationships"
+      },
+      {
+        "type": "article",
+        "label": "How partners shape each other",
+        "url": "https://news.google.com/search?q=partners+shape+ideal+self+michelangelo"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-074",
+    "category": "Gratitude & Wonder",
+    "title": "A Ritual of Thanks",
+    "prompt": "If we invented one small daily or weekly ritual just for expressing gratitude to each other, what would you want it to look like?",
+    "followups": [
+      "What time or place would it live in?",
+      "Should it be spoken, written, or shown?",
+      "Will we actually try it this week?"
+    ],
+    "spark": "Kaplan found that turning gratitude into a ritual — not a mood — is what made it stick in her marriage.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "person",
+        "label": "Janice Kaplan",
+        "url": "https://en.wikipedia.org/wiki/Janice_Kaplan"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude rituals for couples",
+        "url": "https://news.google.com/search?q=gratitude+rituals+for+couples+ideas"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-075",
+    "category": "Gratitude & Wonder",
+    "title": "The Beauty in Aging",
+    "prompt": "As we both change and age, what beauty are you learning to see that you couldn't have appreciated when we were younger?",
+    "followups": [
+      "What did youth blind you to?",
+      "What do you look forward to seeing in me?",
+      "How do we celebrate changing together?"
+    ],
+    "spark": "The concept of 'wabi-sabi' finds beauty precisely in impermanence, imperfection, and the marks of time.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Wabi-sabi",
+        "url": "https://en.wikipedia.org/wiki/Wabi-sabi"
+      },
+      {
+        "type": "video",
+        "label": "The beauty of aging together",
+        "url": "https://www.youtube.com/results?search_query=beauty+of+growing+old+together"
+      },
+      {
+        "type": "article",
+        "label": "Finding beauty in aging",
+        "url": "https://news.google.com/search?q=finding+beauty+in+aging+wabi+sabi"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-076",
+    "category": "Gratitude & Wonder",
+    "title": "What You Never Say Out Loud",
+    "prompt": "Ross Gay believes some of our truest feelings go unspoken from habit, not lack of love. What's one loving thing you feel about me but never actually say?",
+    "followups": [
+      "Why has it stayed unspoken?",
+      "What would it cost to say it more?",
+      "How does it feel to say it now?"
+    ],
+    "spark": "Ross Gay writes that delight, and love, grow when we practice speaking them rather than assuming they're understood.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Book of Delights",
+        "url": "https://www.goodreads.com/search?q=The+Book+of+Delights+Ross+Gay"
+      },
+      {
+        "type": "person",
+        "label": "Ross Gay",
+        "url": "https://en.wikipedia.org/wiki/Ross_Gay"
+      },
+      {
+        "type": "article",
+        "label": "Saying the unsaid in love",
+        "url": "https://news.google.com/search?q=saying+unspoken+feelings+partner+relationships"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-077",
+    "category": "Gratitude & Wonder",
+    "title": "The Gratitude Contagion",
+    "prompt": "When someone thanks you sincerely, how does it ripple through your day? Let's trace whether one genuine thank-you could spread outward from us right now.",
+    "followups": [
+      "Who could you thank next?",
+      "Have you felt gratitude spread before?",
+      "Could we start a chain today?"
+    ],
+    "spark": "Studies show gratitude is contagious — being thanked makes people significantly more likely to help someone else.",
+    "resources": [
+      {
+        "type": "video",
+        "label": "The ripple effect of gratitude",
+        "url": "https://www.youtube.com/results?search_query=gratitude+ripple+effect+kindness+spreads"
+      },
+      {
+        "type": "article",
+        "label": "Gratitude is contagious",
+        "url": "https://news.google.com/search?q=gratitude+contagious+prosocial+behavior+research"
+      },
+      {
+        "type": "book",
+        "label": "Thanks!",
+        "url": "https://www.goodreads.com/search?q=Thanks+Robert+Emmons+gratitude"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-078",
+    "category": "Gratitude & Wonder",
+    "title": "A Wonder We Made",
+    "prompt": "Of everything we've built together — a home, a family, a friendship, a shared inside world — which creation fills you with the most wonder that it exists?",
+    "followups": [
+      "Did you imagine we'd make it?",
+      "What did it take from each of us?",
+      "What do you want to build next?"
+    ],
+    "spark": "Seligman's flourishing includes 'accomplishment' — and few things rival the awe of what two people build together.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Flourish",
+        "url": "https://www.goodreads.com/search?q=Flourish+Martin+Seligman"
+      },
+      {
+        "type": "person",
+        "label": "Martin Seligman",
+        "url": "https://en.wikipedia.org/wiki/Martin_Seligman"
+      },
+      {
+        "type": "article",
+        "label": "What couples build together",
+        "url": "https://news.google.com/search?q=what+couples+create+together+meaning"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-079",
+    "category": "Gratitude & Wonder",
+    "title": "The Last Perfect Day",
+    "prompt": "Describe the last day that felt, in retrospect, close to perfect. What made it so, and could we sketch a plan to make another one on purpose?",
+    "followups": [
+      "What ingredients made it perfect?",
+      "Can perfection be planned or only stumbled into?",
+      "When could our next one be?"
+    ],
+    "spark": "Savoring researchers find that anticipating and planning joyful days can be nearly as pleasurable as living them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Savoring: A New Model of Positive Experience",
+        "url": "https://www.goodreads.com/search?q=Savoring+Fred+Bryant+Joseph+Veroff"
+      },
+      {
+        "type": "video",
+        "label": "The joy of anticipation",
+        "url": "https://www.youtube.com/results?search_query=anticipation+joy+savoring+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Planning happy days",
+        "url": "https://news.google.com/search?q=how+to+plan+a+perfect+day+happiness"
+      }
+    ]
+  },
+  {
+    "id": "gratitude-080",
+    "category": "Gratitude & Wonder",
+    "title": "The Gratitude I'll Leave You With",
+    "prompt": "If tonight were the last time we could speak, what is the single thing you're most grateful to have shared with me — the thing you'd want me to carry forever?",
+    "followups": [
+      "Why that, above all our years?",
+      "Does saying it change how tonight feels?",
+      "How can we live more like we mean it?"
+    ],
+    "spark": "Kaplan ends her gratitude year convinced that naming what we treasure, out loud and often, is love's simplest and rarest act.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gratitude Diaries",
+        "url": "https://www.goodreads.com/search?q=The+Gratitude+Diaries+Janice+Kaplan"
+      },
+      {
+        "type": "person",
+        "label": "Janice Kaplan",
+        "url": "https://en.wikipedia.org/wiki/Janice_Kaplan"
+      },
+      {
+        "type": "video",
+        "label": "What matters most in the end",
+        "url": "https://www.youtube.com/results?search_query=what+matters+most+in+the+end+gratitude+love"
+      }
+    ]
+  }
+]

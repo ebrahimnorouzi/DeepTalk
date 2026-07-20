@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "money-001",
+    "category": "Money & Values",
+    "title": "What Enough Feels Like",
+    "prompt": "If you imagined a life where you finally had 'enough' money, what would actually change day to day — and what would stay exactly the same?",
+    "followups": [
+      "Do we already have enough for some parts of our life?",
+      "What keeps moving our definition of 'enough' further away?",
+      "Is 'enough' a number, or a feeling?"
+    ],
+    "spark": "Morgan Housel writes that the hardest financial skill is getting the goalpost to stop moving — 'enough' is realizing the opposite, that an insatiable appetite will push you to regret.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "Morgan Housel on 'enough'",
+        "url": "https://www.youtube.com/results?search_query=Morgan+Housel+psychology+of+money+enough"
+      },
+      {
+        "type": "article",
+        "label": "How much money is enough",
+        "url": "https://news.google.com/search?q=how+much+money+is+enough+research"
+      }
+    ]
+  },
+  {
+    "id": "money-002",
+    "category": "Money & Values",
+    "title": "Time or Money",
+    "prompt": "If you could permanently trade a slice of your income for a slice of your time — say 20% less pay for a four-day week — would you take it, and what would you do with the day?",
+    "followups": [
+      "What would we do with an extra day every week?",
+      "At what point does more money stop buying more happiness for us?",
+      "Have we ever regretted choosing money over time?"
+    ],
+    "spark": "Studies suggest that people who value time over money report higher happiness — yet most of us keep optimizing for the paycheck.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Time Smart — Ashley Whillans",
+        "url": "https://www.goodreads.com/search?q=Time+Smart+Ashley+Whillans"
+      },
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "video",
+        "label": "Time vs money and happiness",
+        "url": "https://www.youtube.com/results?search_query=time+versus+money+happiness+research+Whillans"
+      }
+    ]
+  },
+  {
+    "id": "money-003",
+    "category": "Money & Values",
+    "title": "The Money We Grew Up With",
+    "prompt": "How did money feel in the house you grew up in — abundant, tight, tense, unspoken — and where do you still feel that inheritance in how you handle money today?",
+    "followups": [
+      "What money 'rule' from childhood do we still obey without thinking?",
+      "Did our families talk about money openly or avoid it?",
+      "What did money mean in our house — safety, status, stress, love?"
+    ],
+    "spark": "Housel argues that everyone's financial behavior makes sense given the world they've experienced — no one is crazy, we're just each shaped by a different set of memories.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "How childhood shapes money habits",
+        "url": "https://news.google.com/search?q=childhood+money+scripts+financial+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Money and family origins",
+        "url": "https://www.google.com/search?q=money+childhood+origins+financial+therapy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-004",
+    "category": "Money & Values",
+    "title": "Rich vs. Wealthy",
+    "prompt": "Morgan Housel distinguishes being rich (a high income you can see) from being wealthy (assets you don't see). Which have we been chasing, and which do we actually want?",
+    "followups": [
+      "Do we ever spend to look richer than we are?",
+      "What would 'invisible wealth' look like for us?",
+      "Whose lifestyle do we secretly measure ourselves against?"
+    ],
+    "spark": "Housel: 'Wealth is the nice cars not purchased, the diamonds not bought. It's financial assets that haven't yet been converted into the stuff you see.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "Rich vs wealthy explained",
+        "url": "https://www.youtube.com/results?search_query=rich+versus+wealthy+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "The stealth wealthy",
+        "url": "https://news.google.com/search?q=stealth+wealth+invisible+assets"
+      }
+    ]
+  },
+  {
+    "id": "money-005",
+    "category": "Money & Values",
+    "title": "Our Biggest Money Fear",
+    "prompt": "What is the financial fear that quietly runs in the background for each of us — running out, being trapped, being dependent, being judged — and where did it come from?",
+    "followups": [
+      "When did we last feel that fear spike?",
+      "Is the fear proportional to our actual situation?",
+      "How could we comfort each other when it flares up?"
+    ],
+    "spark": "Money worries are among the top sources of stress in relationships, and the fear often outlives the actual scarcity that created it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "article",
+        "label": "Financial anxiety and its roots",
+        "url": "https://news.google.com/search?q=financial+anxiety+psychology+causes"
+      },
+      {
+        "type": "podcast",
+        "label": "Money fears and scarcity mindset",
+        "url": "https://www.google.com/search?q=money+fear+scarcity+mindset+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-006",
+    "category": "Money & Values",
+    "title": "Spender and Saver",
+    "prompt": "In most couples one person leans spender and one leans saver. Which are each of us, how does that tension show up, and what does each of us secretly admire about the other's instinct?",
+    "followups": [
+      "When has our difference actually protected us?",
+      "What do we misjudge about each other's money style?",
+      "Could we set a rule that honors both instincts?"
+    ],
+    "spark": "Opposites often attract in money style — and then spend years quietly trying to convert each other.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Spenders and savers in relationships",
+        "url": "https://news.google.com/search?q=spender+saver+couples+money+conflict"
+      },
+      {
+        "type": "video",
+        "label": "Why couples fight about money",
+        "url": "https://www.youtube.com/results?search_query=why+couples+fight+about+money+spender+saver"
+      }
+    ]
+  },
+  {
+    "id": "money-007",
+    "category": "Money & Values",
+    "title": "The Price of Freedom",
+    "prompt": "Housel calls control over your own time the highest dividend money pays. What would we each give up to buy more freedom, and what freedom are we unwilling to sell?",
+    "followups": [
+      "What does financial freedom concretely mean to each of us?",
+      "Which of our expenses actually buys freedom?",
+      "Are we trading freedom for status without noticing?"
+    ],
+    "spark": "Housel: 'The ability to do what you want, when you want, with who you want, for as long as you want, is priceless. It is the highest dividend money pays.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "video",
+        "label": "Money buys freedom not stuff",
+        "url": "https://www.youtube.com/results?search_query=money+buys+freedom+time+Morgan+Housel"
+      }
+    ]
+  },
+  {
+    "id": "money-008",
+    "category": "Money & Values",
+    "title": "Die With Zero",
+    "prompt": "Bill Perkins argues we should aim to die having spent our money on rich experiences rather than hoarding it. Does that idea thrill you or terrify you — and why?",
+    "followups": [
+      "What experience are we postponing that we can't do later?",
+      "Is there such a thing as saving too much?",
+      "What would 'memory dividends' we'd want to bank now look like?"
+    ],
+    "spark": "Perkins: 'The business of life is the acquisition of memories. In the end that's all there is.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "video",
+        "label": "Die With Zero core idea",
+        "url": "https://www.youtube.com/results?search_query=Bill+Perkins+Die+With+Zero+interview"
+      },
+      {
+        "type": "article",
+        "label": "Should you die with zero",
+        "url": "https://news.google.com/search?q=die+with+zero+Bill+Perkins+spending"
+      }
+    ]
+  },
+  {
+    "id": "money-009",
+    "category": "Money & Values",
+    "title": "Career or Calling",
+    "prompt": "Is your work a job, a career, or a calling right now — and if money were no object, would you keep doing it, tweak it, or walk away entirely?",
+    "followups": [
+      "What part of our work would we do for free?",
+      "Are we staying in a job for money, identity, or fear?",
+      "What would 'good enough' work that funds a great life look like?"
+    ],
+    "spark": "Research on 'job, career, calling' finds that people who see work as a calling report the most life satisfaction — regardless of income.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "So Good They Can't Ignore You — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=So+Good+They+Can't+Ignore+You+Cal+Newport"
+      },
+      {
+        "type": "article",
+        "label": "Job career or calling",
+        "url": "https://news.google.com/search?q=job+career+calling+work+orientation+research"
+      },
+      {
+        "type": "podcast",
+        "label": "Finding meaning in work",
+        "url": "https://www.google.com/search?q=meaning+at+work+calling+psychology+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-010",
+    "category": "Money & Values",
+    "title": "The Cost of Keeping Up",
+    "prompt": "Where in our life are we spending to keep up with other people's expectations rather than our own values — and what would we cut if no one were watching?",
+    "followups": [
+      "Whose approval are we buying with our spending?",
+      "What purchase felt great until we got it home?",
+      "What would 'spending on our own terms' look like?"
+    ],
+    "spark": "Vicki Robin urges asking of every purchase: did this bring fulfillment in proportion to the life energy I spent to earn it?",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "video",
+        "label": "Keeping up with the Joneses",
+        "url": "https://www.youtube.com/results?search_query=keeping+up+with+the+joneses+spending+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Status spending and comparison",
+        "url": "https://news.google.com/search?q=status+spending+social+comparison+research"
+      }
+    ]
+  },
+  {
+    "id": "money-011",
+    "category": "Money & Values",
+    "title": "Life Energy",
+    "prompt": "Vicki Robin reframes money as 'life energy' — hours of your one life traded away. If you priced a recent big purchase in hours of your life, would it still feel worth it?",
+    "followups": [
+      "What do we buy that's actually cheap in life-energy terms?",
+      "What's expensive in hours but we barely think about?",
+      "What's worth many hours of our life to us?"
+    ],
+    "spark": "Robin: 'Money is something we choose to trade our life energy for.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "video",
+        "label": "Money is life energy",
+        "url": "https://www.youtube.com/results?search_query=your+money+or+your+life+life+energy+Vicki+Robin"
+      },
+      {
+        "type": "podcast",
+        "label": "Your Money or Your Life explained",
+        "url": "https://www.google.com/search?q=your+money+or+your+life+financial+independence+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-012",
+    "category": "Money & Values",
+    "title": "Generous by Default",
+    "prompt": "When money comes in, what's our instinct toward giving — tithe, tip big, help family, give quietly, or hold tight first? Where do our generosity styles match and clash?",
+    "followups": [
+      "When has giving felt best to us?",
+      "Is there giving we do out of guilt rather than joy?",
+      "Could we set a 'generosity budget' we're both proud of?"
+    ],
+    "spark": "Studies show that spending money on others reliably boosts happiness more than spending it on yourself — 'prosocial spending' pays an emotional dividend.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Happy Money — Elizabeth Dunn and Michael Norton",
+        "url": "https://www.goodreads.com/search?q=Happy+Money+Elizabeth+Dunn+and+Michael+Norton"
+      },
+      {
+        "type": "article",
+        "label": "Giving makes you happier",
+        "url": "https://news.google.com/search?q=prosocial+spending+happiness+Dunn+Norton"
+      },
+      {
+        "type": "video",
+        "label": "The science of generosity",
+        "url": "https://www.youtube.com/results?search_query=science+of+generosity+giving+happiness"
+      }
+    ]
+  },
+  {
+    "id": "money-013",
+    "category": "Money & Values",
+    "title": "What Money Can't Buy",
+    "prompt": "Philosopher Michael Sandel argues some things shouldn't be for sale. What in our life do we refuse to put a price on — and has money ever crept in where it shouldn't?",
+    "followups": [
+      "Has paying for something ever cheapened it for us?",
+      "What would we never do for money?",
+      "Where should money simply stay out?"
+    ],
+    "spark": "Sandel: 'The good things in life get corrupted or degraded if turned into commodities.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "What Money Can't Buy — Michael Sandel",
+        "url": "https://www.goodreads.com/search?q=What+Money+Can't+Buy+Michael+Sandel"
+      },
+      {
+        "type": "person",
+        "label": "Michael J. Sandel",
+        "url": "https://en.wikipedia.org/wiki/Michael_J._Sandel"
+      },
+      {
+        "type": "video",
+        "label": "What money can't buy",
+        "url": "https://www.youtube.com/results?search_query=Michael+Sandel+what+money+cant+buy+moral+limits"
+      }
+    ]
+  },
+  {
+    "id": "money-014",
+    "category": "Money & Values",
+    "title": "The Inheritance Question",
+    "prompt": "Whether it's a lot or a little, how do we each feel about inheritance — leaving it, receiving it, or the strings that come attached? What do we want to pass on beyond money?",
+    "followups": [
+      "What non-financial inheritance shaped us most?",
+      "Should we spend it, give it, or leave it?",
+      "What conversations about family money are we avoiding?"
+    ],
+    "spark": "Bill Perkins argues you should give to your kids while you're alive and they're young enough to use it — not as a lump sum after you're gone.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "Rethinking inheritance",
+        "url": "https://news.google.com/search?q=inheritance+giving+while+alive+strategy"
+      },
+      {
+        "type": "podcast",
+        "label": "Money, family and legacy",
+        "url": "https://www.google.com/search?q=inheritance+family+legacy+money+conversation+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-015",
+    "category": "Money & Values",
+    "title": "Luck and Risk",
+    "prompt": "Housel says every outcome is guided by forces other than individual effort — luck and risk are siblings. Where has luck shaped our finances more than we admit?",
+    "followups": [
+      "What good financial break did we not fully earn?",
+      "How do we stay humble in wins and kind in losses?",
+      "How do we judge others' money situations knowing luck's role?"
+    ],
+    "spark": "Housel: 'Luck and risk are siblings. They are both the reality that every outcome in life is guided by forces other than individual effort.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "Luck and risk in wealth",
+        "url": "https://www.youtube.com/results?search_query=Morgan+Housel+luck+risk+wealth"
+      },
+      {
+        "type": "article",
+        "label": "The role of luck in success",
+        "url": "https://news.google.com/search?q=role+of+luck+financial+success+research"
+      }
+    ]
+  },
+  {
+    "id": "money-016",
+    "category": "Money & Values",
+    "title": "The Tail That Wags",
+    "prompt": "Housel notes that a handful of moments drive most of life's financial outcomes. Looking back, which few decisions or events shaped our money the most — and did we know it at the time?",
+    "followups": [
+      "What small choice turned out to matter enormously?",
+      "Are we in a pivotal moment right now without realizing it?",
+      "How do we make room for a few big things to go right?"
+    ],
+    "spark": "In investing and in life, a small number of events account for the majority of outcomes — the 'tails' drive everything.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Why a few decisions matter most",
+        "url": "https://news.google.com/search?q=tail+events+long+tail+success+outcomes"
+      },
+      {
+        "type": "video",
+        "label": "The power of tail events",
+        "url": "https://www.youtube.com/results?search_query=tail+events+investing+Morgan+Housel"
+      }
+    ]
+  },
+  {
+    "id": "money-017",
+    "category": "Money & Values",
+    "title": "Money as Power",
+    "prompt": "In any partnership, whoever earns or controls more can hold quiet power. How does earning difference show up between us — in decisions, guilt, entitlement, or unspoken score-keeping?",
+    "followups": [
+      "Does the higher earner get a bigger vote — should they?",
+      "Has money ever been used, even subtly, as leverage between us?",
+      "What would truly equal financial partnership feel like?"
+    ],
+    "spark": "Surveys find that income disparity is one of the strongest predictors of power imbalance in relationships — even among couples who share values.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Money and power in relationships",
+        "url": "https://news.google.com/search?q=income+disparity+power+dynamics+couples"
+      },
+      {
+        "type": "book",
+        "label": "Financial Feminist — Tori Dunlap",
+        "url": "https://www.goodreads.com/search?q=Financial+Feminist+Tori+Dunlap"
+      },
+      {
+        "type": "podcast",
+        "label": "Money power and partnership",
+        "url": "https://www.google.com/search?q=money+power+dynamics+relationships+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-018",
+    "category": "Money & Values",
+    "title": "Yours, Mine, Ours",
+    "prompt": "How do we actually want to structure our money — fully merged, fully separate, or a blend — and what does each option say about how we see trust, autonomy, and fairness?",
+    "followups": [
+      "What does keeping some money separate protect for us?",
+      "What does merging money symbolize to each of us?",
+      "Would our current setup feel fair if roles were reversed?"
+    ],
+    "spark": "Research suggests couples who pool at least some money report higher relationship satisfaction — but only when both feel the arrangement is fair.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Should couples merge finances",
+        "url": "https://news.google.com/search?q=couples+merge+separate+finances+research"
+      },
+      {
+        "type": "video",
+        "label": "Joint vs separate accounts",
+        "url": "https://www.youtube.com/results?search_query=joint+versus+separate+bank+accounts+couples"
+      },
+      {
+        "type": "book",
+        "label": "First Comes Love, Then Comes Money — Bethany and Scott Palmer",
+        "url": "https://www.goodreads.com/search?q=First+Comes+Love,+Then+Comes+Money+Bethany+and+Scott+Palmer"
+      }
+    ]
+  },
+  {
+    "id": "money-019",
+    "category": "Money & Values",
+    "title": "The Number",
+    "prompt": "If you had to name the net worth or income at which you'd feel genuinely secure, what's the number — and be honest, is it a real threshold or one that keeps rising as you approach?",
+    "followups": [
+      "Has our 'security number' changed over the years?",
+      "What would we do the day after we hit it?",
+      "Is security a number or a habit?"
+    ],
+    "spark": "Studies once pegged a happiness 'plateau' around a certain income, but newer research suggests for many people well-being keeps rising with income — the goalpost really does move.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Does more money buy happiness",
+        "url": "https://news.google.com/search?q=income+happiness+plateau+Killingsworth+research"
+      },
+      {
+        "type": "video",
+        "label": "How much money to be happy",
+        "url": "https://www.youtube.com/results?search_query=how+much+money+makes+you+happy+research"
+      }
+    ]
+  },
+  {
+    "id": "money-020",
+    "category": "Money & Values",
+    "title": "Class and Belonging",
+    "prompt": "Whatever class you were raised in, moving into a different one — up or down — can feel like changing costumes. Have we ever felt out of place around money, and where?",
+    "followups": [
+      "When did we first realize our family had more or less than others?",
+      "Do we code-switch around money?",
+      "What class habits are hard to shake?"
+    ],
+    "spark": "Sociologists describe 'class straddlers' — people who move between classes and never feel fully at home in either.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Limbo: Blue-Collar Roots, White-Collar Dreams — Alfred Lubrano",
+        "url": "https://www.goodreads.com/search?q=Limbo:+Blue-Collar+Roots,+White-Collar+Dreams+Alfred+Lubrano"
+      },
+      {
+        "type": "article",
+        "label": "Class and belonging",
+        "url": "https://news.google.com/search?q=social+class+mobility+belonging+identity"
+      },
+      {
+        "type": "podcast",
+        "label": "Class, money and identity",
+        "url": "https://www.google.com/search?q=social+class+money+identity+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-021",
+    "category": "Money & Values",
+    "title": "The Latte and the Yacht",
+    "prompt": "We often obsess over small daily expenses while ignoring the huge ones. Where do we sweat the pennies and wave through the pounds — and what would flipping that attention change?",
+    "followups": [
+      "What tiny expense do we over-police?",
+      "What big expense have we never really questioned?",
+      "Where would our energy be better spent?"
+    ],
+    "spark": "Personal finance experts note that agonizing over a daily coffee while overpaying on housing, cars, or fees is optimizing the wrong end of the budget.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "I Will Teach You to Be Rich — Ramit Sethi",
+        "url": "https://www.goodreads.com/search?q=I+Will+Teach+You+to+Be+Rich+Ramit+Sethi"
+      },
+      {
+        "type": "video",
+        "label": "Big wins vs small cuts",
+        "url": "https://www.youtube.com/results?search_query=big+wins+personal+finance+Ramit+Sethi+latte"
+      },
+      {
+        "type": "article",
+        "label": "Latte factor myth",
+        "url": "https://news.google.com/search?q=latte+factor+myth+big+expenses"
+      }
+    ]
+  },
+  {
+    "id": "money-022",
+    "category": "Money & Values",
+    "title": "Frugal or Cheap",
+    "prompt": "There's a line between frugal (spending less on what you don't value) and cheap (spending less, period, even where it costs relationships or joy). Have either of us crossed it?",
+    "followups": [
+      "Where has saving money cost us something bigger?",
+      "What are we happy to splurge on without guilt?",
+      "What's a 'false economy' we keep falling for?"
+    ],
+    "spark": "Ramit Sethi urges spending extravagantly on the things you love and cutting mercilessly on the things you don't — instead of dieting on everything.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "I Will Teach You to Be Rich — Ramit Sethi",
+        "url": "https://www.goodreads.com/search?q=I+Will+Teach+You+to+Be+Rich+Ramit+Sethi"
+      },
+      {
+        "type": "article",
+        "label": "Frugal versus cheap",
+        "url": "https://news.google.com/search?q=frugal+versus+cheap+difference+spending"
+      },
+      {
+        "type": "video",
+        "label": "Money dials spend on what you love",
+        "url": "https://www.youtube.com/results?search_query=Ramit+Sethi+money+dials+spending"
+      }
+    ]
+  },
+  {
+    "id": "money-023",
+    "category": "Money & Values",
+    "title": "Ambition's Shadow",
+    "prompt": "Ambition can build a life or eat one. Where is each of us on the ambition dial right now, and is our drive serving the life we want — or has it started running the show?",
+    "followups": [
+      "What is our ambition really in service of?",
+      "What has ambition cost us so far?",
+      "Would we recognize 'enough ambition' if we reached it?"
+    ],
+    "spark": "Housel warns that the hardest financial skill is getting the goalpost to stop moving — ambition without a stopping point guarantees dissatisfaction.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "The cost of ambition",
+        "url": "https://news.google.com/search?q=ambition+cost+burnout+meaning"
+      },
+      {
+        "type": "podcast",
+        "label": "Ambition and enough",
+        "url": "https://www.google.com/search?q=ambition+enough+success+meaning+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-024",
+    "category": "Money & Values",
+    "title": "The Freedom Fund",
+    "prompt": "Housel calls savings without a specific goal a hedge against life's inevitable surprises — pure optionality. If we built a 'freedom fund' with no assigned purpose, what would it protect?",
+    "followups": [
+      "What surprise are we least prepared for right now?",
+      "How much cushion helps us sleep at night?",
+      "What options would savings open for us?"
+    ],
+    "spark": "Housel: 'Savings without a spending goal gives you options and flexibility, the ability to wait and the opportunity to pounce. It gives you time to think.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Why an emergency fund matters",
+        "url": "https://news.google.com/search?q=emergency+fund+optionality+savings"
+      },
+      {
+        "type": "video",
+        "label": "The value of savings and optionality",
+        "url": "https://www.youtube.com/results?search_query=savings+optionality+Morgan+Housel"
+      }
+    ]
+  },
+  {
+    "id": "money-025",
+    "category": "Money & Values",
+    "title": "Money Stories We Tell",
+    "prompt": "We each carry a one-line 'money story' — 'money is freedom,' 'money is dirty,' 'there's never enough,' 'money is love.' What's yours, and is it still true?",
+    "followups": [
+      "Where did our money story come from?",
+      "How has our money story helped or hurt us?",
+      "What new money story would we want to write together?"
+    ],
+    "spark": "Financial therapists call these 'money scripts' — often formed before age seven and running silently for the rest of our lives.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Money scripts and beliefs",
+        "url": "https://news.google.com/search?q=money+scripts+Klontz+financial+beliefs"
+      },
+      {
+        "type": "book",
+        "label": "Mind Over Money — Brad and Ted Klontz",
+        "url": "https://www.goodreads.com/search?q=Mind+Over+Money+Brad+and+Ted+Klontz"
+      },
+      {
+        "type": "podcast",
+        "label": "Rewriting your money story",
+        "url": "https://www.google.com/search?q=money+story+financial+therapy+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-026",
+    "category": "Money & Values",
+    "title": "Splurge Without Guilt",
+    "prompt": "Name the last thing you spent 'too much' on and loved every minute of. Why is it so hard to enjoy money we've earned — and how could we give each other permission to?",
+    "followups": [
+      "What would we buy if guilt weren't part of the equation?",
+      "Whose voice makes us feel guilty when we spend?",
+      "What's a splurge that's genuinely worth it for us?"
+    ],
+    "spark": "Bill Perkins argues that dying with money unspent is dying with unlived experiences — under-spending has a cost too.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "video",
+        "label": "Permission to spend on joy",
+        "url": "https://www.youtube.com/results?search_query=guilt+free+spending+psychology"
+      },
+      {
+        "type": "article",
+        "label": "Money guilt and enjoyment",
+        "url": "https://news.google.com/search?q=money+guilt+spending+enjoyment"
+      }
+    ]
+  },
+  {
+    "id": "money-027",
+    "category": "Money & Values",
+    "title": "The Bag Lady Fear",
+    "prompt": "Many people — especially women — carry a secret fear of ending up destitute regardless of how much they have. Does either of us carry a version of this, and how loud is it?",
+    "followups": [
+      "What would actually have to happen for our worst fear to come true?",
+      "Does the fear match reality?",
+      "How can we reassure each other without dismissing it?"
+    ],
+    "spark": "The 'bag lady syndrome' is a documented fear of financial ruin that persists even among high-earning, financially secure people.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Bag lady syndrome financial fear",
+        "url": "https://news.google.com/search?q=bag+lady+syndrome+women+financial+anxiety"
+      },
+      {
+        "type": "book",
+        "label": "Financial Feminist — Tori Dunlap",
+        "url": "https://www.goodreads.com/search?q=Financial+Feminist+Tori+Dunlap"
+      },
+      {
+        "type": "podcast",
+        "label": "Women and financial fear",
+        "url": "https://www.google.com/search?q=women+financial+anxiety+fear+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-028",
+    "category": "Money & Values",
+    "title": "Experiences Over Things",
+    "prompt": "Research says experiences make us happier than possessions, partly because we become the stories we live. What experience should we prioritize this year over any object?",
+    "followups": [
+      "What past experience still pays us 'memory dividends'?",
+      "What thing did we buy that we barely remember?",
+      "What experience are we saving 'for someday' too long?"
+    ],
+    "spark": "Perkins calls the joy you get from recalling great experiences the 'memory dividend' — an experience keeps paying out long after it ends.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "book",
+        "label": "Happy Money — Elizabeth Dunn and Michael Norton",
+        "url": "https://www.goodreads.com/search?q=Happy+Money+Elizabeth+Dunn+and+Michael+Norton"
+      },
+      {
+        "type": "article",
+        "label": "Experiences versus possessions happiness",
+        "url": "https://news.google.com/search?q=experiences+versus+material+purchases+happiness+research"
+      }
+    ]
+  },
+  {
+    "id": "money-029",
+    "category": "Money & Values",
+    "title": "The Debt Conversation",
+    "prompt": "Debt can feel like a weight or a tool. What's our honest relationship with debt — do we hide it, fear it, use it strategically — and are we fully transparent with each other about it?",
+    "followups": [
+      "Is there any debt we haven't fully talked about?",
+      "Which debt feels 'good' and which feels 'bad'?",
+      "What would being debt-free change for us emotionally?"
+    ],
+    "spark": "Financial 'infidelity' — hiding debt or spending from a partner — is reported by a significant share of couples and erodes trust deeply.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Financial infidelity in couples",
+        "url": "https://news.google.com/search?q=financial+infidelity+hidden+debt+couples"
+      },
+      {
+        "type": "video",
+        "label": "Talking about debt as a couple",
+        "url": "https://www.youtube.com/results?search_query=talking+about+debt+couples+finances"
+      },
+      {
+        "type": "podcast",
+        "label": "Debt and honesty in relationships",
+        "url": "https://www.google.com/search?q=debt+honesty+relationships+money+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-030",
+    "category": "Money & Values",
+    "title": "If We Won the Lottery",
+    "prompt": "Play it out honestly: a life-changing sum lands tomorrow. What changes in week one, in year one, and in year five — and what does our answer reveal about what we actually want?",
+    "followups": [
+      "Would we tell anyone — and who?",
+      "What would we NOT change, on purpose?",
+      "Which of our current problems would money not solve?"
+    ],
+    "spark": "Studies of lottery winners find many return to their prior happiness baseline within a couple of years — the win changes less than we imagine.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "What happens to lottery winners",
+        "url": "https://news.google.com/search?q=lottery+winners+happiness+long+term+research"
+      },
+      {
+        "type": "video",
+        "label": "Money and the hedonic treadmill",
+        "url": "https://www.youtube.com/results?search_query=hedonic+treadmill+money+happiness"
+      },
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      }
+    ]
+  },
+  {
+    "id": "money-031",
+    "category": "Money & Values",
+    "title": "Room for Error",
+    "prompt": "Housel says the most important part of every plan is planning on your plan not going according to plan. Where in our finances do we have a margin of safety — and where are we dangerously optimized?",
+    "followups": [
+      "What would break us if one thing went wrong?",
+      "Where are we cutting our margins too thin?",
+      "What's our 'room for error' worth in peace of mind?"
+    ],
+    "spark": "Housel: 'The purpose of the margin of safety is to render the forecast unnecessary.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "Margin of safety in personal finance",
+        "url": "https://www.youtube.com/results?search_query=margin+of+safety+room+for+error+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Building financial resilience",
+        "url": "https://news.google.com/search?q=financial+resilience+margin+of+safety"
+      }
+    ]
+  },
+  {
+    "id": "money-032",
+    "category": "Money & Values",
+    "title": "The Job We'd Never Quit",
+    "prompt": "Imagine you never needed the money again. Would you still work — and at what? What does your answer say about what work gives you beyond a paycheck?",
+    "followups": [
+      "What does work give us besides money — structure, status, purpose, people?",
+      "What work would we invent for ourselves?",
+      "Could we build more of that into our lives now?"
+    ],
+    "spark": "Vicki Robin's whole framework aims at 'financial independence' not to stop contributing, but to work from choice rather than necessity.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "article",
+        "label": "Would you work if you didn't have to",
+        "url": "https://news.google.com/search?q=work+if+you+didnt+need+money+purpose"
+      },
+      {
+        "type": "podcast",
+        "label": "Purpose beyond the paycheck",
+        "url": "https://www.google.com/search?q=purpose+work+financial+independence+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-033",
+    "category": "Money & Values",
+    "title": "Money and Self-Worth",
+    "prompt": "It's easy to secretly tie our value to our income or net worth. Do either of us do this — and what would it feel like to unhook our worth from our wealth?",
+    "followups": [
+      "When has a money win made us feel more worthy — or a setback, less?",
+      "Whose worth do we measure by their money?",
+      "What is our worth actually built on?"
+    ],
+    "spark": "Psychologists find that 'financial self-worth' — tying identity to money — predicts anxiety and shakier well-being than net worth itself does.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Money and self-worth",
+        "url": "https://news.google.com/search?q=money+self+worth+identity+psychology"
+      },
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "video",
+        "label": "Untangling money from self-worth",
+        "url": "https://www.youtube.com/results?search_query=money+self+worth+identity+talk"
+      }
+    ]
+  },
+  {
+    "id": "money-034",
+    "category": "Money & Values",
+    "title": "The Give-While-Living Plan",
+    "prompt": "Instead of leaving everything at the end, what if we gave money and help when it matters most — to people or causes right now? Who would we help, and why wait?",
+    "followups": [
+      "Who in our life could use help now more than later?",
+      "What cause would we fund if we started this year?",
+      "What's stopping us from giving sooner?"
+    ],
+    "spark": "Perkins argues the optimal time to give to those you love is when it will do them the most good — often decades before you die.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "article",
+        "label": "Giving while living",
+        "url": "https://news.google.com/search?q=giving+while+living+philanthropy+strategy"
+      }
+    ]
+  },
+  {
+    "id": "money-035",
+    "category": "Money & Values",
+    "title": "Enough for the Kids",
+    "prompt": "Whether we have kids or might, how much is the 'right' amount to give them — enough to be secure, not so much they lose their drive? Where's the line between a gift and a crutch?",
+    "followups": [
+      "What did money teach us that we'd want a child to learn?",
+      "Can too much money harm a young person?",
+      "What would we want to give beyond money?"
+    ],
+    "spark": "Warren Buffett famously said to leave children 'enough money so that they would feel they could do anything, but not so much that they could do nothing.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Warren Buffett",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+      },
+      {
+        "type": "article",
+        "label": "How much to leave your kids",
+        "url": "https://news.google.com/search?q=how+much+money+leave+children+inheritance"
+      },
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      }
+    ]
+  },
+  {
+    "id": "money-036",
+    "category": "Money & Values",
+    "title": "The Expensive Emotion",
+    "prompt": "Sometimes we spend to soothe something — boredom, stress, sadness, celebration. What emotion most often opens our wallets, and what would meet that need better than shopping?",
+    "followups": [
+      "What mood makes us most likely to spend?",
+      "What non-money thing would soothe that mood?",
+      "Do we spend differently when we're happy vs. hurting?"
+    ],
+    "spark": "Retail therapy is real: studies show shopping can restore a sense of control after distress — a genuine but expensive coping tool.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The psychology of emotional spending",
+        "url": "https://news.google.com/search?q=emotional+spending+retail+therapy+psychology"
+      },
+      {
+        "type": "video",
+        "label": "Why we spend when we're sad",
+        "url": "https://www.youtube.com/results?search_query=emotional+spending+psychology"
+      },
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      }
+    ]
+  },
+  {
+    "id": "money-037",
+    "category": "Money & Values",
+    "title": "Security vs. Adventure",
+    "prompt": "Some people optimize their whole financial life for safety; others for adventure and options. Which way does each of us lean, and how do we keep one from suffocating the other?",
+    "followups": [
+      "When has playing it safe cost us an adventure?",
+      "When has adventure threatened our security?",
+      "What's the riskiest money move we'd both actually endorse?"
+    ],
+    "spark": "Perkins argues that excessive caution is its own risk — the risk of reaching the end with unlived experiences and unused money.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "Security versus adventure money",
+        "url": "https://news.google.com/search?q=financial+security+versus+risk+taking+life"
+      },
+      {
+        "type": "video",
+        "label": "The risk of playing it too safe",
+        "url": "https://www.youtube.com/results?search_query=risk+of+playing+it+too+safe+money"
+      }
+    ]
+  },
+  {
+    "id": "money-038",
+    "category": "Money & Values",
+    "title": "The Retirement We Actually Want",
+    "prompt": "Strip away the cliché of retirement. What do we actually want the back third of our lives to look like — and does our current saving-and-spending pattern point us there?",
+    "followups": [
+      "Are we saving for a retirement we'd even enjoy?",
+      "What if we took some of 'later' and lived it now?",
+      "What does a great Tuesday at 70 look like for us?"
+    ],
+    "spark": "Perkins challenges the 'save everything for retirement' model, noting health and energy decline — some experiences are simply unavailable later.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "Rethinking retirement spending",
+        "url": "https://news.google.com/search?q=rethinking+retirement+die+with+zero+spending"
+      },
+      {
+        "type": "podcast",
+        "label": "Designing a life not just a retirement",
+        "url": "https://www.google.com/search?q=designing+retirement+life+meaning+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-039",
+    "category": "Money & Values",
+    "title": "Bragging Rights",
+    "prompt": "Housel notes people rarely admire your possessions as much as you hope — they use your stuff to imagine themselves admired. Where do we buy things hoping to be respected, and does it work?",
+    "followups": [
+      "What did we buy partly to be seen a certain way?",
+      "Whose respect were we hoping to win?",
+      "What actually earns us the respect we want?"
+    ],
+    "spark": "Housel calls it the 'man in the car paradox': no one is as impressed by your possessions as you are — they want the car for themselves, not to admire you.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "The man in the car paradox",
+        "url": "https://www.youtube.com/results?search_query=man+in+the+car+paradox+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Why status symbols don't work",
+        "url": "https://news.google.com/search?q=status+symbols+respect+psychology"
+      }
+    ]
+  },
+  {
+    "id": "money-040",
+    "category": "Money & Values",
+    "title": "The Fulfillment Curve",
+    "prompt": "Vicki Robin describes a curve where more spending brings more fulfillment — up to a peak, after which more stuff brings less joy and more burden. Where are we on that curve right now?",
+    "followups": [
+      "What do we own that's past the peak — more burden than joy?",
+      "Where would a little more spending genuinely add fulfillment?",
+      "What's our personal 'enough point'?"
+    ],
+    "spark": "Robin's 'fulfillment curve' peaks at 'enough' — beyond it, added possessions become clutter that costs money, time, and attention to maintain.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "video",
+        "label": "The fulfillment curve explained",
+        "url": "https://www.youtube.com/results?search_query=fulfillment+curve+your+money+or+your+life"
+      },
+      {
+        "type": "article",
+        "label": "Enough and the fulfillment curve",
+        "url": "https://news.google.com/search?q=fulfillment+curve+enough+minimalism"
+      }
+    ]
+  },
+  {
+    "id": "money-041",
+    "category": "Money & Values",
+    "title": "Money and Time Left",
+    "prompt": "Perkins uses 'time buckets' — mapping experiences to the decades you can still do them. If we sketched our own time buckets, what belongs in the next ten years that can't wait?",
+    "followups": [
+      "What can we only do while we're this healthy?",
+      "What are we assuming we'll 'get to later'?",
+      "What belongs in our 40s/50s/60s bucket?"
+    ],
+    "spark": "Perkins: 'Your ability to enjoy experiences depends on both your money and your health — and health, unlike money, you can never buy back.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "video",
+        "label": "Time buckets Bill Perkins",
+        "url": "https://www.youtube.com/results?search_query=time+buckets+Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "Mapping experiences to your life",
+        "url": "https://news.google.com/search?q=time+buckets+life+planning+experiences"
+      }
+    ]
+  },
+  {
+    "id": "money-042",
+    "category": "Money & Values",
+    "title": "What Wealth Is For",
+    "prompt": "Beyond bills and safety, what is money actually FOR in our life together — freedom, generosity, beauty, security, adventure, legacy? Rank them honestly and see if we agree.",
+    "followups": [
+      "Which purpose do our actual spending habits serve?",
+      "Where does our spending contradict our stated values?",
+      "What would a budget built on our top value look like?"
+    ],
+    "spark": "Lynne Twist writes that money is like water — it can nourish and grow things, or, dammed and hoarded, become stagnant and toxic.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "person",
+        "label": "Lynne Twist",
+        "url": "https://en.wikipedia.org/wiki/Lynne_Twist"
+      },
+      {
+        "type": "video",
+        "label": "What is money really for",
+        "url": "https://www.youtube.com/results?search_query=what+is+money+for+values+Lynne+Twist"
+      }
+    ]
+  },
+  {
+    "id": "money-043",
+    "category": "Money & Values",
+    "title": "The Frugal Flex",
+    "prompt": "Some people quietly take pride in NOT spending — the DIY fix, the deal found, the thing not bought. Where does frugality give us genuine pride, and where has it become a cage?",
+    "followups": [
+      "What frugal win are we secretly proud of?",
+      "Where has thrift stopped us from living?",
+      "Is our frugality about values or fear?"
+    ],
+    "spark": "Housel notes that many wealthy people stay wealthy through frugality and paranoia — but the same instinct, unchecked, can starve a good life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "When frugality goes too far",
+        "url": "https://news.google.com/search?q=extreme+frugality+downside+psychology"
+      }
+    ]
+  },
+  {
+    "id": "money-044",
+    "category": "Money & Values",
+    "title": "Talking Numbers",
+    "prompt": "How comfortable are we saying actual numbers out loud — salaries, savings, debts, what we paid? Where does secrecy still live between us, and what would full transparency feel like?",
+    "followups": [
+      "What number have we never said out loud to each other?",
+      "Why is money talk taboo even between partners?",
+      "What would radical financial honesty change?"
+    ],
+    "spark": "Money remains one of the last social taboos — many people would sooner discuss their sex life than their salary.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Why money is taboo",
+        "url": "https://news.google.com/search?q=money+taboo+talking+about+salary"
+      },
+      {
+        "type": "video",
+        "label": "How to talk about money as a couple",
+        "url": "https://www.youtube.com/results?search_query=how+to+talk+about+money+couples"
+      },
+      {
+        "type": "podcast",
+        "label": "Financial transparency in couples",
+        "url": "https://www.google.com/search?q=financial+transparency+couples+money+talk+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-045",
+    "category": "Money & Values",
+    "title": "The First Dollar",
+    "prompt": "Take turns telling the story of the first money you ever earned — how it felt, what you did with it, what it taught you. What thread from that moment runs through today?",
+    "followups": [
+      "What did earning that first money feel like?",
+      "What did we do with it, and why?",
+      "What did it teach us that still holds?"
+    ],
+    "spark": "Our earliest experiences of earning often set a lifelong emotional template for how we relate to work and reward.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "article",
+        "label": "First job money lessons",
+        "url": "https://news.google.com/search?q=first+job+earning+money+lessons+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Money memories and habits",
+        "url": "https://www.google.com/search?q=early+money+memories+habits+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-046",
+    "category": "Money & Values",
+    "title": "Generosity vs. Enabling",
+    "prompt": "Helping people we love with money is generous — until it isn't. How do we tell the difference between real help and enabling, and where have we struggled with that line?",
+    "followups": [
+      "Who do we help, and is it helping or holding them back?",
+      "What help have we regretted — or been grateful we gave?",
+      "How do we say no to family without guilt?"
+    ],
+    "spark": "Financial advisors warn that repeated bailouts can trap the receiver — sometimes the most generous act is a boundary.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Generosity versus enabling money",
+        "url": "https://news.google.com/search?q=helping+family+money+enabling+boundaries"
+      },
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "podcast",
+        "label": "Lending money to family and friends",
+        "url": "https://www.google.com/search?q=lending+money+family+friends+boundaries+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-047",
+    "category": "Money & Values",
+    "title": "The Compounding Life",
+    "prompt": "Housel says the real magic of money is compounding — small, consistent moves over long time. Beyond investing, where else in our life are we (or aren't we) letting good things compound?",
+    "followups": [
+      "What tiny habit, compounded 20 years, would change our life?",
+      "Where are we too impatient for compounding to work?",
+      "What have we let compound quietly already?"
+    ],
+    "spark": "Housel notes Warren Buffett's fortune isn't just from returns — it's that he's been investing since he was ten; time, not just skill, did the heavy lifting.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "person",
+        "label": "Warren Buffett",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+      },
+      {
+        "type": "video",
+        "label": "The magic of compounding",
+        "url": "https://www.youtube.com/results?search_query=compounding+Morgan+Housel+psychology+of+money"
+      }
+    ]
+  },
+  {
+    "id": "money-048",
+    "category": "Money & Values",
+    "title": "Money and Our Kids' Eyes",
+    "prompt": "Children absorb our money behavior more than our money lectures. If a young version of us watched how we handle money today, what would they learn — and is it what we'd want to teach?",
+    "followups": [
+      "What money behavior are we modeling without meaning to?",
+      "What did we absorb from watching our own parents?",
+      "What one money lesson would we most want to pass on?"
+    ],
+    "spark": "Research shows kids form core financial attitudes by watching parents' everyday behavior far more than from any explicit 'money talk.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Teaching kids about money by example",
+        "url": "https://news.google.com/search?q=children+learn+money+habits+from+parents"
+      },
+      {
+        "type": "video",
+        "label": "Raising money-smart kids",
+        "url": "https://www.youtube.com/results?search_query=raising+money+smart+kids+financial+habits"
+      }
+    ]
+  },
+  {
+    "id": "money-049",
+    "category": "Money & Values",
+    "title": "The Sabbatical Fantasy",
+    "prompt": "If we could take six months fully off — no work, savings covering it — what would we do, and what does the fantasy reveal about what's missing or craved in our normal life?",
+    "followups": [
+      "What would we do with month one vs. month six?",
+      "What does the fantasy say we're hungry for?",
+      "Could we borrow a piece of it without the full break?"
+    ],
+    "spark": "A growing movement treats 'mini-retirements' — sabbaticals sprinkled through life — as better than saving all your freedom for the very end.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 4-Hour Workweek — Tim Ferriss",
+        "url": "https://www.goodreads.com/search?q=The+4-Hour+Workweek+Tim+Ferriss"
+      },
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "The case for mini-retirements",
+        "url": "https://news.google.com/search?q=mini+retirements+sabbatical+Tim+Ferriss"
+      }
+    ]
+  },
+  {
+    "id": "money-050",
+    "category": "Money & Values",
+    "title": "Wealth Without Envy",
+    "prompt": "When someone we know suddenly does better financially, what comes up — happiness, envy, comparison, competitiveness? How do we handle other people's money without it poisoning ours?",
+    "followups": [
+      "Whose success is hardest for us to celebrate?",
+      "Where does comparison steal our own joy?",
+      "How do we root for others genuinely?"
+    ],
+    "spark": "Housel warns that modern comparison is a losing game — there's always someone with more, so the ceiling of 'enough' is set internally or never.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Money envy and social comparison",
+        "url": "https://news.google.com/search?q=money+envy+social+comparison+happiness"
+      },
+      {
+        "type": "video",
+        "label": "Escaping the comparison trap",
+        "url": "https://www.youtube.com/results?search_query=comparison+trap+money+envy+psychology"
+      }
+    ]
+  },
+  {
+    "id": "money-051",
+    "category": "Money & Values",
+    "title": "Buy Back Your Time",
+    "prompt": "Research shows spending money to save time — outsourcing chores you hate — boosts happiness, yet many people resist it. Where could we 'buy back time,' and what stops us?",
+    "followups": [
+      "What chore would we happily pay to never do again?",
+      "Why do we resist paying for time?",
+      "What would we do with the hours we bought back?"
+    ],
+    "spark": "A study found that spending on time-saving services increased life satisfaction — yet even wealthy people rarely do it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Happy Money — Elizabeth Dunn and Michael Norton",
+        "url": "https://www.goodreads.com/search?q=Happy+Money+Elizabeth+Dunn+and+Michael+Norton"
+      },
+      {
+        "type": "article",
+        "label": "Buying time increases happiness",
+        "url": "https://news.google.com/search?q=buying+time+saving+services+happiness+Whillans"
+      },
+      {
+        "type": "video",
+        "label": "Spend money to save time",
+        "url": "https://www.youtube.com/results?search_query=buy+time+happiness+research"
+      }
+    ]
+  },
+  {
+    "id": "money-052",
+    "category": "Money & Values",
+    "title": "The Values Audit",
+    "prompt": "Pull up last month's spending in your mind. If a stranger judged our values purely from where our money went, what would they conclude — and would they be right?",
+    "followups": [
+      "What does our spending say we value most?",
+      "Where does money leak toward things we don't value?",
+      "What would a spend that matched our values look like?"
+    ],
+    "spark": "Vicki Robin suggests your monthly spending is a more honest values statement than anything you'd say out loud.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "article",
+        "label": "Your budget reveals your values",
+        "url": "https://news.google.com/search?q=budget+reflects+values+spending+audit"
+      },
+      {
+        "type": "video",
+        "label": "Spending as a values statement",
+        "url": "https://www.youtube.com/results?search_query=spending+values+audit+your+money+or+your+life"
+      }
+    ]
+  },
+  {
+    "id": "money-053",
+    "category": "Money & Values",
+    "title": "Fear of Dependence",
+    "prompt": "For some, the deepest money fear isn't poverty — it's having to depend on someone else. Does that fear live in either of us, and how does it shape the independence we protect?",
+    "followups": [
+      "What would it feel like to have to rely on the other financially?",
+      "Where does needing help feel like weakness?",
+      "Can dependence and dignity coexist for us?"
+    ],
+    "spark": "Psychologists note that fear of financial dependence often traces back to early experiences of instability or witnessed powerlessness.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Fear of financial dependence",
+        "url": "https://news.google.com/search?q=fear+financial+dependence+autonomy+psychology"
+      },
+      {
+        "type": "book",
+        "label": "Financial Feminist — Tori Dunlap",
+        "url": "https://www.goodreads.com/search?q=Financial+Feminist+Tori+Dunlap"
+      },
+      {
+        "type": "podcast",
+        "label": "Money, autonomy and dependence",
+        "url": "https://www.google.com/search?q=financial+independence+dependence+relationships+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-054",
+    "category": "Money & Values",
+    "title": "The Windfall Test",
+    "prompt": "Imagine an unexpected, modest windfall — say a bonus that's real but not life-changing. Do we default to save, spend, give, or invest it? Our reflex says a lot about our money character.",
+    "followups": [
+      "What's our automatic first thought with 'extra' money?",
+      "Do our reflexes match or clash?",
+      "What would a windfall split we're both proud of look like?"
+    ],
+    "spark": "Behavioral economists find people treat 'found' money very differently from earned money — 'mental accounting' quietly rules our choices.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Misbehaving — Richard Thaler",
+        "url": "https://www.goodreads.com/search?q=Misbehaving+Richard+Thaler"
+      },
+      {
+        "type": "article",
+        "label": "Mental accounting and windfalls",
+        "url": "https://news.google.com/search?q=mental+accounting+windfall+money+behavior"
+      },
+      {
+        "type": "video",
+        "label": "Why we spend windfalls differently",
+        "url": "https://www.youtube.com/results?search_query=mental+accounting+windfall+Thaler"
+      }
+    ]
+  },
+  {
+    "id": "money-055",
+    "category": "Money & Values",
+    "title": "The Simple Life",
+    "prompt": "Some of the happiest lives are also the most stripped-down. What would a deliberately simpler, cheaper life buy us in freedom or peace — and what are we not willing to give up?",
+    "followups": [
+      "What would we happily downsize for more freedom?",
+      "What comfort is non-negotiable for us?",
+      "Is our 'more' actually making us happier?"
+    ],
+    "spark": "The FIRE movement (Financial Independence, Retire Early) rests on a radical idea: cut spending enough and you buy years of freedom back.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "wikipedia",
+        "label": "FIRE movement",
+        "url": "https://en.wikipedia.org/wiki/FIRE_movement"
+      },
+      {
+        "type": "video",
+        "label": "The simple path to freedom",
+        "url": "https://www.youtube.com/results?search_query=financial+independence+simple+living+FIRE"
+      }
+    ]
+  },
+  {
+    "id": "money-056",
+    "category": "Money & Values",
+    "title": "Money and Trust",
+    "prompt": "Trust and money are deeply entangled. Where do we trust each other completely with money — and is there any corner where trust is still being earned or quietly withheld?",
+    "followups": [
+      "Where do we fully trust each other financially?",
+      "Is there a money area we still keep guarded?",
+      "What would rebuild trust if it were ever broken?"
+    ],
+    "spark": "Financial infidelity — even small hidden purchases — damages relationship trust as much as some emotional betrayals, studies find.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Money and trust in relationships",
+        "url": "https://news.google.com/search?q=financial+trust+couples+infidelity"
+      },
+      {
+        "type": "video",
+        "label": "Rebuilding financial trust",
+        "url": "https://www.youtube.com/results?search_query=rebuilding+financial+trust+couples"
+      },
+      {
+        "type": "podcast",
+        "label": "Trust, secrets and money",
+        "url": "https://www.google.com/search?q=money+secrets+trust+relationships+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-057",
+    "category": "Money & Values",
+    "title": "The Cost of a Dream",
+    "prompt": "Every big dream — a business, a house, a country move, a baby — has a price tag and a life-energy cost. What dream are we underpricing, and are we honestly willing to pay for it?",
+    "followups": [
+      "What dream have we not fully counted the cost of?",
+      "What would we trade to fund it?",
+      "Is the dream worth what it truly costs?"
+    ],
+    "spark": "Vicki Robin's core question fits any dream: is this worth the hours of my one life I'll trade to have it?",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "article",
+        "label": "Counting the true cost of goals",
+        "url": "https://news.google.com/search?q=true+cost+of+dreams+financial+planning"
+      },
+      {
+        "type": "podcast",
+        "label": "Funding your big life dream",
+        "url": "https://www.google.com/search?q=funding+life+dream+money+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-058",
+    "category": "Money & Values",
+    "title": "Inherited Money Wounds",
+    "prompt": "Beyond dollars, families pass down money wounds — a bankruptcy, a betrayal, a scarcity that outlived its cause. What money wound did we inherit, and are we still paying interest on it?",
+    "followups": [
+      "What money pain in our family still echoes?",
+      "Are we reacting to a scarcity that's no longer real?",
+      "What wound do we want to stop passing down?"
+    ],
+    "spark": "Housel: everyone's relationship with money was formed by experiences they had no control over — often before they were born.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Inherited money trauma",
+        "url": "https://news.google.com/search?q=generational+money+trauma+scarcity+healing"
+      },
+      {
+        "type": "book",
+        "label": "Mind Over Money — Brad and Ted Klontz",
+        "url": "https://www.goodreads.com/search?q=Mind+Over+Money+Brad+and+Ted+Klontz"
+      }
+    ]
+  },
+  {
+    "id": "money-059",
+    "category": "Money & Values",
+    "title": "The Anti-Budget",
+    "prompt": "Instead of a restrictive budget, what if we only guarded a few big things and let the rest be free? What would our 'spend freely on X, cut hard on Y' plan look like?",
+    "followups": [
+      "What three things deserve generous spending?",
+      "What could we cut and never miss?",
+      "Would a values-based plan feel freeing or scary?"
+    ],
+    "spark": "Ramit Sethi's 'conscious spending plan' rejects penny-pinching everything in favor of lavishing money on what you love and slashing what you don't.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "I Will Teach You to Be Rich — Ramit Sethi",
+        "url": "https://www.goodreads.com/search?q=I+Will+Teach+You+to+Be+Rich+Ramit+Sethi"
+      },
+      {
+        "type": "video",
+        "label": "The conscious spending plan",
+        "url": "https://www.youtube.com/results?search_query=conscious+spending+plan+Ramit+Sethi"
+      },
+      {
+        "type": "article",
+        "label": "Ditch the restrictive budget",
+        "url": "https://news.google.com/search?q=conscious+spending+plan+values+budget"
+      }
+    ]
+  },
+  {
+    "id": "money-060",
+    "category": "Money & Values",
+    "title": "Money and Mortality",
+    "prompt": "Confronting that our time is finite changes how we value money. If we truly held our own mortality in mind, what would we start spending on — and stop obsessing over?",
+    "followups": [
+      "What would we stop saving for if we faced how short life is?",
+      "What experience are we treating as infinitely postponable?",
+      "How does mortality reframe 'wasting' money?"
+    ],
+    "spark": "Perkins built 'Die With Zero' on a simple provocation: you can't take it with you, so unspent money is unlived life.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "video",
+        "label": "Money and mortality",
+        "url": "https://www.youtube.com/results?search_query=die+with+zero+mortality+spending+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "How mortality changes money choices",
+        "url": "https://news.google.com/search?q=mortality+awareness+spending+life+priorities"
+      }
+    ]
+  },
+  {
+    "id": "money-061",
+    "category": "Money & Values",
+    "title": "The Provider Script",
+    "prompt": "Many of us carry a 'provider' script — who's supposed to earn, protect, or carry the money weight. What script did each of us absorb, and does it still fit the life we're building?",
+    "followups": [
+      "Who did we grow up thinking 'should' provide?",
+      "Does that script create pressure or resentment now?",
+      "What would writing our own role look like?"
+    ],
+    "spark": "Traditional 'breadwinner' expectations still quietly shape self-worth and stress, even in couples who consciously reject them.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "The breadwinner script",
+        "url": "https://news.google.com/search?q=breadwinner+role+gender+money+stress"
+      },
+      {
+        "type": "book",
+        "label": "Financial Feminist — Tori Dunlap",
+        "url": "https://www.goodreads.com/search?q=Financial+Feminist+Tori+Dunlap"
+      },
+      {
+        "type": "podcast",
+        "label": "Rewriting money roles in relationships",
+        "url": "https://www.google.com/search?q=money+roles+breadwinner+relationships+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-062",
+    "category": "Money & Values",
+    "title": "Small Luxuries",
+    "prompt": "Housel notes wealth is often about small freedoms, not grand ones. What small luxury — a made bed, good coffee, a cab in the rain — is worth far more to us than its price?",
+    "followups": [
+      "What tiny luxury reliably makes our day better?",
+      "What cheap thing gives us outsized joy?",
+      "Are we denying ourselves small joys to save trivially?"
+    ],
+    "spark": "Research on happiness suggests frequent small pleasures often beat rare big splurges for lasting well-being.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Happy Money — Elizabeth Dunn and Michael Norton",
+        "url": "https://www.goodreads.com/search?q=Happy+Money+Elizabeth+Dunn+and+Michael+Norton"
+      },
+      {
+        "type": "article",
+        "label": "Small frequent pleasures happiness",
+        "url": "https://news.google.com/search?q=frequent+small+pleasures+happiness+research"
+      },
+      {
+        "type": "video",
+        "label": "The power of small luxuries",
+        "url": "https://www.youtube.com/results?search_query=small+luxuries+happiness+money"
+      }
+    ]
+  },
+  {
+    "id": "money-063",
+    "category": "Money & Values",
+    "title": "When We Disagree on a Purchase",
+    "prompt": "Think of a purchase where one of us was a yes and the other a no. How did we resolve it — and what would a fair way to handle those standoffs look like going forward?",
+    "followups": [
+      "What's our current process when we disagree on spending?",
+      "Whose 'no' tends to win, and is that fair?",
+      "What spending threshold should require both of us?"
+    ],
+    "spark": "Financial planners suggest couples agree in advance on a 'discussion threshold' — a dollar amount above which any purchase gets a joint conversation.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "Resolving money disagreements couples",
+        "url": "https://news.google.com/search?q=couples+money+disagreement+spending+threshold"
+      },
+      {
+        "type": "video",
+        "label": "How couples decide on big purchases",
+        "url": "https://www.youtube.com/results?search_query=couples+big+purchase+decisions+money"
+      },
+      {
+        "type": "book",
+        "label": "First Comes Love, Then Comes Money — Bethany and Scott Palmer",
+        "url": "https://www.goodreads.com/search?q=First+Comes+Love,+Then+Comes+Money+Bethany+and+Scott+Palmer"
+      }
+    ]
+  },
+  {
+    "id": "money-064",
+    "category": "Money & Values",
+    "title": "The Meaning of Rich",
+    "prompt": "Finish the sentence honestly and compare: 'I would feel truly rich if...' Is our answer about a number, a feeling, a freedom, or a relationship — and do our answers match?",
+    "followups": [
+      "Is our 'rich' about having or about being?",
+      "What would we need to feel rich starting today?",
+      "Could we feel rich right now with what we have?"
+    ],
+    "spark": "Housel argues that the highest form of wealth is waking up and being able to say 'I can do whatever I want today.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "What does it mean to be rich",
+        "url": "https://www.youtube.com/results?search_query=meaning+of+being+rich+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Redefining rich",
+        "url": "https://news.google.com/search?q=redefining+rich+freedom+time+values"
+      }
+    ]
+  },
+  {
+    "id": "money-065",
+    "category": "Money & Values",
+    "title": "Giving as a Couple",
+    "prompt": "If we set aside money each year specifically to give away — together, on purpose — where would it go, and what would choosing it together reveal about our shared values?",
+    "followups": [
+      "What cause would we both feel proud to fund?",
+      "Do we give more out of joy or obligation?",
+      "What would a shared giving ritual look like for us?"
+    ],
+    "spark": "Lynne Twist writes that when you make a difference with what you have, it expands — 'what you appreciate appreciates.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "person",
+        "label": "Lynne Twist",
+        "url": "https://en.wikipedia.org/wiki/Lynne_Twist"
+      },
+      {
+        "type": "article",
+        "label": "Couples giving together",
+        "url": "https://news.google.com/search?q=couples+charitable+giving+shared+values"
+      }
+    ]
+  },
+  {
+    "id": "money-066",
+    "category": "Money & Values",
+    "title": "The Golden Handcuffs",
+    "prompt": "A job can pay so well it becomes a trap — the 'golden handcuffs.' Are either of us wearing a version of them, staying for money in something that's quietly draining us?",
+    "followups": [
+      "What are we tolerating for the paycheck?",
+      "What would it cost — really — to walk away?",
+      "Is the money worth the life it's buying?"
+    ],
+    "spark": "'Golden handcuffs' describe compensation designed to keep you in place — comfortable enough to stay, unhappy enough to notice.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Golden handcuffs",
+        "url": "https://en.wikipedia.org/wiki/Golden_handcuffs"
+      },
+      {
+        "type": "article",
+        "label": "Trapped by a high salary",
+        "url": "https://news.google.com/search?q=golden+handcuffs+high+salary+trapped+career"
+      },
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      }
+    ]
+  },
+  {
+    "id": "money-067",
+    "category": "Money & Values",
+    "title": "Money and Health",
+    "prompt": "Perkins insists health is the currency you can't earn back. Where might we be over-saving money while under-investing in health, energy, and vitality we'll wish we had later?",
+    "followups": [
+      "What would investing in our health actually cost?",
+      "Are we trading health for money right now?",
+      "What can we only enjoy while we're strong?"
+    ],
+    "spark": "Perkins: money can be earned back, but you can never buy back the years of health you spend chasing it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "article",
+        "label": "Investing in health over wealth",
+        "url": "https://news.google.com/search?q=health+versus+wealth+investing+longevity"
+      },
+      {
+        "type": "video",
+        "label": "Health is the real wealth",
+        "url": "https://www.youtube.com/results?search_query=health+is+wealth+die+with+zero"
+      }
+    ]
+  },
+  {
+    "id": "money-068",
+    "category": "Money & Values",
+    "title": "The Scarcity Trap",
+    "prompt": "Scarcity — of money or time — narrows our thinking and pushes us toward bad long-term choices. Where does a scarcity mindset still grip us even when the scarcity isn't real anymore?",
+    "followups": [
+      "When does scarcity thinking hijack our decisions?",
+      "Do we hoard time or money out of old habit?",
+      "What would an abundance decision look like here?"
+    ],
+    "spark": "Researchers Mullainathan and Shafir showed scarcity itself taxes the mind — reducing bandwidth and pushing even smart people toward short-term choices.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Scarcity — Sendhil Mullainathan and Eldar Shafir",
+        "url": "https://www.goodreads.com/search?q=Scarcity+Sendhil+Mullainathan+and+Eldar+Shafir"
+      },
+      {
+        "type": "article",
+        "label": "The scarcity mindset",
+        "url": "https://news.google.com/search?q=scarcity+mindset+bandwidth+decisions+research"
+      },
+      {
+        "type": "video",
+        "label": "How scarcity changes your brain",
+        "url": "https://www.youtube.com/results?search_query=scarcity+mindset+brain+Mullainathan"
+      }
+    ]
+  },
+  {
+    "id": "money-069",
+    "category": "Money & Values",
+    "title": "What We'd Never Sell",
+    "prompt": "Everyone has things no price could buy from them — an object, a Sunday ritual, a principle, a piece of time. What would we never sell at any price, and why does it sit outside money?",
+    "followups": [
+      "What's genuinely priceless in our life?",
+      "Has anyone ever tried to 'buy' something we wouldn't sell?",
+      "What does the un-sellable list reveal about us?"
+    ],
+    "spark": "Michael Sandel argues a good society keeps certain goods — friendship, honors, civic duty — outside the reach of markets.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "What Money Can't Buy — Michael Sandel",
+        "url": "https://www.goodreads.com/search?q=What+Money+Can't+Buy+Michael+Sandel"
+      },
+      {
+        "type": "person",
+        "label": "Michael J. Sandel",
+        "url": "https://en.wikipedia.org/wiki/Michael_J._Sandel"
+      },
+      {
+        "type": "article",
+        "label": "Things money should not buy",
+        "url": "https://news.google.com/search?q=moral+limits+of+markets+Sandel"
+      }
+    ]
+  },
+  {
+    "id": "money-070",
+    "category": "Money & Values",
+    "title": "The Two-Income Tension",
+    "prompt": "When both partners earn, questions of proportion sneak in — do we split by percentage, by half, by need? What feels fair to us, and does 'fair' mean 'equal' here?",
+    "followups": [
+      "Is our current split fair, or just familiar?",
+      "Should contributions match income or be equal?",
+      "How do we value unpaid work between us?"
+    ],
+    "spark": "Economists note that splitting shared costs proportionally to income often feels fairer than 50/50 when earnings differ widely.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "How couples split expenses fairly",
+        "url": "https://news.google.com/search?q=how+couples+split+expenses+income+proportional"
+      },
+      {
+        "type": "video",
+        "label": "Splitting money fairly as a couple",
+        "url": "https://www.youtube.com/results?search_query=splitting+expenses+couples+fair+income"
+      },
+      {
+        "type": "book",
+        "label": "Financial Feminist — Tori Dunlap",
+        "url": "https://www.goodreads.com/search?q=Financial+Feminist+Tori+Dunlap"
+      }
+    ]
+  },
+  {
+    "id": "money-071",
+    "category": "Money & Values",
+    "title": "The Legacy Beyond Money",
+    "prompt": "When we're gone, most of what we leave won't be financial — it'll be stories, values, examples, and love. What non-financial legacy do we most want to leave, and are we living it now?",
+    "followups": [
+      "What do we want to be remembered for, money aside?",
+      "What value do we want to outlive us?",
+      "Are today's choices building that legacy?"
+    ],
+    "spark": "Perkins argues 'memory dividends' — the experiences you give others — are the truest inheritance, paying out across their whole lives.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "article",
+        "label": "Legacy beyond money",
+        "url": "https://news.google.com/search?q=non+financial+legacy+values+memories"
+      }
+    ]
+  },
+  {
+    "id": "money-072",
+    "category": "Money & Values",
+    "title": "Comfort vs. Growth Spending",
+    "prompt": "Some spending keeps us comfortable; some stretches us to grow — a course, a trip, a risk. Which kind dominates our budget, and are we buying enough growth?",
+    "followups": [
+      "When did spending on growth pay off for us?",
+      "Are we over-indexed on comfort?",
+      "What growth would be worth spending on this year?"
+    ],
+    "spark": "Research on experiential and 'self-expansion' spending suggests money spent on growth and novelty tends to outlast money spent on comfort.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Happy Money — Elizabeth Dunn and Michael Norton",
+        "url": "https://www.goodreads.com/search?q=Happy+Money+Elizabeth+Dunn+and+Michael+Norton"
+      },
+      {
+        "type": "article",
+        "label": "Spending on growth versus comfort",
+        "url": "https://news.google.com/search?q=experiential+spending+self+expansion+happiness"
+      },
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      }
+    ]
+  },
+  {
+    "id": "money-073",
+    "category": "Money & Values",
+    "title": "The Money Truce",
+    "prompt": "Every couple has one recurring money argument. Name ours honestly — and instead of solving it tonight, ask: what does each of us really need to feel underneath that fight?",
+    "followups": [
+      "What's the real need under our money argument?",
+      "What would help each of us feel safe here?",
+      "Can we call a truce on the story and hear the need?"
+    ],
+    "spark": "Therapists find most money fights aren't really about money — they're about security, respect, freedom, or fear wearing a dollar sign.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "What couples really fight about with money",
+        "url": "https://news.google.com/search?q=money+fights+couples+deeper+needs+therapy"
+      },
+      {
+        "type": "video",
+        "label": "The real reason couples fight about money",
+        "url": "https://www.youtube.com/results?search_query=why+couples+fight+about+money+underlying+needs"
+      },
+      {
+        "type": "podcast",
+        "label": "Money conflict and connection",
+        "url": "https://www.google.com/search?q=money+conflict+couples+connection+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-074",
+    "category": "Money & Values",
+    "title": "Optionality",
+    "prompt": "Housel prizes 'optionality' — keeping choices open. Where in our life is money buying us the freedom to change our minds, and where have we locked ourselves in for status or comfort?",
+    "followups": [
+      "What choices does our money currently keep open?",
+      "Where have we traded flexibility for something shiny?",
+      "What option is worth paying to keep alive?"
+    ],
+    "spark": "Housel: the highest return money can offer isn't a number — it's the ability to say 'no,' to wait, and to change course.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "The value of financial optionality",
+        "url": "https://news.google.com/search?q=financial+optionality+flexibility+choices"
+      },
+      {
+        "type": "video",
+        "label": "Why optionality matters",
+        "url": "https://www.youtube.com/results?search_query=optionality+money+freedom+Morgan+Housel"
+      }
+    ]
+  },
+  {
+    "id": "money-075",
+    "category": "Money & Values",
+    "title": "Enough for Today",
+    "prompt": "Set the future aside. Right now, today, with what we have — is it enough for a genuinely good day? What would it take to feel 'rich enough' in this ordinary moment?",
+    "followups": [
+      "What would make today feel abundant?",
+      "Are we postponing 'enough' to a someday that never arrives?",
+      "What richness are we overlooking right now?"
+    ],
+    "spark": "Lynne Twist: 'When you let go of trying to get more of what you don't really need, it frees up energy to make a difference with what you have.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Soul of Money — Lynne Twist",
+        "url": "https://www.goodreads.com/search?q=The+Soul+of+Money+Lynne+Twist"
+      },
+      {
+        "type": "person",
+        "label": "Lynne Twist",
+        "url": "https://en.wikipedia.org/wiki/Lynne_Twist"
+      },
+      {
+        "type": "video",
+        "label": "Sufficiency and enough",
+        "url": "https://www.youtube.com/results?search_query=sufficiency+enough+Lynne+Twist+soul+of+money"
+      }
+    ]
+  },
+  {
+    "id": "money-076",
+    "category": "Money & Values",
+    "title": "The Gift of a Head Start",
+    "prompt": "Some of us got a financial head start — a paid tuition, a down payment, a safety net — and some didn't. How has that shaped us, and how honest are we about the ground we started on?",
+    "followups": [
+      "What head start did we get, or wish we had?",
+      "How does starting ground shape who we judge?",
+      "What head start would we want to give others?"
+    ],
+    "spark": "Housel reminds us that outcomes are shaped by 'when and where you were born' as much as effort — a humbling and clarifying truth.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Head starts and financial outcomes",
+        "url": "https://news.google.com/search?q=financial+head+start+privilege+wealth+inequality"
+      },
+      {
+        "type": "video",
+        "label": "The role of a head start in wealth",
+        "url": "https://www.youtube.com/results?search_query=head+start+wealth+luck+inequality"
+      }
+    ]
+  },
+  {
+    "id": "money-077",
+    "category": "Money & Values",
+    "title": "Money and Freedom to Leave",
+    "prompt": "There's a hard truth: money can be what lets someone leave a bad job, a bad city, even a bad relationship. Do we each have the freedom to walk away from things — and does that scare or reassure us?",
+    "followups": [
+      "Does either of us feel financially unable to leave anything?",
+      "Is 'freedom to leave' something we'd want each other to have?",
+      "How does that freedom change how we choose to stay?"
+    ],
+    "spark": "Financial independence is quietly a safety issue — a cushion is often what makes leaving a harmful situation possible.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Financial Feminist — Tori Dunlap",
+        "url": "https://www.goodreads.com/search?q=Financial+Feminist+Tori+Dunlap"
+      },
+      {
+        "type": "article",
+        "label": "Money and the freedom to leave",
+        "url": "https://news.google.com/search?q=financial+independence+freedom+to+leave+safety"
+      },
+      {
+        "type": "podcast",
+        "label": "Money, safety and independence",
+        "url": "https://www.google.com/search?q=money+safety+independence+leaving+podcast+podcast"
+      }
+    ]
+  },
+  {
+    "id": "money-078",
+    "category": "Money & Values",
+    "title": "The Best Money We Ever Spent",
+    "prompt": "Take turns: what's the best money you ever spent — the purchase or experience that paid back in joy, growth, or connection many times over? What made it so worth it?",
+    "followups": [
+      "What made that spend so rewarding?",
+      "What pattern do our 'best spends' share?",
+      "Could we deliberately buy more of that?"
+    ],
+    "spark": "Perkins argues the goal isn't to spend the least, but to spend on the right things at the right time — maximizing the return in memories.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      },
+      {
+        "type": "book",
+        "label": "Happy Money — Elizabeth Dunn and Michael Norton",
+        "url": "https://www.goodreads.com/search?q=Happy+Money+Elizabeth+Dunn+and+Michael+Norton"
+      },
+      {
+        "type": "article",
+        "label": "Best money ever spent experiences",
+        "url": "https://news.google.com/search?q=best+money+ever+spent+experiences+happiness"
+      }
+    ]
+  },
+  {
+    "id": "money-079",
+    "category": "Money & Values",
+    "title": "The Slow Path",
+    "prompt": "Housel argues that ordinary saving over a long time beats brilliant investing over a short one — patience is the superpower. Where in life are we chasing fast results when slow and steady would win?",
+    "followups": [
+      "Where are we too impatient with money or life?",
+      "What have we quit before it had time to compound?",
+      "What slow bet would we make if we trusted patience?"
+    ],
+    "spark": "Housel: 'Good investing is not necessarily about making good decisions. It's about consistently not screwing up.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "Patience and consistency in wealth",
+        "url": "https://www.youtube.com/results?search_query=patience+consistency+wealth+Morgan+Housel"
+      },
+      {
+        "type": "article",
+        "label": "Slow steady wealth building",
+        "url": "https://news.google.com/search?q=slow+steady+wealth+patience+investing"
+      }
+    ]
+  },
+  {
+    "id": "money-080",
+    "category": "Money & Values",
+    "title": "Our Money Manifesto",
+    "prompt": "If we wrote a short manifesto — three or four lines about what money is for in OUR life and how we'll treat it — what would it say? Draft it together tonight.",
+    "followups": [
+      "What's the first line of our money manifesto?",
+      "What money habit do we most want to keep or break?",
+      "How will we know we're living by it a year from now?"
+    ],
+    "spark": "Vicki Robin's whole method ends here: aligning money with your deepest values so that every dollar serves the life you actually want.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Your Money or Your Life — Vicki Robin",
+        "url": "https://www.goodreads.com/search?q=Your+Money+or+Your+Life+Vicki+Robin"
+      },
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "book",
+        "label": "Die With Zero — Bill Perkins",
+        "url": "https://www.goodreads.com/search?q=Die+With+Zero+Bill+Perkins"
+      }
+    ]
+  }
+]

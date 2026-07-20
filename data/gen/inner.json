@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "inner-001",
+    "category": "Inner Worlds",
+    "title": "Your Attachment Blueprint",
+    "prompt": "Psychologists describe three broad ways people bond: secure, anxious, and avoidant. Which pattern do you recognize most in yourself when you feel close to someone, and where do you think you first learned it?",
+    "followups": [
+      "When did that pattern feel most obvious in our relationship?",
+      "What would 'secure' look like for you on an ordinary day?"
+    ],
+    "spark": "In 'Attached,' Amir Levine and Rachel Heller argue that roughly half of people are secure, while the rest lean anxious or avoidant.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "Attachment styles explained",
+        "url": "https://www.youtube.com/results?search_query=attachment+styles+explained"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Attachment theory",
+        "url": "https://en.wikipedia.org/wiki/Attachment_theory"
+      }
+    ]
+  },
+  {
+    "id": "inner-002",
+    "category": "Inner Worlds",
+    "title": "The Protest Behavior",
+    "prompt": "When you feel a partner pulling away, do you chase harder, go cold, or shut down entirely? Walk each other through what actually happens inside you in that moment.",
+    "followups": [
+      "What do you most want the other person to do when you're in that state?",
+      "What tiny signal could tell me you're spiraling before words do?"
+    ],
+    "spark": "Levine and Heller call the anxious reactions to distance — texting repeatedly, keeping score, withdrawing to punish — 'protest behavior.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "article",
+        "label": "understanding protest behavior attachment",
+        "url": "https://news.google.com/search?q=protest+behavior+anxious+attachment"
+      },
+      {
+        "type": "podcast",
+        "label": "Attachment and conflict",
+        "url": "https://www.google.com/search?q=attachment+styles+conflict+repair+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-003",
+    "category": "Inner Worlds",
+    "title": "The Body Remembers",
+    "prompt": "Bessel van der Kolk writes that the body keeps a record of what the mind tries to forget. Where in your body do you feel fear, and where do you feel safe? Try to describe the physical sensations to each other.",
+    "followups": [
+      "What does my presence do to your body when you're anxious?",
+      "Is there a touch or place that reliably calms your nervous system?"
+    ],
+    "spark": "In 'The Body Keeps the Score,' van der Kolk shows that trauma lives in the body long after the story is over.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "Bessel van der Kolk on trauma and the body",
+        "url": "https://www.youtube.com/results?search_query=Bessel+van+der+Kolk+body+keeps+the+score"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Bessel van der Kolk",
+        "url": "https://en.wikipedia.org/wiki/Bessel_van_der_Kolk"
+      }
+    ]
+  },
+  {
+    "id": "inner-004",
+    "category": "Inner Worlds",
+    "title": "Your Love Language",
+    "prompt": "Gary Chapman says we each have a primary way we feel loved: words, time, gifts, service, or touch. Which one fills you up fastest, and which one has been quietly running low lately?",
+    "followups": [
+      "When was the last time you felt truly loved by me, and what did I do?",
+      "Which language do you tend to give that isn't the one I most need?"
+    ],
+    "spark": "Chapman's '5 Love Languages' has sold over 20 million copies precisely because so many couples love in a dialect their partner doesn't speak.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "The five love languages explained",
+        "url": "https://www.youtube.com/results?search_query=five+love+languages+explained"
+      },
+      {
+        "type": "podcast",
+        "label": "Love languages in practice",
+        "url": "https://www.google.com/search?q=five+love+languages+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-005",
+    "category": "Inner Worlds",
+    "title": "The Story You Tell Yourself",
+    "prompt": "We all narrate our own lives. What is the recurring story you tell about who you are — the hero, the survivor, the never-quite-enough — and how does it shape the way you love?",
+    "followups": [
+      "Where did that story begin?",
+      "What would change if the story weren't true?"
+    ],
+    "spark": "Brené Brown calls the false narratives we invent in the absence of information 'the story I'm making up.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Rising Strong — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Rising+Strong+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "Brené Brown the story I'm telling myself",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+story+I'm+making+up"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-006",
+    "category": "Inner Worlds",
+    "title": "The Shadow Self",
+    "prompt": "Carl Jung believed we all carry a 'shadow' — the parts of ourselves we hide or disown. What trait do you least like admitting you have, and how does it sneak out when you're stressed?",
+    "followups": [
+      "Have you ever seen my shadow? What does it look like?",
+      "What might we gain if we stopped hiding these parts from each other?"
+    ],
+    "spark": "Jung wrote, 'Everyone carries a shadow, and the less it is embodied in the individual's conscious life, the blacker and denser it is.'",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The shadow in Jungian psychology",
+        "url": "https://en.wikipedia.org/wiki/Shadow_(psychology)"
+      },
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Carl Jung and the shadow self",
+        "url": "https://www.youtube.com/results?search_query=Carl+Jung+shadow+self+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-007",
+    "category": "Inner Worlds",
+    "title": "The First Wound",
+    "prompt": "Many of our sensitivities trace back to an early hurt. What is the oldest wound you can remember, and how do you notice it still asking to be touched gently today?",
+    "followups": [
+      "When have I accidentally pressed on that wound?",
+      "What would help it heal a little more?"
+    ],
+    "spark": "Van der Kolk notes that childhood adversity rewires how safe the adult world feels, long before we have words for it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "article",
+        "label": "how childhood wounds shape adult relationships",
+        "url": "https://news.google.com/search?q=childhood+wounds+adult+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "Healing childhood wounds",
+        "url": "https://www.google.com/search?q=healing+childhood+wounds+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-008",
+    "category": "Inner Worlds",
+    "title": "What Safety Feels Like",
+    "prompt": "Beyond locks and money, emotional safety is knowing you won't be abandoned or attacked for being honest. Describe a moment in your life when you felt completely safe — and what created it.",
+    "followups": [
+      "What do I do that makes you feel safest?",
+      "Is there something small I do that quietly breaks that safety?"
+    ],
+    "spark": "Research on couples finds that felt security, not the absence of conflict, is the strongest predictor of lasting love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Sue Johnson emotional safety in relationships",
+        "url": "https://www.youtube.com/results?search_query=Sue+Johnson+hold+me+tight"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "inner-009",
+    "category": "Inner Worlds",
+    "title": "The Mask You Wear",
+    "prompt": "Most of us have a public self that differs from our private one. What does your mask project to the world, and who gets to see the face underneath?",
+    "followups": [
+      "When do you feel you can finally take the mask off with me?",
+      "What are you afraid people would think if they saw the real you?"
+    ],
+    "spark": "Jung distinguished the 'persona' — the mask we present — from the true self it can eventually smother.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The persona in Jungian psychology",
+        "url": "https://en.wikipedia.org/wiki/Persona_(psychology)"
+      },
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung persona and authenticity",
+        "url": "https://www.youtube.com/results?search_query=Jung+persona+true+self"
+      }
+    ]
+  },
+  {
+    "id": "inner-010",
+    "category": "Inner Worlds",
+    "title": "Fear of Being Too Much",
+    "prompt": "Some of us fear we are too much — too loud, too needy, too intense — and shrink to stay lovable. Others fear being not enough. Which fear lives in you, and how does it edit your behavior?",
+    "followups": [
+      "Where do you hold back with me because of that fear?",
+      "What would you do differently if you trusted you were exactly enough?"
+    ],
+    "spark": "Brené Brown found that the fear of being unworthy of connection is nearly universal — and rarely spoken aloud.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Gifts of Imperfection — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=The+Gifts+of+Imperfection+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "Brené Brown on worthiness",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+worthiness+enough"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-011",
+    "category": "Inner Worlds",
+    "title": "Vulnerability as Courage",
+    "prompt": "Brené Brown reframes vulnerability not as weakness but as the birthplace of courage and intimacy. What is one thing you've been afraid to say to me because saying it would leave you exposed?",
+    "followups": [
+      "What makes it hard to be vulnerable, even with me?",
+      "How can I make it safer for you to be seen?"
+    ],
+    "spark": "In her viral TED talk, Brown defines vulnerability as 'uncertainty, risk, and emotional exposure' — and calls it the most accurate measure of courage.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "Brené Brown the power of vulnerability",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+power+of+vulnerability+TED"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-012",
+    "category": "Inner Worlds",
+    "title": "The Anxious Heart",
+    "prompt": "People with an anxious streak often scan for signs of rejection and need frequent reassurance. If this is you, what reassurance actually lands — and if it isn't, how patient can you be with someone who needs it?",
+    "followups": [
+      "What words or gestures calm the anxious part of you fastest?",
+      "How can we tell the difference between a real problem and an old alarm?"
+    ],
+    "spark": "Levine and Heller argue that reassuring an anxious partner doesn't 'spoil' them — it's what lets their alarm system finally power down.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "anxious attachment reassurance",
+        "url": "https://www.youtube.com/results?search_query=anxious+attachment+reassurance+relationship"
+      },
+      {
+        "type": "podcast",
+        "label": "Loving an anxious partner",
+        "url": "https://www.google.com/search?q=anxious+attachment+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-013",
+    "category": "Inner Worlds",
+    "title": "The Avoidant Heart",
+    "prompt": "Some people equate closeness with losing themselves, so they crave space and go quiet when things get intense. If this is you, what does 'too close' feel like — and if it isn't, how does that distance land on you?",
+    "followups": [
+      "What helps you come back after you've withdrawn?",
+      "How can I ask for closeness without it feeling like a demand?"
+    ],
+    "spark": "Levine and Heller note that avoidant partners often use 'deactivating strategies' — focusing on flaws, idealizing exes — to keep intimacy at arm's length.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "article",
+        "label": "understanding avoidant attachment",
+        "url": "https://news.google.com/search?q=avoidant+attachment+deactivating+strategies"
+      },
+      {
+        "type": "video",
+        "label": "avoidant attachment explained",
+        "url": "https://www.youtube.com/results?search_query=avoidant+attachment+explained+relationships"
+      }
+    ]
+  },
+  {
+    "id": "inner-014",
+    "category": "Inner Worlds",
+    "title": "What Your Anger Protects",
+    "prompt": "Anger is often a bodyguard for a softer feeling underneath — hurt, fear, shame. Think of the last time you were really angry: what tender thing was it guarding?",
+    "followups": [
+      "What do you wish I understood about your anger?",
+      "How can I reach the feeling beneath it without making you defensive?"
+    ],
+    "spark": "Emotion researchers call anger a 'secondary emotion' — a loud cover for the quieter primary feeling it defends.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "the emotion beneath anger",
+        "url": "https://www.youtube.com/results?search_query=primary+emotion+beneath+anger"
+      },
+      {
+        "type": "podcast",
+        "label": "Anger in relationships",
+        "url": "https://www.google.com/search?q=anger+secondary+emotion+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-015",
+    "category": "Inner Worlds",
+    "title": "The Inner Critic",
+    "prompt": "Most of us carry a voice that judges us harshly. Whose voice does yours sound like, what does it say, and how does it change how you show up in love?",
+    "followups": [
+      "Have you ever heard my inner critic leak out loud?",
+      "What would a kinder inner voice say to you instead?"
+    ],
+    "spark": "Self-compassion researcher Kristin Neff finds that people are routinely crueler to themselves than they would ever be to a friend.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "Kristin Neff self-compassion",
+        "url": "https://www.youtube.com/results?search_query=Kristin+Neff+self+compassion"
+      },
+      {
+        "type": "person",
+        "label": "Kristin Neff",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Neff"
+      }
+    ]
+  },
+  {
+    "id": "inner-016",
+    "category": "Inner Worlds",
+    "title": "Where You Feel Unlovable",
+    "prompt": "Almost everyone has a private corner where they suspect they're unlovable. What triggers that feeling in you, and what have you never told anyone about it?",
+    "followups": [
+      "When that feeling hits, what do you most need from me?",
+      "What evidence in our life contradicts that story?"
+    ],
+    "spark": "Brown calls shame 'the intensely painful feeling that we are unworthy of love and belonging.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "I Thought It Was Just Me — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=I+Thought+It+Was+Just+Me+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "Brené Brown shame vs guilt",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+shame+vs+guilt"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-017",
+    "category": "Inner Worlds",
+    "title": "Your Emotional Home",
+    "prompt": "Think of the emotional climate you grew up in — was it warm, cold, chaotic, controlled? How does that early weather still shape what feels 'normal' to you in love?",
+    "followups": [
+      "What did love look like in your childhood home?",
+      "What weather are you trying to create in ours?"
+    ],
+    "spark": "Attachment researchers find that the emotional atmosphere of early caregiving becomes a template we unconsciously recreate.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "article",
+        "label": "childhood emotional climate adult relationships",
+        "url": "https://news.google.com/search?q=childhood+home+emotional+climate+relationships"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Attachment in adults",
+        "url": "https://en.wikipedia.org/wiki/Attachment_in_adults"
+      }
+    ]
+  },
+  {
+    "id": "inner-018",
+    "category": "Inner Worlds",
+    "title": "The Need You Hide",
+    "prompt": "Many of us have a need we've learned to hide because once it went unmet or was mocked. What is a need you find embarrassing to admit you have?",
+    "followups": [
+      "When did you learn to hide it?",
+      "How would it feel to have that need met without asking?"
+    ],
+    "spark": "Sue Johnson's work shows that hidden attachment needs, once voiced clearly, are usually far easier to meet than we fear.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "naming attachment needs",
+        "url": "https://www.youtube.com/results?search_query=naming+attachment+needs+relationships"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "inner-019",
+    "category": "Inner Worlds",
+    "title": "Becoming Your True Self",
+    "prompt": "Jung believed the life's work of adulthood is 'individuation' — becoming your whole, true self. Which part of you feels most unlived or unexpressed right now, and does our relationship help or hinder it?",
+    "followups": [
+      "What dream have you set aside that still tugs at you?",
+      "How can I support you becoming more fully yourself?"
+    ],
+    "spark": "Jung wrote that individuation is 'a process by which a person becomes a psychological in-dividual, a separate, indivisible unity or whole.'",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Individuation in Jungian psychology",
+        "url": "https://en.wikipedia.org/wiki/Individuation"
+      },
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung individuation explained",
+        "url": "https://www.youtube.com/results?search_query=Jung+individuation+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-020",
+    "category": "Inner Worlds",
+    "title": "The Compliment You Can't Accept",
+    "prompt": "There's often praise we deflect because it clashes with our self-image. What compliment do you struggle to believe about yourself, even from me?",
+    "followups": [
+      "Why is that one so hard to let in?",
+      "What would it take for you to actually receive it?"
+    ],
+    "spark": "Psychologists call the reflex to reject praise that contradicts our self-view 'self-verification' — we crave being known even more than being adored.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "article",
+        "label": "why we deflect compliments self-esteem",
+        "url": "https://news.google.com/search?q=why+people+deflect+compliments+self+esteem"
+      },
+      {
+        "type": "video",
+        "label": "accepting compliments self worth",
+        "url": "https://www.youtube.com/results?search_query=why+we+can't+accept+compliments"
+      }
+    ]
+  },
+  {
+    "id": "inner-021",
+    "category": "Inner Worlds",
+    "title": "Rewriting a Belief",
+    "prompt": "We each carry beliefs about ourselves absorbed before we could question them — 'I have to earn love,' 'people leave,' 'my needs are burdens.' Name one, and trace where it came from.",
+    "followups": [
+      "How does that belief show up between us?",
+      "What new belief would you like to grow instead?"
+    ],
+    "spark": "Cognitive therapists call these deep, early-formed convictions 'core beliefs' — invisible lenses that color everything we see.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "core beliefs and relationships",
+        "url": "https://www.youtube.com/results?search_query=core+beliefs+relationships+therapy"
+      },
+      {
+        "type": "podcast",
+        "label": "Rewriting your core beliefs",
+        "url": "https://www.google.com/search?q=core+beliefs+rewrite+therapy+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-022",
+    "category": "Inner Worlds",
+    "title": "Touch and Distance",
+    "prompt": "For some, physical touch is oxygen; for others it can feel like pressure. Where do you fall, and how did your family's relationship with touch shape you?",
+    "followups": [
+      "When does touch feel most connecting to you?",
+      "Is there a kind of touch you crave but rarely ask for?"
+    ],
+    "spark": "Chapman lists physical touch as one of the five love languages — and notes that for those who speak it, its absence is deeply felt.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "physical touch love language",
+        "url": "https://www.youtube.com/results?search_query=physical+touch+love+language"
+      },
+      {
+        "type": "article",
+        "label": "science of touch and bonding",
+        "url": "https://news.google.com/search?q=science+of+touch+human+bonding+oxytocin"
+      }
+    ]
+  },
+  {
+    "id": "inner-023",
+    "category": "Inner Worlds",
+    "title": "The Feeling You Avoid",
+    "prompt": "Everyone has an emotion they'd rather not feel — grief, envy, helplessness, loneliness. Which one do you work hardest to avoid, and what do you do to escape it?",
+    "followups": [
+      "What happens in our relationship when that feeling shows up?",
+      "Could you let me sit with you in it instead of fixing it?"
+    ],
+    "spark": "Van der Kolk argues that avoided emotions don't disappear — they take up residence in the body and resurface as symptoms.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "avoiding emotions emotional avoidance",
+        "url": "https://www.youtube.com/results?search_query=emotional+avoidance+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Sitting with hard feelings",
+        "url": "https://www.google.com/search?q=sitting+with+difficult+emotions+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-024",
+    "category": "Inner Worlds",
+    "title": "How You Were Comforted",
+    "prompt": "Think back: when you were a hurt child, how were you soothed — or were you? The way we were comforted teaches us how to be comforted now. What still works for you?",
+    "followups": [
+      "What did you long for that you didn't get?",
+      "How would you like me to comfort you as an adult?"
+    ],
+    "spark": "Attachment theory holds that a child's experience of comfort becomes the internal 'secure base' they carry — or miss — for life.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The secure base concept",
+        "url": "https://en.wikipedia.org/wiki/Secure_attachment"
+      },
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "secure base attachment",
+        "url": "https://www.youtube.com/results?search_query=secure+base+attachment+theory"
+      }
+    ]
+  },
+  {
+    "id": "inner-025",
+    "category": "Inner Worlds",
+    "title": "The Ambition Beneath the Ambition",
+    "prompt": "Behind what you want to achieve is often a deeper emotional hunger — to be admired, safe, free, or finally at peace. What is the feeling your biggest goal is really chasing?",
+    "followups": [
+      "What would you feel if you got there?",
+      "Could you feel some of that now, with me, without the achievement?"
+    ],
+    "spark": "Jung observed that the outer quest often masks an inner one — the psyche seeking wholeness through worldly symbols.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "book",
+        "label": "Man and His Symbols — Carl Jung",
+        "url": "https://www.goodreads.com/search?q=Man+and+His+Symbols+Carl+Jung"
+      },
+      {
+        "type": "video",
+        "label": "the emotional need behind ambition",
+        "url": "https://www.youtube.com/results?search_query=emotional+need+behind+ambition"
+      }
+    ]
+  },
+  {
+    "id": "inner-026",
+    "category": "Inner Worlds",
+    "title": "Growing Up Too Fast",
+    "prompt": "Some of us had to become adults early — parenting a sibling, managing a parent's moods, holding it together. If that was you, what did you skip, and how does it echo now?",
+    "followups": [
+      "What part of you never got to be a carefree child?",
+      "How can I help that younger part feel safe now?"
+    ],
+    "spark": "Therapists use the term 'parentification' for children who take on adult emotional roles before they're ready.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Adult Children of Emotionally Immature Parents — Lindsay Gibson",
+        "url": "https://www.goodreads.com/search?q=Adult+Children+of+Emotionally+Immature+Parents+Lindsay+Gibson"
+      },
+      {
+        "type": "article",
+        "label": "parentification effects on adults",
+        "url": "https://news.google.com/search?q=parentification+childhood+effects+adults"
+      },
+      {
+        "type": "video",
+        "label": "parentified child explained",
+        "url": "https://www.youtube.com/results?search_query=parentification+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-027",
+    "category": "Inner Worlds",
+    "title": "The You That Endures",
+    "prompt": "We fall in love with a person at one moment and keep loving them as they change. Which parts of you feel most constant across your life, and which have transformed the most?",
+    "followups": [
+      "What part of you do you hope never changes?",
+      "What have you outgrown that I might still expect from you?"
+    ],
+    "spark": "Psychologists describe the 'end-of-history illusion' — our tendency to underestimate how much we'll keep changing.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The end-of-history illusion",
+        "url": "https://en.wikipedia.org/wiki/End-of-history_illusion"
+      },
+      {
+        "type": "video",
+        "label": "how much do people change over time",
+        "url": "https://www.youtube.com/results?search_query=do+people+change+over+time+psychology"
+      },
+      {
+        "type": "article",
+        "label": "identity change across adulthood",
+        "url": "https://news.google.com/search?q=identity+change+adulthood+psychology"
+      }
+    ]
+  },
+  {
+    "id": "inner-028",
+    "category": "Inner Worlds",
+    "title": "Money, Safety, and Worth",
+    "prompt": "Money is rarely just money — it tangles with safety, worth, freedom, and control. What did money mean in your childhood, and what feeling do you chase or fear through it now?",
+    "followups": [
+      "When do you feel most financially anxious, and what's underneath it?",
+      "How does money quietly show up in how we treat each other?"
+    ],
+    "spark": "Financial therapists find that our earliest 'money scripts' form by around age seven and quietly steer adult behavior.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "article",
+        "label": "childhood money scripts",
+        "url": "https://news.google.com/search?q=money+scripts+childhood+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "The emotions behind money",
+        "url": "https://www.google.com/search?q=psychology+of+money+emotions+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-029",
+    "category": "Inner Worlds",
+    "title": "The Apology You Never Got",
+    "prompt": "Sometimes what haunts us is an apology that never came. Is there one you're still waiting for, and how does carrying it affect the way you trust?",
+    "followups": [
+      "What would that apology have made possible?",
+      "Is there a way to lay it down even without receiving it?"
+    ],
+    "spark": "Van der Kolk notes that unresolved hurt keeps the nervous system braced, as if the threat were ongoing.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "healing without the apology you deserve",
+        "url": "https://www.youtube.com/results?search_query=healing+without+an+apology"
+      },
+      {
+        "type": "podcast",
+        "label": "Forgiveness and letting go",
+        "url": "https://www.google.com/search?q=forgiveness+letting+go+psychology+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-030",
+    "category": "Inner Worlds",
+    "title": "How You Say I'm Sorry",
+    "prompt": "Repair matters more than never rupturing. When you've hurt me, how do you tend to make it right — and does your way of apologizing actually reach me?",
+    "followups": [
+      "What does a real apology need to include for you to feel it?",
+      "Where do our repair styles clash?"
+    ],
+    "spark": "Gottman's research shows that successful couples aren't conflict-free — they're skilled at repair.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Seven Principles for Making Marriage Work — John Gottman",
+        "url": "https://www.goodreads.com/search?q=The+Seven+Principles+for+Making+Marriage+Work+John+Gottman"
+      },
+      {
+        "type": "video",
+        "label": "Gottman repair attempts",
+        "url": "https://www.youtube.com/results?search_query=Gottman+repair+attempts+relationships"
+      },
+      {
+        "type": "person",
+        "label": "John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      }
+    ]
+  },
+  {
+    "id": "inner-031",
+    "category": "Inner Worlds",
+    "title": "The Child You Still Carry",
+    "prompt": "Many therapies speak of an 'inner child' — the younger self whose feelings still surface in us. What is your inner child most afraid of, and what does she or he most want to hear?",
+    "followups": [
+      "When does your inner child show up in our fights?",
+      "What phrase would soothe that younger you?"
+    ],
+    "spark": "The concept of the 'inner child' runs from Jung's 'divine child' archetype to modern trauma and inner-child work.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The inner child concept",
+        "url": "https://en.wikipedia.org/wiki/Inner_child"
+      },
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "inner child healing explained",
+        "url": "https://www.youtube.com/results?search_query=inner+child+healing+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-032",
+    "category": "Inner Worlds",
+    "title": "What You Envy",
+    "prompt": "Envy is an uncomfortable but honest compass — it points at what we secretly want. Whom or what do you envy, and what does that reveal about a need of yours?",
+    "followups": [
+      "Have you ever envied something about me?",
+      "What would it look like to move toward what you envy instead of resenting it?"
+    ],
+    "spark": "Jung saw uncomfortable emotions like envy as messengers from the shadow, pointing to disowned desires.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "article",
+        "label": "what envy reveals about you",
+        "url": "https://news.google.com/search?q=psychology+of+envy+what+it+reveals"
+      },
+      {
+        "type": "video",
+        "label": "envy as a signal psychology",
+        "url": "https://www.youtube.com/results?search_query=envy+signal+psychology"
+      }
+    ]
+  },
+  {
+    "id": "inner-033",
+    "category": "Inner Worlds",
+    "title": "Words That Shaped You",
+    "prompt": "A single sentence from childhood can echo for decades. What words were said to you that you still carry — for better or worse — and how do they shape what you need to hear now?",
+    "followups": [
+      "What words from me land the hardest, good or bad?",
+      "What have you always wished someone would say to you?"
+    ],
+    "spark": "Chapman names 'words of affirmation' a love language precisely because, for some, spoken words carry the most weight of all.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "words of affirmation love language",
+        "url": "https://www.youtube.com/results?search_query=words+of+affirmation+love+language"
+      },
+      {
+        "type": "article",
+        "label": "how childhood words shape adults",
+        "url": "https://news.google.com/search?q=childhood+words+shape+adult+self+esteem"
+      }
+    ]
+  },
+  {
+    "id": "inner-034",
+    "category": "Inner Worlds",
+    "title": "The Feeling of Home",
+    "prompt": "Home is less a place than a feeling of belonging. When in your life have you felt most 'at home,' and what were the ingredients?",
+    "followups": [
+      "Do you feel at home with me? When most, and when least?",
+      "What would make our relationship feel more like home?"
+    ],
+    "spark": "Attachment researchers describe a secure partner as a 'safe haven' to return to and a 'secure base' to venture from.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "safe haven secure base relationships",
+        "url": "https://www.youtube.com/results?search_query=safe+haven+secure+base+relationship"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "inner-035",
+    "category": "Inner Worlds",
+    "title": "When You Disappear",
+    "prompt": "Some people cope by vanishing — emotionally checking out, going numb, dissociating. Do you ever 'leave' while your body stays? What pulls you back?",
+    "followups": [
+      "How can I tell when you've gone somewhere else?",
+      "What helps you feel present again?"
+    ],
+    "spark": "Van der Kolk describes dissociation as the mind's way of surviving what feels unbearable — 'knowing and not knowing at the same time.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Dissociation in psychology",
+        "url": "https://en.wikipedia.org/wiki/Dissociation_(psychology)"
+      },
+      {
+        "type": "video",
+        "label": "dissociation explained trauma",
+        "url": "https://www.youtube.com/results?search_query=dissociation+explained+trauma"
+      }
+    ]
+  },
+  {
+    "id": "inner-036",
+    "category": "Inner Worlds",
+    "title": "Your Definition of Strength",
+    "prompt": "We inherit ideas about what strength means — stoicism, endurance, never needing help. What does strength mean to you, and has that definition ever cost you connection?",
+    "followups": [
+      "Where did you learn what a 'strong' person does?",
+      "Could needing me ever be a form of strength?"
+    ],
+    "spark": "Brown argues that letting ourselves be seen — vulnerability — is not weakness but 'our most accurate measure of courage.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "vulnerability is not weakness",
+        "url": "https://www.youtube.com/results?search_query=vulnerability+is+strength+Brené+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-037",
+    "category": "Inner Worlds",
+    "title": "The Secret You Almost Told",
+    "prompt": "There may be something about your inner life you've circled but never quite shared. Without forcing it, what is a truth about you that you'd like me to know more fully?",
+    "followups": [
+      "What's kept you from saying it until now?",
+      "What do you hope I'll do with it once you have?"
+    ],
+    "spark": "Research on self-disclosure shows that gradually sharing deeper truths is one of the most reliable ways couples build intimacy.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "self-disclosure and intimacy",
+        "url": "https://news.google.com/search?q=self+disclosure+intimacy+relationships"
+      },
+      {
+        "type": "video",
+        "label": "self-disclosure builds intimacy",
+        "url": "https://www.youtube.com/results?search_query=self+disclosure+intimacy+relationships"
+      },
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-038",
+    "category": "Inner Worlds",
+    "title": "When You Aren't Chosen",
+    "prompt": "Rejection touches an old nerve in all of us. Think of a time you weren't chosen — for a job, a friendship, a love. What did it confirm or teach you about yourself?",
+    "followups": [
+      "How does that old rejection shape how you read me?",
+      "What do you need to hear when you feel unchosen?"
+    ],
+    "spark": "Neuroscience shows that social rejection activates some of the same brain regions as physical pain.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The neuroscience of social rejection",
+        "url": "https://en.wikipedia.org/wiki/Social_rejection"
+      },
+      {
+        "type": "article",
+        "label": "why rejection hurts brain",
+        "url": "https://news.google.com/search?q=why+rejection+hurts+brain+science"
+      },
+      {
+        "type": "video",
+        "label": "why rejection feels like pain",
+        "url": "https://www.youtube.com/results?search_query=why+rejection+hurts+neuroscience"
+      }
+    ]
+  },
+  {
+    "id": "inner-039",
+    "category": "Inner Worlds",
+    "title": "Your Role in Groups",
+    "prompt": "In any group we tend to slip into a role — the peacemaker, the clown, the responsible one, the rebel. Which is yours, and what does it protect you from?",
+    "followups": [
+      "Do you play that same role with me?",
+      "What would happen if you set the role down?"
+    ],
+    "spark": "Family systems theory suggests we each absorb a 'role' in childhood that we carry, unconsciously, into every group we join.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Family systems theory",
+        "url": "https://en.wikipedia.org/wiki/Family_therapy"
+      },
+      {
+        "type": "video",
+        "label": "family roles we play",
+        "url": "https://www.youtube.com/results?search_query=family+roles+psychology"
+      },
+      {
+        "type": "article",
+        "label": "childhood family roles adults",
+        "url": "https://news.google.com/search?q=childhood+family+roles+adulthood"
+      }
+    ]
+  },
+  {
+    "id": "inner-040",
+    "category": "Inner Worlds",
+    "title": "What Silence Means to You",
+    "prompt": "Silence can feel like peace or like punishment, depending on what we learned. When I go quiet, what story does your mind tell? And what does your own silence usually mean?",
+    "followups": [
+      "What kind of silence between us feels good to you?",
+      "How can we tell a loving silence from a cold one?"
+    ],
+    "spark": "For anxious partners, silence often reads as threat; for avoidant partners, it can be relief — a classic attachment mismatch.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "silent treatment vs healthy space",
+        "url": "https://www.youtube.com/results?search_query=silent+treatment+vs+healthy+space"
+      },
+      {
+        "type": "podcast",
+        "label": "What silence means in couples",
+        "url": "https://www.google.com/search?q=silence+in+relationships+meaning+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-041",
+    "category": "Inner Worlds",
+    "title": "Your Relationship With Control",
+    "prompt": "Control often grows in soil where things once felt chaotic. Where do you most need control, where can you let go, and what does each reveal about your history?",
+    "followups": [
+      "When does my need for control clash with yours?",
+      "What would you have to trust to loosen your grip?"
+    ],
+    "spark": "Trauma researchers note that a hunger for control is a common, understandable legacy of early unpredictability.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "article",
+        "label": "need for control and childhood",
+        "url": "https://news.google.com/search?q=need+for+control+childhood+trauma"
+      },
+      {
+        "type": "video",
+        "label": "control and anxiety psychology",
+        "url": "https://www.youtube.com/results?search_query=control+anxiety+psychology+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-042",
+    "category": "Inner Worlds",
+    "title": "The Compliments You Give",
+    "prompt": "How we praise others often reveals what we value or crave ourselves. What do you most often admire in people, and is that the very thing you long to be told?",
+    "followups": [
+      "What do you wish I noticed and named more often?",
+      "What's a compliment you've been meaning to give me?"
+    ],
+    "spark": "Chapman observes that people who give words of affirmation generously are often the ones who most need to receive them.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "giving vs receiving love languages",
+        "url": "https://www.youtube.com/results?search_query=giving+receiving+love+language"
+      },
+      {
+        "type": "article",
+        "label": "what compliments reveal about you",
+        "url": "https://news.google.com/search?q=what+compliments+reveal+about+giver"
+      }
+    ]
+  },
+  {
+    "id": "inner-043",
+    "category": "Inner Worlds",
+    "title": "The Fraud Feeling",
+    "prompt": "Impostor feelings — the sense that you're faking it and will be found out — are astonishingly common. Where in your life do you feel like a fraud, and does it touch how worthy of love you feel?",
+    "followups": [
+      "Do you ever feel like a fraud with me?",
+      "What would it mean to believe you've genuinely earned your place?"
+    ],
+    "spark": "Studies suggest that up to 70 percent of people experience impostor feelings at some point in their lives.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Impostor syndrome",
+        "url": "https://en.wikipedia.org/wiki/Impostor_syndrome"
+      },
+      {
+        "type": "video",
+        "label": "impostor syndrome explained",
+        "url": "https://www.youtube.com/results?search_query=impostor+syndrome+explained"
+      },
+      {
+        "type": "article",
+        "label": "impostor syndrome and relationships",
+        "url": "https://news.google.com/search?q=impostor+syndrome+relationships+self+worth"
+      }
+    ]
+  },
+  {
+    "id": "inner-044",
+    "category": "Inner Worlds",
+    "title": "The Dream That Repeats",
+    "prompt": "Jung saw dreams as messages from the unconscious. Is there a dream — or a kind of dream — that recurs for you? What might it be trying to say?",
+    "followups": [
+      "Do I ever appear in your dreams? How?",
+      "What feeling do you wake up with, and does it follow you into the day?"
+    ],
+    "spark": "Jung wrote, 'The dream is a little hidden door in the innermost and most secret recesses of the soul.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Man and His Symbols — Carl Jung",
+        "url": "https://www.goodreads.com/search?q=Man+and+His+Symbols+Carl+Jung"
+      },
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung on dreams and the unconscious",
+        "url": "https://www.youtube.com/results?search_query=Jung+dreams+unconscious+meaning"
+      }
+    ]
+  },
+  {
+    "id": "inner-045",
+    "category": "Inner Worlds",
+    "title": "Your Threshold for Closeness",
+    "prompt": "Everyone has a sweet spot between intimacy and independence, and it differs by person and by day. Where's yours right now, and how do you know when you've had too much or too little closeness?",
+    "followups": [
+      "How can we honor both our thresholds without one feeling rejected?",
+      "What's a sign you need more space, and one that you need more closeness?"
+    ],
+    "spark": "Levine and Heller stress that neither craving closeness nor needing space is wrong — trouble comes when partners can't read each other's dials.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "closeness and autonomy in relationships",
+        "url": "https://www.youtube.com/results?search_query=closeness+autonomy+balance+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "Intimacy and independence",
+        "url": "https://www.google.com/search?q=intimacy+independence+couples+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-046",
+    "category": "Inner Worlds",
+    "title": "The Feeling You Can't Name",
+    "prompt": "Sometimes a mood settles over us and we can't say what it is. When that happens to you, how do you handle the not-knowing, and can you let me be near it?",
+    "followups": [
+      "Would you rather I ask questions or just stay quietly close?",
+      "What helps you find words for a fuzzy feeling?"
+    ],
+    "spark": "Psychologists call the ability to name emotions precisely 'emotional granularity' — and it's linked to better coping and health.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Emotional granularity",
+        "url": "https://en.wikipedia.org/wiki/Emotional_granularity"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "naming your emotions granularity",
+        "url": "https://www.youtube.com/results?search_query=emotional+granularity+naming+feelings"
+      }
+    ]
+  },
+  {
+    "id": "inner-047",
+    "category": "Inner Worlds",
+    "title": "When Others Praise You",
+    "prompt": "Notice your reaction when others praise your partner — pride, insecurity, joy, comparison. What comes up for you, and what does it reveal about your own self-image?",
+    "followups": [
+      "Do you ever compare yourself to me? In what ways?",
+      "How can we celebrate each other without it feeling like competition?"
+    ],
+    "spark": "Self-image research shows we often measure ourselves most sharply against the people closest to us.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "social comparison in couples",
+        "url": "https://news.google.com/search?q=social+comparison+relationships+self+esteem"
+      },
+      {
+        "type": "video",
+        "label": "comparison and self-worth",
+        "url": "https://www.youtube.com/results?search_query=social+comparison+self+worth+psychology"
+      },
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      }
+    ]
+  },
+  {
+    "id": "inner-048",
+    "category": "Inner Worlds",
+    "title": "The Hardest Boundary",
+    "prompt": "Boundaries protect what matters, but many of us learned that saying no risks love. Which boundary is hardest for you to set, and what do you fear will happen if you do?",
+    "followups": [
+      "Have you ever swallowed a 'no' with me to keep the peace?",
+      "How can I make it safe for you to set limits?"
+    ],
+    "spark": "Brown teaches that 'the most compassionate people are also the most boundaried' — clear limits and kindness go together.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atlas of the Heart — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Atlas+of+the+Heart+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "Brené Brown on boundaries",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+boundaries+compassion"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-049",
+    "category": "Inner Worlds",
+    "title": "Your Earliest Memory of Love",
+    "prompt": "What is the first moment you can remember feeling truly loved? Describe it in detail — who, where, what it felt like — and notice what it taught you love should be.",
+    "followups": [
+      "How does that early picture shape what you expect from me?",
+      "What's missing from that picture that you still long for?"
+    ],
+    "spark": "Van der Kolk emphasizes that our earliest experiences of being cared for become the felt blueprint for all later intimacy.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "early experiences shape adult love",
+        "url": "https://www.youtube.com/results?search_query=early+attachment+shapes+adult+love"
+      },
+      {
+        "type": "article",
+        "label": "first memories of love psychology",
+        "url": "https://news.google.com/search?q=earliest+memory+of+love+attachment"
+      }
+    ]
+  },
+  {
+    "id": "inner-050",
+    "category": "Inner Worlds",
+    "title": "The Part That Sabotages",
+    "prompt": "Sometimes we undo the very good we've built — picking a fight when things are calm, pulling back when we're close. Do you recognize a self-sabotaging pattern, and what is it protecting you from?",
+    "followups": [
+      "When does self-sabotage tend to strike between us?",
+      "What would it feel like to let something good simply stay good?"
+    ],
+    "spark": "Therapists note that self-sabotage often flares when intimacy exceeds what our nervous system learned to trust.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "self-sabotage in relationships",
+        "url": "https://www.youtube.com/results?search_query=self+sabotage+relationships+psychology"
+      },
+      {
+        "type": "podcast",
+        "label": "Why we sabotage love",
+        "url": "https://www.google.com/search?q=why+we+self+sabotage+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-051",
+    "category": "Inner Worlds",
+    "title": "How You Grieve",
+    "prompt": "We each grieve differently — loudly, privately, slowly, by staying busy. How do you carry loss, and how would you want me to be with you in it?",
+    "followups": [
+      "Is there a grief you're still carrying that I don't fully see?",
+      "What comforts you when you're mourning, and what makes it worse?"
+    ],
+    "spark": "Grief researchers stress there is no single 'right' sequence — the tidy stages are a rough map, not a rule.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The five stages of grief",
+        "url": "https://en.wikipedia.org/wiki/Five_stages_of_grief"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "how people grieve differently",
+        "url": "https://www.youtube.com/results?search_query=how+people+grieve+differently"
+      }
+    ]
+  },
+  {
+    "id": "inner-052",
+    "category": "Inner Worlds",
+    "title": "The Approval You Chase",
+    "prompt": "Whose approval, even now, do you find yourself performing for — a parent, a peer, an imagined critic? How does that chase shape the choices you make?",
+    "followups": [
+      "Do you ever perform for my approval? Where?",
+      "What would you do differently if you stopped needing it?"
+    ],
+    "spark": "Jung believed that living for others' approval keeps the persona in charge and the true self in exile.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "article",
+        "label": "people pleasing and self-worth",
+        "url": "https://news.google.com/search?q=people+pleasing+approval+seeking+psychology"
+      },
+      {
+        "type": "video",
+        "label": "chasing approval psychology",
+        "url": "https://www.youtube.com/results?search_query=seeking+approval+psychology+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-053",
+    "category": "Inner Worlds",
+    "title": "Being Truly Seen",
+    "prompt": "To be 'seen' is to feel that someone perceives who you really are. When have you felt most seen in your life, and what did that person do?",
+    "followups": [
+      "When do you feel most seen by me — and most invisible?",
+      "What part of you still longs to be noticed?"
+    ],
+    "spark": "Sue Johnson frames the core attachment question as: 'Are you there for me? Do you see me? Do I matter to you?'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "feeling seen in relationships",
+        "url": "https://www.youtube.com/results?search_query=feeling+seen+and+known+relationships"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "inner-054",
+    "category": "Inner Worlds",
+    "title": "The Emotions You Were Allowed",
+    "prompt": "Every family permits some feelings and forbids others — maybe anger was fine but sadness wasn't, or vice versa. Which emotions were welcome in your home, and which did you learn to hide?",
+    "followups": [
+      "Which of your emotions still feels forbidden with me?",
+      "How can we make room for the feelings you were taught to swallow?"
+    ],
+    "spark": "Psychologists call the rules families teach about emotion 'display rules' — and we carry them for decades.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Emotional display rules",
+        "url": "https://en.wikipedia.org/wiki/Display_rules"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "family rules about emotions",
+        "url": "https://www.youtube.com/results?search_query=family+display+rules+emotions"
+      }
+    ]
+  },
+  {
+    "id": "inner-055",
+    "category": "Inner Worlds",
+    "title": "Your Relationship With Your Body",
+    "prompt": "Van der Kolk insists healing runs through the body, not around it. How do you relate to your body — as home, enemy, stranger, ally? And how does that affect intimacy?",
+    "followups": [
+      "What helps you feel more at home in your body?",
+      "How can I be a safe presence for your body?"
+    ],
+    "spark": "Van der Kolk writes, 'The body keeps the score: if the memory of trauma is encoded in the body, then we must let the body tell its story.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "healing trauma through the body",
+        "url": "https://www.youtube.com/results?search_query=healing+trauma+through+the+body+van+der+Kolk"
+      },
+      {
+        "type": "person",
+        "label": "Bessel van der Kolk",
+        "url": "https://en.wikipedia.org/wiki/Bessel_van_der_Kolk"
+      }
+    ]
+  },
+  {
+    "id": "inner-056",
+    "category": "Inner Worlds",
+    "title": "The Fear Under Jealousy",
+    "prompt": "Jealousy is rarely about a rival; it's usually about a fear — of not being enough, of being replaceable, of loss. When jealousy visits you, what is it really afraid of?",
+    "followups": [
+      "What can I do to soothe the fear beneath your jealousy?",
+      "How do we tell healthy signal from old wound?"
+    ],
+    "spark": "Attachment researchers see jealousy as an alarm from the attachment system — a signal to protect a vital bond.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "the fear beneath jealousy",
+        "url": "https://www.youtube.com/results?search_query=psychology+of+jealousy+attachment"
+      },
+      {
+        "type": "article",
+        "label": "understanding jealousy attachment",
+        "url": "https://news.google.com/search?q=jealousy+attachment+fear+relationships"
+      }
+    ]
+  },
+  {
+    "id": "inner-057",
+    "category": "Inner Worlds",
+    "title": "Your Voice After Failure",
+    "prompt": "The voice we use after a mistake reveals a lot. When you fail, are you a harsh coach or a kind one — and where did that voice come from?",
+    "followups": [
+      "Have you noticed how I talk to myself when I mess up?",
+      "What would change if you failed with self-compassion instead?"
+    ],
+    "spark": "Neff's research shows that self-compassion after failure leads to more resilience and motivation than self-criticism does.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "Kristin Neff self-compassion vs self-esteem",
+        "url": "https://www.youtube.com/results?search_query=Kristin+Neff+self+compassion+failure"
+      },
+      {
+        "type": "person",
+        "label": "Kristin Neff",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Neff"
+      }
+    ]
+  },
+  {
+    "id": "inner-058",
+    "category": "Inner Worlds",
+    "title": "Who You Fear Becoming",
+    "prompt": "Sometimes we're haunted by a future self we dread — bitter like a relative, absent like a parent, lost like a former self. Who are you afraid of becoming, and what are you doing to steer away?",
+    "followups": [
+      "Do you ever fear I'll turn into someone? Who?",
+      "How can we help each other become who we actually want to be?"
+    ],
+    "spark": "Jung warned that whatever we refuse to face consciously tends to return, unbidden, as fate.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung what you resist persists",
+        "url": "https://www.youtube.com/results?search_query=Jung+what+we+resist+persists+shadow"
+      },
+      {
+        "type": "article",
+        "label": "fear of becoming your parents",
+        "url": "https://news.google.com/search?q=fear+of+becoming+your+parents+psychology"
+      }
+    ]
+  },
+  {
+    "id": "inner-059",
+    "category": "Inner Worlds",
+    "title": "How You Self-Soothe",
+    "prompt": "We all have private rituals and strategies for regulating fear — lists, planning, food, distraction, control, humor. What are yours, and are they serving you now?",
+    "followups": [
+      "Which of your coping habits do I sometimes misread?",
+      "How can I support your soothing without taking it over?"
+    ],
+    "spark": "Van der Kolk highlights that self-regulation — from breath to movement to safe connection — is the foundation of recovery.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "self-regulation nervous system",
+        "url": "https://www.youtube.com/results?search_query=nervous+system+regulation+techniques"
+      },
+      {
+        "type": "podcast",
+        "label": "Coping and self-soothing",
+        "url": "https://www.google.com/search?q=self+soothing+coping+strategies+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-060",
+    "category": "Inner Worlds",
+    "title": "Words for Your Younger Self",
+    "prompt": "Picture yourself at ten, or fifteen, or twenty. What do you now understand about that younger you that they desperately needed to hear?",
+    "followups": [
+      "What was that younger you most afraid of?",
+      "How can I love the version of you that still carries that fear?"
+    ],
+    "spark": "Inner-child work suggests that speaking kindly to our younger selves can quiet fears we've carried for decades.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "The inner child concept",
+        "url": "https://en.wikipedia.org/wiki/Inner_child"
+      },
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "letter to your younger self healing",
+        "url": "https://www.youtube.com/results?search_query=letter+to+younger+self+inner+child"
+      }
+    ]
+  },
+  {
+    "id": "inner-061",
+    "category": "Inner Worlds",
+    "title": "Where You Feel Not Enough",
+    "prompt": "The 'not enough' story is one of the most common human aches — not smart, attractive, successful, or lovable enough. Where does yours live, and how loud is it lately?",
+    "followups": [
+      "When does the 'not enough' story get triggered with me?",
+      "What do you need to hear when it's shouting?"
+    ],
+    "spark": "Brown calls ours a 'scarcity culture' obsessed with never being or having enough — and names it a chief enemy of connection.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Daring Greatly — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Daring+Greatly+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "Brené Brown scarcity never enough",
+        "url": "https://www.youtube.com/results?search_query=Brené+Brown+scarcity+never+enough"
+      },
+      {
+        "type": "person",
+        "label": "Brené Brown",
+        "url": "https://en.wikipedia.org/wiki/Brené_Brown"
+      }
+    ]
+  },
+  {
+    "id": "inner-062",
+    "category": "Inner Worlds",
+    "title": "Your Attachment to Independence",
+    "prompt": "For some, self-reliance is a proud identity — and also a wall. How attached are you to needing no one, and where did you learn that needing others is dangerous?",
+    "followups": [
+      "When is it hardest to let me help you?",
+      "What would it feel like to depend on me, just a little more?"
+    ],
+    "spark": "Levine and Heller call the belief that self-sufficiency is superior a myth — securely attached people actually depend on each other freely.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "interdependence vs independence relationships",
+        "url": "https://www.youtube.com/results?search_query=interdependence+vs+independence+relationships"
+      },
+      {
+        "type": "article",
+        "label": "myth of self-sufficiency attachment",
+        "url": "https://news.google.com/search?q=self+sufficiency+myth+attachment"
+      }
+    ]
+  },
+  {
+    "id": "inner-063",
+    "category": "Inner Worlds",
+    "title": "The Emotion You Perform",
+    "prompt": "Sometimes we display a feeling we don't fully feel — cheerfulness to reassure, calm to avoid conflict. Which emotion do you most often perform, and what real feeling hides behind it?",
+    "followups": [
+      "When have you performed 'fine' with me?",
+      "How can I invite the real feeling out without prying?"
+    ],
+    "spark": "Sociologist Arlie Hochschild coined 'emotional labor' for the work of managing feelings we don't actually feel.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Emotional labor",
+        "url": "https://en.wikipedia.org/wiki/Emotional_labor"
+      },
+      {
+        "type": "person",
+        "label": "Arlie Russell Hochschild",
+        "url": "https://en.wikipedia.org/wiki/Arlie_Russell_Hochschild"
+      },
+      {
+        "type": "video",
+        "label": "emotional labor explained",
+        "url": "https://www.youtube.com/results?search_query=emotional+labor+explained+relationships"
+      }
+    ]
+  },
+  {
+    "id": "inner-064",
+    "category": "Inner Worlds",
+    "title": "What Betrayal Taught You",
+    "prompt": "Betrayal reshapes how we trust. Without needing every detail, how has being let down changed the way you open — or guard — yourself?",
+    "followups": [
+      "What helps you feel safe enough to trust again?",
+      "Is there a guard you keep up with me that you'd like to lower?"
+    ],
+    "spark": "Van der Kolk notes that broken trust keeps the brain's threat-detection system on high alert, scanning for the next betrayal.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "rebuilding trust after betrayal",
+        "url": "https://www.youtube.com/results?search_query=rebuilding+trust+after+betrayal"
+      },
+      {
+        "type": "podcast",
+        "label": "Trust and betrayal in couples",
+        "url": "https://www.google.com/search?q=trust+betrayal+relationships+repair+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-065",
+    "category": "Inner Worlds",
+    "title": "Your Idea of Goodness",
+    "prompt": "We each carry a private standard for goodness, often absorbed young. What does being a 'good person' require in your book, and does that standard ever weigh you down?",
+    "followups": [
+      "Where does your standard for goodness feel too heavy?",
+      "How do our definitions of 'good' differ?"
+    ],
+    "spark": "Jung suggested that an overly rigid pursuit of goodness can push our disowned parts deeper into the shadow.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung persona and moral perfection",
+        "url": "https://www.youtube.com/results?search_query=Jung+shadow+moral+perfection"
+      },
+      {
+        "type": "article",
+        "label": "moral perfectionism and guilt",
+        "url": "https://news.google.com/search?q=moral+perfectionism+guilt+psychology"
+      }
+    ]
+  },
+  {
+    "id": "inner-066",
+    "category": "Inner Worlds",
+    "title": "The Kindness That Undoes You",
+    "prompt": "Sometimes unexpected gentleness cracks us open more than any hardship. When has someone's kindness moved you deeply — and why do you think it landed so hard?",
+    "followups": [
+      "What kindness from me has stayed with you?",
+      "Why is tenderness sometimes harder to receive than criticism?"
+    ],
+    "spark": "Trauma therapists observe that for those braced against hurt, unexpected kindness can be the very thing that finally breaks the dam.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "why kindness makes us cry",
+        "url": "https://www.youtube.com/results?search_query=why+kindness+makes+us+cry+psychology"
+      },
+      {
+        "type": "article",
+        "label": "receiving kindness and vulnerability",
+        "url": "https://news.google.com/search?q=receiving+kindness+vulnerability"
+      }
+    ]
+  },
+  {
+    "id": "inner-067",
+    "category": "Inner Worlds",
+    "title": "Your Relationship With Time Alone",
+    "prompt": "Solitude nourishes some and unsettles others. What does being alone stir in you — peace, restlessness, dread, freedom — and what does that say about your inner world?",
+    "followups": [
+      "How do you feel when I'm away for a while?",
+      "What's the difference for you between healthy solitude and lonely isolation?"
+    ],
+    "spark": "Jung believed that solitude is where the deeper work of the psyche happens — 'the loneliness of the way to oneself.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "book",
+        "label": "Man and His Symbols — Carl Jung",
+        "url": "https://www.goodreads.com/search?q=Man+and+His+Symbols+Carl+Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung solitude and self-discovery",
+        "url": "https://www.youtube.com/results?search_query=Jung+solitude+self+discovery"
+      }
+    ]
+  },
+  {
+    "id": "inner-068",
+    "category": "Inner Worlds",
+    "title": "The Gift That Meant Everything",
+    "prompt": "For some, a thoughtful gift says 'I know you' more than any words. What is a gift you've received that carried real meaning, and what made it matter so much?",
+    "followups": [
+      "Is receiving gifts a language you speak? How so?",
+      "What would a gift that truly 'got' you look like?"
+    ],
+    "spark": "Chapman clarifies that the gifts love language is about thoughtfulness and symbol, not price — the object stands in for being known.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "gifts love language explained",
+        "url": "https://www.youtube.com/results?search_query=gifts+love+language+explained"
+      },
+      {
+        "type": "article",
+        "label": "psychology of meaningful gifts",
+        "url": "https://news.google.com/search?q=psychology+of+meaningful+gifts+relationships"
+      }
+    ]
+  },
+  {
+    "id": "inner-069",
+    "category": "Inner Worlds",
+    "title": "What You Believe You Deserve",
+    "prompt": "Our sense of what we deserve quietly sets the ceiling on what we'll accept — in love, work, and rest. What do you believe you deserve, and is that belief generous or stingy toward you?",
+    "followups": [
+      "Do you think you deserve the love you're getting? Why or why not?",
+      "Where do you settle for less than you'd want for me?"
+    ],
+    "spark": "Self-worth research finds that people often unconsciously accept treatment that matches their internal sense of what they merit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "self-worth and what we accept",
+        "url": "https://www.youtube.com/results?search_query=self+worth+what+we+accept+relationships"
+      },
+      {
+        "type": "article",
+        "label": "self-esteem and relationship standards",
+        "url": "https://news.google.com/search?q=self+esteem+relationship+standards"
+      }
+    ]
+  },
+  {
+    "id": "inner-070",
+    "category": "Inner Worlds",
+    "title": "Being Enough Today",
+    "prompt": "Set the past aside for a moment. Right now, in this season of your life, where do you feel genuinely at peace with who you are — and can you say it out loud?",
+    "followups": [
+      "What helped you arrive at that peace?",
+      "How can I help protect and grow it?"
+    ],
+    "spark": "Neff distinguishes self-esteem (based on judging ourselves favorably) from self-compassion (being kind to ourselves regardless).",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "self-compassion vs self-esteem",
+        "url": "https://www.youtube.com/results?search_query=self+compassion+vs+self+esteem+Neff"
+      },
+      {
+        "type": "person",
+        "label": "Kristin Neff",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Neff"
+      }
+    ]
+  },
+  {
+    "id": "inner-071",
+    "category": "Inner Worlds",
+    "title": "How You Were Praised",
+    "prompt": "Whether we were praised for effort or for being 'smart' or 'good' shapes how we handle challenge and worth. What were you praised for as a child, and how does it echo now?",
+    "followups": [
+      "Do you crave a certain kind of praise from me?",
+      "What would you rather be valued for than you usually are?"
+    ],
+    "spark": "Carol Dweck's research shows that praising effort rather than fixed traits builds a more resilient, growth-oriented self.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "person",
+        "label": "Carol Dweck",
+        "url": "https://en.wikipedia.org/wiki/Carol_Dweck"
+      },
+      {
+        "type": "video",
+        "label": "Carol Dweck growth mindset praise",
+        "url": "https://www.youtube.com/results?search_query=Carol+Dweck+praise+effort+mindset"
+      }
+    ]
+  },
+  {
+    "id": "inner-072",
+    "category": "Inner Worlds",
+    "title": "Wound Into Strength",
+    "prompt": "Sometimes our deepest hurt becomes our greatest gift — the abandoned child grows fiercely loyal, the overlooked one becomes deeply attentive. Which of your wounds has quietly become a strength?",
+    "followups": [
+      "How does that transformed wound show up in how you love me?",
+      "What did it cost you to build that strength?"
+    ],
+    "spark": "Jung wrote that 'there is no coming to consciousness without pain' — our struggles are often where our depth is forged.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "post-traumatic growth explained",
+        "url": "https://www.youtube.com/results?search_query=post+traumatic+growth+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-073",
+    "category": "Inner Worlds",
+    "title": "Your Nervous System's Default",
+    "prompt": "Under stress, bodies default to fight, flight, freeze, or fawn. Which is your go-to, how does it feel from the inside, and how can I recognize it in you?",
+    "followups": [
+      "What helps bring you back to calm once you're triggered?",
+      "How do our stress responses collide or complement?"
+    ],
+    "spark": "Van der Kolk explains that these survival responses are automatic and bodily — not choices, and not signs of weakness.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The fight-or-flight response",
+        "url": "https://en.wikipedia.org/wiki/Fight-or-flight_response"
+      },
+      {
+        "type": "video",
+        "label": "fight flight freeze fawn explained",
+        "url": "https://www.youtube.com/results?search_query=fight+flight+freeze+fawn+explained"
+      }
+    ]
+  },
+  {
+    "id": "inner-074",
+    "category": "Inner Worlds",
+    "title": "The Grace You Withhold",
+    "prompt": "We often extend patience to others that we deny ourselves. Where are you hardest on yourself, and what would it be like to offer that part the grace you give me?",
+    "followups": [
+      "What would you say to a friend in your exact situation?",
+      "How can I gently remind you to be kinder to yourself?"
+    ],
+    "spark": "Neff's core practice is simple: in a hard moment, ask, 'What would I say to a dear friend?' — then say it to yourself.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Self-Compassion — Kristin Neff",
+        "url": "https://www.goodreads.com/search?q=Self-Compassion+Kristin+Neff"
+      },
+      {
+        "type": "video",
+        "label": "self-compassion break practice",
+        "url": "https://www.youtube.com/results?search_query=self+compassion+break+Kristin+Neff"
+      },
+      {
+        "type": "person",
+        "label": "Kristin Neff",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Neff"
+      }
+    ]
+  },
+  {
+    "id": "inner-075",
+    "category": "Inner Worlds",
+    "title": "What You're Still Becoming",
+    "prompt": "Identity isn't fixed; we're always in progress. Who are you in the middle of becoming right now, and how does that unfolding self want to be loved?",
+    "followups": [
+      "What emerging part of you feels most fragile?",
+      "How can I make room for who you're turning into?"
+    ],
+    "spark": "Jung saw the self as a lifelong project — 'the privilege of a lifetime is to become who you truly are.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "video",
+        "label": "Jung becoming who you are",
+        "url": "https://www.youtube.com/results?search_query=Jung+become+who+you+truly+are"
+      },
+      {
+        "type": "book",
+        "label": "Man and His Symbols — Carl Jung",
+        "url": "https://www.goodreads.com/search?q=Man+and+His+Symbols+Carl+Jung"
+      }
+    ]
+  },
+  {
+    "id": "inner-076",
+    "category": "Inner Worlds",
+    "title": "The Emotional Inheritance",
+    "prompt": "We inherit more than genes — we inherit our family's unspoken emotional patterns and unhealed pain. What emotional legacy did you receive, and which parts do you want to pass on or end with you?",
+    "followups": [
+      "What pattern from your family do you fear repeating with me?",
+      "What would it mean to be the one who breaks a cycle?"
+    ],
+    "spark": "Research on 'intergenerational trauma' suggests that unresolved pain can echo across generations until someone consciously interrupts it.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Intergenerational trauma",
+        "url": "https://en.wikipedia.org/wiki/Transgenerational_trauma"
+      },
+      {
+        "type": "book",
+        "label": "The Body Keeps the Score — Bessel van der Kolk",
+        "url": "https://www.goodreads.com/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+      },
+      {
+        "type": "video",
+        "label": "breaking generational trauma cycles",
+        "url": "https://www.youtube.com/results?search_query=breaking+generational+trauma+cycle"
+      }
+    ]
+  },
+  {
+    "id": "inner-077",
+    "category": "Inner Worlds",
+    "title": "Acts of Love You Notice",
+    "prompt": "For some, love is best proved by doing — the filled gas tank, the handled chore, the quiet solving of a problem. How much does 'acts of service' speak to you, and which acts land deepest?",
+    "followups": [
+      "What thing I do makes you feel most cared for?",
+      "Is there a small act you've been wishing for but haven't asked?"
+    ],
+    "spark": "Chapman's 'acts of service' language rests on the idea that, for some, doing the dishes really can be a love letter.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The 5 Love Languages — Gary Chapman",
+        "url": "https://www.goodreads.com/search?q=The+5+Love+Languages+Gary+Chapman"
+      },
+      {
+        "type": "video",
+        "label": "acts of service love language",
+        "url": "https://www.youtube.com/results?search_query=acts+of+service+love+language+explained"
+      },
+      {
+        "type": "article",
+        "label": "acts of service in relationships",
+        "url": "https://news.google.com/search?q=acts+of+service+love+relationships"
+      }
+    ]
+  },
+  {
+    "id": "inner-078",
+    "category": "Inner Worlds",
+    "title": "The Question You Avoid",
+    "prompt": "Somewhere inside, there may be a question you've hesitated to ask because the answer scares you. If you trust that I'll stay, what would you finally ask?",
+    "followups": [
+      "What made it feel unsafe to ask until now?",
+      "What answer are you most afraid of, and least?"
+    ],
+    "spark": "Sue Johnson found that most relationship distress boils down to one unasked question: 'Are you there for me when I need you?'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Hold Me Tight — Sue Johnson",
+        "url": "https://www.goodreads.com/search?q=Hold+Me+Tight+Sue+Johnson"
+      },
+      {
+        "type": "video",
+        "label": "Sue Johnson attachment question",
+        "url": "https://www.youtube.com/results?search_query=Sue+Johnson+are+you+there+for+me"
+      },
+      {
+        "type": "person",
+        "label": "Sue Johnson (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/Sue_Johnson_(psychologist)"
+      }
+    ]
+  },
+  {
+    "id": "inner-079",
+    "category": "Inner Worlds",
+    "title": "When Love Feels Unfamiliar",
+    "prompt": "If you grew up with love that was inconsistent or conditional, steady love can feel strange — even suspicious. Does calm, reliable love ever feel unfamiliar to you? What do you do with that discomfort?",
+    "followups": [
+      "Do you ever brace for the other shoe to drop with me?",
+      "How can I help steady love start to feel like home?"
+    ],
+    "spark": "Levine and Heller note that secure love can feel 'boring' or 'off' to those wired for drama — until the nervous system relearns safety.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Attached — Amir Levine and Rachel Heller",
+        "url": "https://www.goodreads.com/search?q=Attached+Amir+Levine+and+Rachel+Heller"
+      },
+      {
+        "type": "video",
+        "label": "why healthy love feels boring anxious attachment",
+        "url": "https://www.youtube.com/results?search_query=why+healthy+love+feels+boring+attachment"
+      },
+      {
+        "type": "podcast",
+        "label": "Getting used to secure love",
+        "url": "https://www.google.com/search?q=getting+used+to+secure+love+podcast"
+      }
+    ]
+  },
+  {
+    "id": "inner-080",
+    "category": "Inner Worlds",
+    "title": "The Whole of You",
+    "prompt": "After all these questions inward, step back. What do you most want me to understand about your inner world — the whole tender, complicated, still-becoming truth of you?",
+    "followups": [
+      "What have these conversations helped you see about yourself?",
+      "What do you now know about me that you didn't before?"
+    ],
+    "spark": "Jung believed wholeness, not perfection, is the goal: 'I'd rather be whole than good.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Carl Jung",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "type": "book",
+        "label": "Rising Strong — Brené Brown",
+        "url": "https://www.goodreads.com/search?q=Rising+Strong+Brené+Brown"
+      },
+      {
+        "type": "video",
+        "label": "wholeness over perfection Jung",
+        "url": "https://www.youtube.com/results?search_query=Jung+wholeness+not+perfection"
+      }
+    ]
+  }
+]

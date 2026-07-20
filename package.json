@@ -1,0 +1,12 @@
+{
+  "name": "deeptalk",
+  "version": "1.0.0",
+  "description": "A question a day, for two — a daily discussion-prompt site for couples.",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "node scripts/check-remaining.js",
+    "serve": "node -e \"const h=require('http'),f=require('fs'),p=require('path');h.createServer((q,s)=>{let u=q.url.split('?')[0];if(u==='/')u='/index.html';const fp=p.join(process.cwd(),decodeURIComponent(u));f.readFile(fp,(e,d)=>{if(e){s.writeHead(404);s.end('404')}else{const t={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json'}[p.extname(fp)]||'text/plain';s.writeHead(200,{'content-type':t});s.end(d)}})}).listen(8080,()=>console.log('DeepTalk → http://localhost:8080'))\""
+  },
+  "license": "MIT"
+}

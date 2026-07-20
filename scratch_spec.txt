@@ -1,0 +1,33 @@
+You are generating content for "DeepTalk", a beautiful daily discussion-prompt web app for couples (like premium relationship flash cards). Write a JSON array of EXACTLY 80 objects to the file: {PATH}
+Write ONLY valid JSON to that file — no markdown fences, no comments, no trailing commas.
+
+Each object MUST follow this schema exactly:
+{
+  "id": "{SLUG}-001",
+  "category": "{CATEGORY_NAME}",
+  "title": "2-5 word evocative title",
+  "prompt": "One rich, open-ended discussion question for a couple to discuss together (1-3 sentences). Warm, specific, thought-provoking. Never yes/no.",
+  "followups": ["2-3 shorter follow-up questions that go deeper"],
+  "spark": "One sentence: an interesting fact, a quote (attributed), a statistic, or a provocation that opens the conversation.",
+  "resources": [ 2-4 resource objects ]
+}
+Each resource: {"type": one of book|video|wikipedia|article|podcast|person|instagram, "label": "short human label", "url": "..."}
+
+CRITICAL — to guarantee NO broken links, build URLs with these patterns (URL-encode spaces as +):
+- book:      https://www.goodreads.com/search?q=TITLE+AUTHOR
+- video:     https://www.youtube.com/results?search_query=QUERY
+- podcast:   https://www.google.com/search?q=QUERY+podcast
+- article:   https://news.google.com/search?q=QUERY
+- instagram: https://www.instagram.com/explore/tags/TAG/   (tag lowercase, no spaces)
+- person:    https://en.wikipedia.org/wiki/Full_Name       (REAL notable people only; underscores for spaces)
+- wikipedia: https://en.wikipedia.org/wiki/Article_Title    (REAL articles you are confident exist; underscores for spaces)
+Prefer the search-style URLs (goodreads/youtube/news/google) — they always resolve. Only use direct wikipedia/person URLs for very well-known topics/people.
+
+QUALITY RULES:
+- All 80 prompts must be DISTINCT in theme and wording. No repetition, no templated filler.
+- Vary the emotional tone across the set: tender, playful, challenging, reflective, curious.
+- Make each one feel worth talking about for 20+ minutes.
+- Weave in the source books/thinkers listed for your category where it feels natural.
+- ids sequential zero-padded: {SLUG}-001 ... {SLUG}-080.
+
+After writing the file, reply with only: DONE {SLUG} <count>

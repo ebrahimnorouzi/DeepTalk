@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "growth-001",
+    "category": "Growth & Habits",
+    "title": "The 1% Bet",
+    "prompt": "If you each got just 1% better at one thing every day for a year, what would you want that one thing to be, and how would our life together look different by next summer?",
+    "followups": [
+      "Which of us is better at showing up on the small days?",
+      "What tiny habit could we start this week and actually keep?"
+    ],
+    "spark": "James Clear argues that habits are the compound interest of self-improvement: 1% better every day is roughly 37x better over a year.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "James Clear atomic habits talk",
+        "url": "https://www.youtube.com/results?search_query=James+Clear+atomic+habits+talk"
+      },
+      {
+        "type": "instagram",
+        "label": "#atomichabits",
+        "url": "https://www.instagram.com/explore/tags/atomichabits/"
+      }
+    ]
+  },
+  {
+    "id": "growth-002",
+    "category": "Growth & Habits",
+    "title": "Fixed or Growing",
+    "prompt": "When something is hard for you, do you tend to think 'I'm just not good at this' or 'I can't do this yet'? Where did that voice come from, and how does it show up in our relationship?",
+    "followups": [
+      "When have you watched me get stuck in a fixed mindset?",
+      "What's one area where you've grown the most since we met?"
+    ],
+    "spark": "Carol Dweck found that adding the single word 'yet' to 'I can't do this' measurably changes how people persist through difficulty.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "person",
+        "label": "Carol Dweck",
+        "url": "https://en.wikipedia.org/wiki/Carol_Dweck"
+      },
+      {
+        "type": "video",
+        "label": "Carol Dweck the power of yet",
+        "url": "https://www.youtube.com/results?search_query=Carol+Dweck+power+of+yet+TED"
+      }
+    ]
+  },
+  {
+    "id": "growth-003",
+    "category": "Growth & Habits",
+    "title": "Guarding the Deep Hours",
+    "prompt": "When in the day do each of us do our clearest, most focused thinking, and how could we protect that time for each other instead of interrupting it?",
+    "followups": [
+      "When am I most distractible, and how does that affect you?",
+      "What would a 'do not disturb' agreement between us look like?"
+    ],
+    "spark": "Cal Newport defines deep work as focused, undistracted concentration that pushes your abilities to their limit — and calls it increasingly rare and increasingly valuable.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "person",
+        "label": "Cal Newport",
+        "url": "https://en.wikipedia.org/wiki/Cal_Newport"
+      },
+      {
+        "type": "podcast",
+        "label": "Cal Newport deep questions",
+        "url": "https://www.google.com/search?q=Cal+Newport+deep+questions+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-004",
+    "category": "Growth & Habits",
+    "title": "The Cue Behind the Craving",
+    "prompt": "Think of a habit you wish you didn't have. What usually triggers it — a time, a place, a feeling, or a person — and what reward are you really chasing when you give in?",
+    "followups": [
+      "What craving is underneath that habit?",
+      "How could I help you interrupt the cue instead of the craving?"
+    ],
+    "spark": "Charles Duhigg describes every habit as a loop of cue, routine, and reward — and says you can only change a habit by keeping the cue and reward but swapping the routine.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "video",
+        "label": "habit loop cue routine reward",
+        "url": "https://www.youtube.com/results?search_query=habit+loop+cue+routine+reward+Duhigg"
+      },
+      {
+        "type": "wikipedia",
+        "label": "The Power of Habit",
+        "url": "https://en.wikipedia.org/wiki/The_Power_of_Habit"
+      }
+    ]
+  },
+  {
+    "id": "growth-005",
+    "category": "Growth & Habits",
+    "title": "Systems Over Goals",
+    "prompt": "James Clear says you don't rise to the level of your goals, you fall to the level of your systems. What's one goal we keep 'wanting' but have never built a system for?",
+    "followups": [
+      "What system could replace willpower for us?",
+      "Where are we relying on motivation that keeps running out?"
+    ],
+    "spark": "You do not rise to the level of your goals; you fall to the level of your systems. — James Clear",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "building habit systems couples",
+        "url": "https://news.google.com/search?q=building+habit+systems+relationships"
+      },
+      {
+        "type": "instagram",
+        "label": "#habitstacking",
+        "url": "https://www.instagram.com/explore/tags/habitstacking/"
+      }
+    ]
+  },
+  {
+    "id": "growth-006",
+    "category": "Growth & Habits",
+    "title": "Our Keystone Habit",
+    "prompt": "Some single habits ripple out and change everything else — like how exercising can improve sleep, mood, and even how you eat. What one keystone habit could reshape our whole week?",
+    "followups": [
+      "Which of your good habits pulls the others along?",
+      "What would change downstream if we nailed that one thing?"
+    ],
+    "spark": "Duhigg calls habits that trigger widespread change 'keystone habits' — for many people, exercise is the classic example that quietly upgrades everything else.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Keystone habit",
+        "url": "https://en.wikipedia.org/wiki/The_Power_of_Habit"
+      },
+      {
+        "type": "podcast",
+        "label": "keystone habits explained",
+        "url": "https://www.google.com/search?q=keystone+habits+explained+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-007",
+    "category": "Growth & Habits",
+    "title": "Becoming, Not Achieving",
+    "prompt": "Instead of asking what we want to achieve this year, what if we asked who we want to become? What kind of people do we want to be by this time next year?",
+    "followups": [
+      "What identity are you quietly trying to grow into?",
+      "How can I love who you're becoming, not just who you are?"
+    ],
+    "spark": "Clear reframes habits as votes for the type of person you wish to become — every action is a small ballot cast for a future identity.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "identity based habits",
+        "url": "https://www.youtube.com/results?search_query=identity+based+habits+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "becoming your best self couples",
+        "url": "https://news.google.com/search?q=becoming+your+best+self+as+a+couple"
+      }
+    ]
+  },
+  {
+    "id": "growth-008",
+    "category": "Growth & Habits",
+    "title": "The Two-Minute Start",
+    "prompt": "Procrastination often dies the moment we shrink a task to two minutes. What's something you've been putting off that we could break down together right now?",
+    "followups": [
+      "What makes that task feel so heavy?",
+      "How could I make starting easier for you?"
+    ],
+    "spark": "Clear's two-minute rule: scale any new habit down until it takes two minutes or less — 'read before bed' becomes 'read one page.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "two minute rule habits",
+        "url": "https://www.youtube.com/results?search_query=two+minute+rule+habits"
+      },
+      {
+        "type": "podcast",
+        "label": "beating procrastination",
+        "url": "https://www.google.com/search?q=beating+procrastination+science+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-009",
+    "category": "Growth & Habits",
+    "title": "Discipline and Delight",
+    "prompt": "One of us probably leans toward planning and the other toward spontaneity. How do those two instincts help and frustrate each other, and where's the sweet spot?",
+    "followups": [
+      "When has your spontaneity rescued my rigidity?",
+      "When has my discipline saved your day?"
+    ],
+    "spark": "Aristotle argued that excellence is not an act but a habit — yet a life of pure discipline with no play can quietly starve a relationship.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "article",
+        "label": "structure vs spontaneity relationships",
+        "url": "https://news.google.com/search?q=structure+vs+spontaneity+in+relationships"
+      },
+      {
+        "type": "instagram",
+        "label": "#slowliving",
+        "url": "https://www.instagram.com/explore/tags/slowliving/"
+      }
+    ]
+  },
+  {
+    "id": "growth-010",
+    "category": "Growth & Habits",
+    "title": "The Environment Wins",
+    "prompt": "Clear says environment shapes behavior more than motivation does. What's one thing we could rearrange in our home to make a good habit obvious and a bad one invisible?",
+    "followups": [
+      "Where is our space fighting our goals?",
+      "What could we put on the counter or hide in a drawer?"
+    ],
+    "spark": "Environment is the invisible hand that shapes human behavior. — James Clear",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "design your environment habits",
+        "url": "https://www.youtube.com/results?search_query=design+your+environment+for+good+habits"
+      },
+      {
+        "type": "instagram",
+        "label": "#minimalism",
+        "url": "https://www.instagram.com/explore/tags/minimalism/"
+      }
+    ]
+  },
+  {
+    "id": "growth-011",
+    "category": "Growth & Habits",
+    "title": "The Body We Share",
+    "prompt": "How do we want to feel in our bodies at 70, and what are we doing today that our future selves will thank us for — or regret?",
+    "followups": [
+      "What does 'healthy' actually mean to you?",
+      "How can we make movement something we do together, not alone?"
+    ],
+    "spark": "Research on 'blue zones' — the world's longest-lived communities — found that daily natural movement, not the gym, is a shared trait.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Blue Zones — Dan Buettner",
+        "url": "https://www.goodreads.com/search?q=The+Blue+Zones+Dan+Buettner"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Blue zone",
+        "url": "https://en.wikipedia.org/wiki/Blue_zone"
+      },
+      {
+        "type": "video",
+        "label": "blue zones longevity habits",
+        "url": "https://www.youtube.com/results?search_query=blue+zones+longevity+habits"
+      }
+    ]
+  },
+  {
+    "id": "growth-012",
+    "category": "Growth & Habits",
+    "title": "The Marathon Not the Sprint",
+    "prompt": "When we start something new — a diet, a savings plan, a routine — do we tend to go all-in and burn out, or start small and last? What's our real pattern?",
+    "followups": [
+      "What have we quit that we wish we'd stuck with?",
+      "How could we build in rest so we don't crash?"
+    ],
+    "spark": "Kaizen — the Japanese philosophy of continuous small improvement — beat many aggressive overhauls precisely because it never asked for heroics.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Kaizen",
+        "url": "https://en.wikipedia.org/wiki/Kaizen"
+      },
+      {
+        "type": "article",
+        "label": "why big resolutions fail",
+        "url": "https://news.google.com/search?q=why+new+year+resolutions+fail"
+      },
+      {
+        "type": "podcast",
+        "label": "sustainable habit change",
+        "url": "https://www.google.com/search?q=sustainable+habit+change+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-013",
+    "category": "Growth & Habits",
+    "title": "Learning Out Loud",
+    "prompt": "What's something you're curious to learn but have never given yourself permission to try? What if we learned it — or something new — side by side?",
+    "followups": [
+      "What did you love learning as a kid?",
+      "What's stopping you from being a beginner again?"
+    ],
+    "spark": "Studies on adult learning show that we retain far more when we learn socially — teaching or learning with another person beats solo study.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Make It Stick — Peter Brown",
+        "url": "https://www.goodreads.com/search?q=Make+It+Stick+Peter+Brown"
+      },
+      {
+        "type": "video",
+        "label": "learning new skills as an adult",
+        "url": "https://www.youtube.com/results?search_query=learning+new+skills+as+an+adult"
+      },
+      {
+        "type": "instagram",
+        "label": "#lifelonglearning",
+        "url": "https://www.instagram.com/explore/tags/lifelonglearning/"
+      }
+    ]
+  },
+  {
+    "id": "growth-014",
+    "category": "Growth & Habits",
+    "title": "The Comparison Trap",
+    "prompt": "When do you catch yourself measuring our life against other couples online? What would change if the only comparison that mattered was who we were a year ago?",
+    "followups": [
+      "Whose highlight reel gets under your skin?",
+      "How can we celebrate our own progress more?"
+    ],
+    "spark": "Theodore Roosevelt is often credited with the line 'comparison is the thief of joy' — and social scientists have since linked social comparison to lower life satisfaction.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Theodore Roosevelt",
+        "url": "https://en.wikipedia.org/wiki/Theodore_Roosevelt"
+      },
+      {
+        "type": "article",
+        "label": "social comparison happiness",
+        "url": "https://news.google.com/search?q=social+comparison+and+happiness"
+      },
+      {
+        "type": "instagram",
+        "label": "#comparisonisthethiefofjoy",
+        "url": "https://www.instagram.com/explore/tags/comparisonisthethiefofjoy/"
+      }
+    ]
+  },
+  {
+    "id": "growth-015",
+    "category": "Growth & Habits",
+    "title": "The Accountability Pact",
+    "prompt": "Would you want me to hold you accountable to your goals — and if so, how? Where's the line between encouragement and nagging for you?",
+    "followups": [
+      "What does support feel like versus pressure?",
+      "How do you want me to respond when you slip?"
+    ],
+    "spark": "One study on goal-setting found that people who sent weekly progress reports to a friend achieved significantly more than those who kept goals private.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "accountability partners goals research",
+        "url": "https://news.google.com/search?q=accountability+partners+goal+achievement+study"
+      },
+      {
+        "type": "video",
+        "label": "accountability partner benefits",
+        "url": "https://www.youtube.com/results?search_query=accountability+partner+benefits"
+      },
+      {
+        "type": "podcast",
+        "label": "accountability and goals",
+        "url": "https://www.google.com/search?q=accountability+and+goals+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-016",
+    "category": "Growth & Habits",
+    "title": "Motion vs Action",
+    "prompt": "Clear distinguishes 'being in motion' — planning, researching, prepping — from taking real action. Where in our life are we busy being in motion but never actually starting?",
+    "followups": [
+      "What are we over-planning?",
+      "What's one thing we could just do imperfectly this week?"
+    ],
+    "spark": "Clear warns that 'motion' feels productive but never produces a result — you can be in motion for years and never begin.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "motion vs action James Clear",
+        "url": "https://www.youtube.com/results?search_query=motion+vs+action+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "overplanning and inaction",
+        "url": "https://news.google.com/search?q=overplanning+procrastination"
+      }
+    ]
+  },
+  {
+    "id": "growth-017",
+    "category": "Growth & Habits",
+    "title": "The Willpower Myth",
+    "prompt": "We often blame ourselves for lacking willpower, but Duhigg found willpower is more like a muscle that tires. When are our days designed to drain it, and how could we protect it?",
+    "followups": [
+      "When is your willpower strongest and weakest?",
+      "What decisions could we automate to save our energy?"
+    ],
+    "spark": "Duhigg reports that willpower is the single most important keystone habit for individual success — and that it depletes like a muscle over the day.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Ego depletion",
+        "url": "https://en.wikipedia.org/wiki/Ego_depletion"
+      },
+      {
+        "type": "video",
+        "label": "willpower is a muscle",
+        "url": "https://www.youtube.com/results?search_query=willpower+muscle+depletion"
+      }
+    ]
+  },
+  {
+    "id": "growth-018",
+    "category": "Growth & Habits",
+    "title": "Morning Architecture",
+    "prompt": "If you designed the perfect first hour of your day with no guilt and no rush, what would be in it — and what's actually in it now?",
+    "followups": [
+      "What steals your mornings right now?",
+      "How could our mornings set us up instead of stressing us out?"
+    ],
+    "spark": "Many high performers protect their mornings fiercely — Cal Newport schedules his hardest deep work before the world wakes up and starts making demands.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "video",
+        "label": "morning routine science",
+        "url": "https://www.youtube.com/results?search_query=morning+routine+science"
+      },
+      {
+        "type": "instagram",
+        "label": "#morningroutine",
+        "url": "https://www.instagram.com/explore/tags/morningroutine/"
+      }
+    ]
+  },
+  {
+    "id": "growth-019",
+    "category": "Growth & Habits",
+    "title": "The Goal We Never Say Out Loud",
+    "prompt": "Is there an ambition you've kept quiet because it feels too big, too selfish, or too likely to fail? What would it mean to say it out loud to me right now?",
+    "followups": [
+      "What's the fear wrapped around that dream?",
+      "How can I help you take the first real step?"
+    ],
+    "spark": "Psychologists find that naming a goal to a supportive partner increases both commitment and the odds of following through.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "sharing goals with partner",
+        "url": "https://news.google.com/search?q=sharing+goals+with+your+partner"
+      },
+      {
+        "type": "video",
+        "label": "big audacious goals",
+        "url": "https://www.youtube.com/results?search_query=big+hairy+audacious+goals"
+      },
+      {
+        "type": "podcast",
+        "label": "ambition and relationships",
+        "url": "https://www.google.com/search?q=ambition+and+relationships+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-020",
+    "category": "Growth & Habits",
+    "title": "Rest as a Skill",
+    "prompt": "We treat productivity as a skill but rarely treat rest as one. What does true rest look like for each of us, and are we actually getting it?",
+    "followups": [
+      "When did you last feel genuinely restored?",
+      "How can we protect each other's downtime?"
+    ],
+    "spark": "Cal Newport argues that deliberate rest is not laziness — the mind consolidates insight during downtime, making rest part of the work itself.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Rest — Alex Soojung-Kim Pang",
+        "url": "https://www.goodreads.com/search?q=Rest+Alex+Pang"
+      },
+      {
+        "type": "article",
+        "label": "importance of rest productivity",
+        "url": "https://news.google.com/search?q=importance+of+rest+and+recovery"
+      },
+      {
+        "type": "instagram",
+        "label": "#restisproductive",
+        "url": "https://www.instagram.com/explore/tags/restisproductive/"
+      }
+    ]
+  },
+  {
+    "id": "growth-021",
+    "category": "Growth & Habits",
+    "title": "Temptation Bundling",
+    "prompt": "Clear suggests pairing something you should do with something you want to do — like only listening to your favorite podcast while walking. What could we bundle together to make a good habit irresistible?",
+    "followups": [
+      "What treat could we attach to a chore?",
+      "What do we love that we could tie to something hard?"
+    ],
+    "spark": "'Temptation bundling' comes from behavioral economist Katy Milkman: people exercised more when they could only enjoy a favorite audiobook at the gym.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "How to Change — Katy Milkman",
+        "url": "https://www.goodreads.com/search?q=How+to+Change+Katy+Milkman"
+      },
+      {
+        "type": "person",
+        "label": "Katy Milkman",
+        "url": "https://en.wikipedia.org/wiki/Katy_Milkman"
+      },
+      {
+        "type": "video",
+        "label": "temptation bundling explained",
+        "url": "https://www.youtube.com/results?search_query=temptation+bundling+explained"
+      }
+    ]
+  },
+  {
+    "id": "growth-022",
+    "category": "Growth & Habits",
+    "title": "The Habit That Made Us",
+    "prompt": "Look back at the small daily thing that shaped who you are today — the practice, ritual, or discipline. What is it, and would you want us to pass it on?",
+    "followups": [
+      "What habit did you inherit from your family?",
+      "What one practice do you never want to lose?"
+    ],
+    "spark": "Duhigg tells the story of how a single new habit rippled outward to transform entire companies and lives — small routines, enormous consequences.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "video",
+        "label": "habits that changed my life",
+        "url": "https://www.youtube.com/results?search_query=small+habits+that+changed+my+life"
+      },
+      {
+        "type": "podcast",
+        "label": "the habits that shaped us",
+        "url": "https://www.google.com/search?q=habits+that+shaped+who+you+are+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-023",
+    "category": "Growth & Habits",
+    "title": "Failing Forward",
+    "prompt": "Dweck says people with a growth mindset see failure as information, not identity. What's a recent failure of yours that actually taught you something worth keeping?",
+    "followups": [
+      "What did that failure teach you about yourself?",
+      "How do we talk to each other after we mess up?"
+    ],
+    "spark": "In one study, Dweck found children praised for effort chose harder challenges, while those praised for being 'smart' avoided risks to protect the label.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "person",
+        "label": "Carol Dweck",
+        "url": "https://en.wikipedia.org/wiki/Carol_Dweck"
+      },
+      {
+        "type": "video",
+        "label": "praise effort not intelligence",
+        "url": "https://www.youtube.com/results?search_query=praise+effort+not+intelligence+Dweck"
+      }
+    ]
+  },
+  {
+    "id": "growth-024",
+    "category": "Growth & Habits",
+    "title": "The Screens Between Us",
+    "prompt": "How much of our attention goes to screens that could be going to each other? What would a shared agreement about phones look like without it feeling like a punishment?",
+    "followups": [
+      "When do phones pull us apart the most?",
+      "What hour or room could we make screen-free?"
+    ],
+    "spark": "Newport's 'digital minimalism' asks a radical question: does this technology serve something I deeply value, or just fill the silence?",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Digital Minimalism — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Digital+Minimalism+Cal+Newport"
+      },
+      {
+        "type": "article",
+        "label": "phones and relationships attention",
+        "url": "https://news.google.com/search?q=phubbing+phones+and+relationships"
+      },
+      {
+        "type": "instagram",
+        "label": "#digitalminimalism",
+        "url": "https://www.instagram.com/explore/tags/digitalminimalism/"
+      }
+    ]
+  },
+  {
+    "id": "growth-025",
+    "category": "Growth & Habits",
+    "title": "The Streak and the Slip",
+    "prompt": "Clear's rule is 'never miss twice.' When you break a streak, do you spiral or recover? How could we help each other bounce back after one bad day?",
+    "followups": [
+      "What usually happens after you slip once?",
+      "How can we make missing once feel survivable?"
+    ],
+    "spark": "Missing once is an accident. Missing twice is the start of a new habit. — James Clear",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "never miss twice rule",
+        "url": "https://www.youtube.com/results?search_query=never+miss+twice+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "habit recovery after slip",
+        "url": "https://news.google.com/search?q=recovering+from+a+broken+habit+streak"
+      }
+    ]
+  },
+  {
+    "id": "growth-026",
+    "category": "Growth & Habits",
+    "title": "Ambition and Contentment",
+    "prompt": "Can we be deeply ambitious and deeply content at the same time, or do they pull against each other? Where do each of us fall on that spectrum?",
+    "followups": [
+      "When does ambition make you anxious?",
+      "When does contentment tip into complacency?"
+    ],
+    "spark": "The Stoics distinguished between what we can control (our effort) and what we can't (the outcome) — a balm for restless ambition.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Meditations — Marcus Aurelius",
+        "url": "https://www.goodreads.com/search?q=Meditations+Marcus+Aurelius"
+      },
+      {
+        "type": "person",
+        "label": "Marcus Aurelius",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      },
+      {
+        "type": "article",
+        "label": "ambition and contentment balance",
+        "url": "https://news.google.com/search?q=balancing+ambition+and+contentment"
+      }
+    ]
+  },
+  {
+    "id": "growth-027",
+    "category": "Growth & Habits",
+    "title": "Reading Life Together",
+    "prompt": "If we read one book together this season and let it change how we live, what kind of book would it be — and who picks?",
+    "followups": [
+      "When did a book last change your mind?",
+      "What could a shared reading ritual look like for us?"
+    ],
+    "spark": "Couples who share a 'third thing' — a book, hobby, or project outside the relationship — often report feeling more connected, not less.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "video",
+        "label": "reading together as a couple",
+        "url": "https://www.youtube.com/results?search_query=reading+together+as+a+couple"
+      },
+      {
+        "type": "instagram",
+        "label": "#bookclub",
+        "url": "https://www.instagram.com/explore/tags/bookclub/"
+      }
+    ]
+  },
+  {
+    "id": "growth-028",
+    "category": "Growth & Habits",
+    "title": "The Fitness We'll Actually Do",
+    "prompt": "Forget the fitness we think we should want. What kind of movement would you genuinely look forward to, and could we build our health around joy instead of guilt?",
+    "followups": [
+      "What activity makes you forget you're exercising?",
+      "How can we make being active feel like play?"
+    ],
+    "spark": "Behavioral research shows that people stick with exercise they enjoy far longer than 'effective' workouts they dread — adherence beats intensity.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "enjoyable exercise adherence",
+        "url": "https://news.google.com/search?q=exercise+enjoyment+adherence+research"
+      },
+      {
+        "type": "video",
+        "label": "fun workouts for couples",
+        "url": "https://www.youtube.com/results?search_query=fun+workouts+for+couples"
+      },
+      {
+        "type": "instagram",
+        "label": "#movementismedicine",
+        "url": "https://www.instagram.com/explore/tags/movementismedicine/"
+      }
+    ]
+  },
+  {
+    "id": "growth-029",
+    "category": "Growth & Habits",
+    "title": "The Person You Admire",
+    "prompt": "Who is someone whose discipline or growth you deeply admire, and what specifically about how they live do you wish rubbed off on you?",
+    "followups": [
+      "What habit of theirs would you steal?",
+      "What's stopping you from starting it?"
+    ],
+    "spark": "Clear notes that we absorb the habits of the people around us — 'you become the average of the people you spend time with.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "who you surround yourself with",
+        "url": "https://www.youtube.com/results?search_query=you+are+the+average+of+the+five+people"
+      },
+      {
+        "type": "article",
+        "label": "role models and habits",
+        "url": "https://news.google.com/search?q=role+models+and+habit+formation"
+      }
+    ]
+  },
+  {
+    "id": "growth-030",
+    "category": "Growth & Habits",
+    "title": "The 'Should' List",
+    "prompt": "What's on your invisible list of things you feel you 'should' be doing? Which of those are truly yours, and which did you inherit from someone else?",
+    "followups": [
+      "Whose voice is behind that 'should'?",
+      "What could you cross off the list guilt-free?"
+    ],
+    "spark": "Author Greg McKeown calls this 'the disciplined pursuit of less' — essentialism is choosing the few things that matter and releasing the rest.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Essentialism — Greg McKeown",
+        "url": "https://www.goodreads.com/search?q=Essentialism+Greg+McKeown"
+      },
+      {
+        "type": "person",
+        "label": "Greg McKeown",
+        "url": "https://en.wikipedia.org/wiki/Greg_McKeown"
+      },
+      {
+        "type": "video",
+        "label": "essentialism less but better",
+        "url": "https://www.youtube.com/results?search_query=essentialism+less+but+better"
+      }
+    ]
+  },
+  {
+    "id": "growth-031",
+    "category": "Growth & Habits",
+    "title": "Growth Through Conflict",
+    "prompt": "Some of our biggest personal growth comes from our hardest arguments. What has fighting well — or badly — taught each of us about ourselves?",
+    "followups": [
+      "What does a fight reveal about your fears?",
+      "How have we grown up through conflict together?"
+    ],
+    "spark": "Relationship researcher John Gottman found it's not the absence of conflict but the repair afterward that predicts lasting couples.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "John Gottman",
+        "url": "https://en.wikipedia.org/wiki/John_Gottman"
+      },
+      {
+        "type": "video",
+        "label": "gottman repair after conflict",
+        "url": "https://www.youtube.com/results?search_query=gottman+repair+attempts"
+      },
+      {
+        "type": "article",
+        "label": "conflict and personal growth",
+        "url": "https://news.google.com/search?q=conflict+as+growth+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "growth-032",
+    "category": "Growth & Habits",
+    "title": "Deep Work at Home",
+    "prompt": "When one of us needs uninterrupted focus and the other needs connection, how do we honor both without resentment? What signals could we use?",
+    "followups": [
+      "How do you ask for space without hurting me?",
+      "What ritual could mark the end of focus time?"
+    ],
+    "spark": "Newport recommends 'shutdown rituals' — a clear end to work — so the mind can fully switch to presence and rest.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "person",
+        "label": "Cal Newport",
+        "url": "https://en.wikipedia.org/wiki/Cal_Newport"
+      },
+      {
+        "type": "article",
+        "label": "work life boundaries at home",
+        "url": "https://news.google.com/search?q=work+life+boundaries+working+from+home"
+      }
+    ]
+  },
+  {
+    "id": "growth-033",
+    "category": "Growth & Habits",
+    "title": "The Dream Not Yet Chased",
+    "prompt": "What's a version of your life you can still picture but haven't chased? Is it gone, on pause, or still possible — and how do I fit into it?",
+    "followups": [
+      "What would chasing it cost, and cost us?",
+      "What's the smallest step back toward it?"
+    ],
+    "spark": "Psychologist Anders Ericsson showed that expertise comes not from talent but from deliberate practice — meaning many 'closed doors' are simply unpracticed.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Peak — Anders Ericsson",
+        "url": "https://www.goodreads.com/search?q=Peak+Anders+Ericsson"
+      },
+      {
+        "type": "person",
+        "label": "Anders Ericsson",
+        "url": "https://en.wikipedia.org/wiki/Anders_Ericsson"
+      },
+      {
+        "type": "video",
+        "label": "deliberate practice explained",
+        "url": "https://www.youtube.com/results?search_query=deliberate+practice+explained"
+      }
+    ]
+  },
+  {
+    "id": "growth-034",
+    "category": "Growth & Habits",
+    "title": "Habits of the Heart",
+    "prompt": "Beyond exercise and productivity, what emotional habit would you like to build — more patience, quicker forgiveness, saying thank you? How could we practice it daily?",
+    "followups": [
+      "What emotional reflex would you like to rewire?",
+      "How can I cue that better version of you?"
+    ],
+    "spark": "Duhigg's habit loop applies to feelings too — gratitude, patience, and kindness can be built with the same cue-routine-reward mechanics as any habit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "article",
+        "label": "emotional habits gratitude",
+        "url": "https://news.google.com/search?q=building+emotional+habits+gratitude"
+      },
+      {
+        "type": "instagram",
+        "label": "#gratitudepractice",
+        "url": "https://www.instagram.com/explore/tags/gratitudepractice/"
+      }
+    ]
+  },
+  {
+    "id": "growth-035",
+    "category": "Growth & Habits",
+    "title": "The Comfort Zone Edge",
+    "prompt": "Growth lives just past comfort. Where are each of us playing it too safe right now, and what small brave thing could we try together this month?",
+    "followups": [
+      "Where has fear disguised itself as 'being practical'?",
+      "What scary thing could we do side by side?"
+    ],
+    "spark": "The psychologist Lev Vygotsky called the sweet spot for learning the 'zone of proximal development' — challenging enough to stretch, not so hard you drown.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Zone of proximal development",
+        "url": "https://en.wikipedia.org/wiki/Zone_of_proximal_development"
+      },
+      {
+        "type": "video",
+        "label": "comfort zone growth",
+        "url": "https://www.youtube.com/results?search_query=comfort+zone+growth+zone"
+      },
+      {
+        "type": "article",
+        "label": "stepping out of comfort zone",
+        "url": "https://news.google.com/search?q=stepping+out+of+your+comfort+zone"
+      }
+    ]
+  },
+  {
+    "id": "growth-036",
+    "category": "Growth & Habits",
+    "title": "Tracking What Matters",
+    "prompt": "Clear says 'what gets measured gets managed.' Is there something in our life — money, health, time together — that we'd both benefit from actually tracking?",
+    "followups": [
+      "What would tracking reveal that we're avoiding?",
+      "How do we track without becoming obsessive?"
+    ],
+    "spark": "In one classic study, simply asking people to record what they ate doubled their weight loss — measurement itself changes behavior.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "habit tracking benefits",
+        "url": "https://news.google.com/search?q=habit+tracking+benefits+research"
+      },
+      {
+        "type": "instagram",
+        "label": "#habittracker",
+        "url": "https://www.instagram.com/explore/tags/habittracker/"
+      }
+    ]
+  },
+  {
+    "id": "growth-037",
+    "category": "Growth & Habits",
+    "title": "The Learner's Ego",
+    "prompt": "Being a beginner means being bad at something in front of others. How comfortable are you being a novice, and does your ego get in the way of learning?",
+    "followups": [
+      "When did pride stop you from learning?",
+      "How can I make it safe for you to be a beginner with me?"
+    ],
+    "spark": "Dweck's research suggests a growth mindset makes people more willing to look foolish now for the sake of mastery later.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "video",
+        "label": "being a beginner again",
+        "url": "https://www.youtube.com/results?search_query=embracing+being+a+beginner"
+      },
+      {
+        "type": "article",
+        "label": "ego and learning",
+        "url": "https://news.google.com/search?q=ego+as+obstacle+to+learning"
+      }
+    ]
+  },
+  {
+    "id": "growth-038",
+    "category": "Growth & Habits",
+    "title": "The Energy Audit",
+    "prompt": "What in our week reliably drains us, and what reliably fills us up? What would happen if we did a little more of the second and a little less of the first?",
+    "followups": [
+      "What's the biggest energy leak in your week?",
+      "What always recharges you that we neglect?"
+    ],
+    "spark": "Time-use researchers find that people are notoriously bad at predicting what will make them happy — tracking energy beats guessing.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "energy management vs time management",
+        "url": "https://news.google.com/search?q=energy+management+not+time+management"
+      },
+      {
+        "type": "video",
+        "label": "manage your energy not time",
+        "url": "https://www.youtube.com/results?search_query=manage+your+energy+not+your+time"
+      },
+      {
+        "type": "podcast",
+        "label": "energy and productivity",
+        "url": "https://www.google.com/search?q=energy+management+productivity+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-039",
+    "category": "Growth & Habits",
+    "title": "Discipline as Love",
+    "prompt": "Sometimes the most loving thing is to encourage each other toward the hard, good choice. When has my discipline been a gift to you rather than a criticism?",
+    "followups": [
+      "When do you want me to push you?",
+      "When do you just need me to hold you?"
+    ],
+    "spark": "Author Jim Rohn framed it starkly: 'We must all suffer one of two things: the pain of discipline or the pain of regret.'",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Jim Rohn",
+        "url": "https://en.wikipedia.org/wiki/Jim_Rohn"
+      },
+      {
+        "type": "video",
+        "label": "discipline vs regret Jim Rohn",
+        "url": "https://www.youtube.com/results?search_query=discipline+pain+vs+regret+pain"
+      },
+      {
+        "type": "article",
+        "label": "supportive accountability love",
+        "url": "https://news.google.com/search?q=supportive+accountability+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "growth-040",
+    "category": "Growth & Habits",
+    "title": "The Skill We'd Teach Each Other",
+    "prompt": "What's something you're good at that you could teach me, and something I could teach you? What would it be like to be each other's students?",
+    "followups": [
+      "What have you always wanted me to teach you?",
+      "What could you patiently coach me through?"
+    ],
+    "spark": "The 'protégé effect' shows that teaching someone else is one of the most powerful ways to deepen your own mastery.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Learning by teaching",
+        "url": "https://en.wikipedia.org/wiki/Learning_by_teaching"
+      },
+      {
+        "type": "video",
+        "label": "protege effect learning by teaching",
+        "url": "https://www.youtube.com/results?search_query=protege+effect+learning+by+teaching"
+      },
+      {
+        "type": "instagram",
+        "label": "#learntogether",
+        "url": "https://www.instagram.com/explore/tags/learntogether/"
+      }
+    ]
+  },
+  {
+    "id": "growth-041",
+    "category": "Growth & Habits",
+    "title": "Future Self Letter",
+    "prompt": "If our future selves five years from now wrote us a letter about the habits we started today, what would we hope it said — and what might it warn us about?",
+    "followups": [
+      "What would future you thank us for?",
+      "What would future you beg us to change?"
+    ],
+    "spark": "Research on 'future self continuity' shows that people who feel connected to their future selves save more, exercise more, and procrastinate less.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "future self continuity research",
+        "url": "https://news.google.com/search?q=future+self+continuity+psychology"
+      },
+      {
+        "type": "video",
+        "label": "letter to your future self",
+        "url": "https://www.youtube.com/results?search_query=letter+to+your+future+self+exercise"
+      },
+      {
+        "type": "wikipedia",
+        "label": "Delayed gratification",
+        "url": "https://en.wikipedia.org/wiki/Delayed_gratification"
+      }
+    ]
+  },
+  {
+    "id": "growth-042",
+    "category": "Growth & Habits",
+    "title": "The Hard Thing Rule",
+    "prompt": "Angela Duckworth's family had a rule: you can quit, but not on a hard day, and you have to finish what you started. What's our version of pushing through versus knowing when to stop?",
+    "followups": [
+      "When is quitting wisdom, not weakness?",
+      "What are we tempted to quit on a hard day?"
+    ],
+    "spark": "Angela Duckworth found that 'grit' — passion and perseverance for long-term goals — predicted success better than talent or IQ.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Grit — Angela Duckworth",
+        "url": "https://www.goodreads.com/search?q=Grit+Angela+Duckworth"
+      },
+      {
+        "type": "person",
+        "label": "Angela Duckworth",
+        "url": "https://en.wikipedia.org/wiki/Angela_Duckworth"
+      },
+      {
+        "type": "video",
+        "label": "grit Angela Duckworth TED",
+        "url": "https://www.youtube.com/results?search_query=grit+Angela+Duckworth+TED"
+      }
+    ]
+  },
+  {
+    "id": "growth-043",
+    "category": "Growth & Habits",
+    "title": "Sleep as Foundation",
+    "prompt": "So much of who we are depends on how we sleep, yet it's often the first thing we sacrifice. How well do we sleep, and what habit is quietly stealing it?",
+    "followups": [
+      "What's the last thing you do before sleep?",
+      "How could we protect each other's rest?"
+    ],
+    "spark": "Neuroscientist Matthew Walker calls sleep the single most effective thing we can do to reset our brain and body health each day.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Why We Sleep — Matthew Walker",
+        "url": "https://www.goodreads.com/search?q=Why+We+Sleep+Matthew+Walker"
+      },
+      {
+        "type": "person",
+        "label": "Matthew Walker (scientist)",
+        "url": "https://en.wikipedia.org/wiki/Matthew_Walker_(scientist)"
+      },
+      {
+        "type": "video",
+        "label": "why we sleep Matthew Walker",
+        "url": "https://www.youtube.com/results?search_query=why+we+sleep+Matthew+Walker"
+      }
+    ]
+  },
+  {
+    "id": "growth-044",
+    "category": "Growth & Habits",
+    "title": "The Identity Vote",
+    "prompt": "Every small action is a vote for the kind of person you're becoming. What identity are your current habits voting for, and is it the one you actually want?",
+    "followups": [
+      "What would 'someone like you want to be' do next?",
+      "Which habit contradicts who you want to be?"
+    ],
+    "spark": "Every action you take is a vote for the type of person you wish to become. — James Clear",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "identity based habits explained",
+        "url": "https://www.youtube.com/results?search_query=identity+based+habits+explained"
+      },
+      {
+        "type": "article",
+        "label": "identity and habit change",
+        "url": "https://news.google.com/search?q=identity+based+habit+change"
+      }
+    ]
+  },
+  {
+    "id": "growth-045",
+    "category": "Growth & Habits",
+    "title": "The Unfinished Projects",
+    "prompt": "Our home and our minds are full of half-finished projects. Which one still matters, and which should we lovingly let die to free up space?",
+    "followups": [
+      "What are you keeping alive out of guilt?",
+      "What would finishing one thing feel like?"
+    ],
+    "spark": "Psychologists describe the 'Zeigarnik effect' — unfinished tasks nag at the mind and quietly drain attention until they're closed or released.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Zeigarnik effect",
+        "url": "https://en.wikipedia.org/wiki/Zeigarnik_effect"
+      },
+      {
+        "type": "video",
+        "label": "finishing what you start",
+        "url": "https://www.youtube.com/results?search_query=how+to+finish+what+you+start"
+      },
+      {
+        "type": "article",
+        "label": "letting go of projects",
+        "url": "https://news.google.com/search?q=letting+go+of+unfinished+projects"
+      }
+    ]
+  },
+  {
+    "id": "growth-046",
+    "category": "Growth & Habits",
+    "title": "Spontaneity on Purpose",
+    "prompt": "If we schedule spontaneity — a surprise day with no plan — does it stop being spontaneous, or is that the only way we'll ever do it? What would a 'blank day' look like?",
+    "followups": [
+      "When did we last do something completely unplanned?",
+      "What's stopping us from being more spontaneous?"
+    ],
+    "spark": "Psychologists find that novelty and surprise reactivate the same excitement circuits that fire in early romance — routine dulls them.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "novelty and relationships",
+        "url": "https://news.google.com/search?q=novelty+keeps+relationships+exciting"
+      },
+      {
+        "type": "video",
+        "label": "novelty relationships science",
+        "url": "https://www.youtube.com/results?search_query=novelty+in+relationships+science"
+      },
+      {
+        "type": "instagram",
+        "label": "#spontaneousadventures",
+        "url": "https://www.instagram.com/explore/tags/spontaneousadventures/"
+      }
+    ]
+  },
+  {
+    "id": "growth-047",
+    "category": "Growth & Habits",
+    "title": "The Habit We Enable",
+    "prompt": "Sometimes we unknowingly make it easier for each other's bad habits. Where might I be enabling something in you — or you in me — without meaning to?",
+    "followups": [
+      "What do I do that quietly feeds a bad habit of yours?",
+      "How could we help instead of enable?"
+    ],
+    "spark": "Duhigg shows that habits exist within social webs — the people around us can be either the cue or the cure.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "article",
+        "label": "enabling behavior relationships",
+        "url": "https://news.google.com/search?q=enabling+behavior+in+relationships"
+      },
+      {
+        "type": "podcast",
+        "label": "habits and social influence",
+        "url": "https://www.google.com/search?q=habits+and+social+influence+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-048",
+    "category": "Growth & Habits",
+    "title": "Making It Obvious",
+    "prompt": "The first law of behavior change is 'make it obvious.' What's one good habit we could make impossible to forget by putting it right in our path?",
+    "followups": [
+      "Where could we leave a visible cue?",
+      "What reminder actually works for you?"
+    ],
+    "spark": "Clear's first law of behavior change: make it obvious. A guitar left on a stand gets played; a guitar in the closet gathers dust.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "make it obvious habit cue",
+        "url": "https://www.youtube.com/results?search_query=make+it+obvious+habit+stacking"
+      },
+      {
+        "type": "instagram",
+        "label": "#habitcues",
+        "url": "https://www.instagram.com/explore/tags/habits/"
+      }
+    ]
+  },
+  {
+    "id": "growth-049",
+    "category": "Growth & Habits",
+    "title": "The Ambition Gap",
+    "prompt": "Do we share the same level of ambition, or does one of us dream bigger? How do we make room for both a striver and a savorer under one roof?",
+    "followups": [
+      "Does my ambition ever scare or exhaust you?",
+      "How do we honor two different speeds?"
+    ],
+    "spark": "Couples with mismatched ambition often thrive when they name it openly — resentment grows in the gap between unspoken expectations.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "mismatched ambition couples",
+        "url": "https://news.google.com/search?q=mismatched+ambition+in+relationships"
+      },
+      {
+        "type": "video",
+        "label": "ambition differences relationships",
+        "url": "https://www.youtube.com/results?search_query=different+ambition+levels+relationship"
+      },
+      {
+        "type": "podcast",
+        "label": "ambition and partnership",
+        "url": "https://www.google.com/search?q=ambition+and+partnership+podcast"
+      }
+    ]
+  },
+  {
+    "id": "growth-050",
+    "category": "Growth & Habits",
+    "title": "The Practice of Presence",
+    "prompt": "Being fully present is itself a skill we can build. When do you feel I'm truly here with you, and when am I somewhere else in my head?",
+    "followups": [
+      "What pulls you out of the present most?",
+      "What helps you drop back into the moment?"
+    ],
+    "spark": "Newport argues that a fragmented attention span, trained by constant switching, erodes our capacity for depth — in work and in love.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "video",
+        "label": "attention and presence",
+        "url": "https://www.youtube.com/results?search_query=training+your+attention+presence"
+      },
+      {
+        "type": "instagram",
+        "label": "#bepresent",
+        "url": "https://www.instagram.com/explore/tags/bepresent/"
+      }
+    ]
+  },
+  {
+    "id": "growth-051",
+    "category": "Growth & Habits",
+    "title": "The Reward We Choose",
+    "prompt": "How we reward ourselves shapes what we repeat. What reward would actually make a good habit stick for you — and are we accidentally rewarding the wrong things?",
+    "followups": [
+      "What reward genuinely motivates you?",
+      "What bad habit are we secretly rewarding?"
+    ],
+    "spark": "Duhigg's loop is incomplete without reward — the brain must feel a payoff, or the habit never locks in.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "video",
+        "label": "reward and habit formation",
+        "url": "https://www.youtube.com/results?search_query=reward+system+habit+formation"
+      },
+      {
+        "type": "article",
+        "label": "rewarding good habits",
+        "url": "https://news.google.com/search?q=how+to+reward+yourself+for+habits"
+      }
+    ]
+  },
+  {
+    "id": "growth-052",
+    "category": "Growth & Habits",
+    "title": "Our Shared Bucket List",
+    "prompt": "If we wrote down ten things we want to learn, do, or become before we're old, what would overlap — and what surprising thing would only be on one list?",
+    "followups": [
+      "What's on your list that I don't know about?",
+      "Which one could we start this year?"
+    ],
+    "spark": "Studies on shared goals find that couples who pursue meaningful projects together report higher relationship satisfaction than those who don't.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "shared goals couples satisfaction",
+        "url": "https://news.google.com/search?q=shared+goals+relationship+satisfaction"
+      },
+      {
+        "type": "video",
+        "label": "couples bucket list ideas",
+        "url": "https://www.youtube.com/results?search_query=couples+bucket+list+ideas"
+      },
+      {
+        "type": "instagram",
+        "label": "#bucketlist",
+        "url": "https://www.instagram.com/explore/tags/bucketlist/"
+      }
+    ]
+  },
+  {
+    "id": "growth-053",
+    "category": "Growth & Habits",
+    "title": "The Discipline of Attention",
+    "prompt": "In a world engineered to distract us, choosing where to look is a radical act. What deserves more of our attention that the world keeps stealing?",
+    "followups": [
+      "What's winning your attention that doesn't deserve it?",
+      "What are we not seeing because we're distracted?"
+    ],
+    "spark": "Where your attention goes, your life follows — Newport calls the ability to focus 'the superpower of the 21st century.'",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "video",
+        "label": "attention is the new currency",
+        "url": "https://www.youtube.com/results?search_query=attention+economy+focus"
+      },
+      {
+        "type": "article",
+        "label": "attention and wellbeing",
+        "url": "https://news.google.com/search?q=attention+and+wellbeing+focus"
+      }
+    ]
+  },
+  {
+    "id": "growth-054",
+    "category": "Growth & Habits",
+    "title": "The Slow Habit",
+    "prompt": "Not every good habit is about doing more. What's something we could do slower or less of — eating, scrolling, rushing — that would improve our lives?",
+    "followups": [
+      "Where has speed hurt us?",
+      "What would slowing down free up?"
+    ],
+    "spark": "The 'slow living' movement argues that doing fewer things with more attention beats doing everything in a hurry.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Slow movement (culture)",
+        "url": "https://en.wikipedia.org/wiki/Slow_movement_(culture)"
+      },
+      {
+        "type": "article",
+        "label": "slow living benefits",
+        "url": "https://news.google.com/search?q=slow+living+benefits"
+      },
+      {
+        "type": "instagram",
+        "label": "#slowliving",
+        "url": "https://www.instagram.com/explore/tags/slowliving/"
+      }
+    ]
+  },
+  {
+    "id": "growth-055",
+    "category": "Growth & Habits",
+    "title": "When Motivation Fails",
+    "prompt": "Motivation is unreliable — it shows up late and leaves early. What could we build into our life that keeps us going on the days we feel nothing?",
+    "followups": [
+      "What keeps you going when you don't feel like it?",
+      "How can we lower the bar so we still show up?"
+    ],
+    "spark": "Clear's insight: you don't need more motivation, you need less friction — make the good habit so easy that low motivation still clears the bar.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "motivation is overrated",
+        "url": "https://www.youtube.com/results?search_query=motivation+overrated+discipline"
+      },
+      {
+        "type": "article",
+        "label": "discipline over motivation",
+        "url": "https://news.google.com/search?q=discipline+beats+motivation"
+      }
+    ]
+  },
+  {
+    "id": "growth-056",
+    "category": "Growth & Habits",
+    "title": "The Growth We Fear",
+    "prompt": "Sometimes we resist growing because it might change who we are to each other. Is there a way one of us wants to grow that quietly scares the other?",
+    "followups": [
+      "What change in me feels threatening to you?",
+      "How do we grow without growing apart?"
+    ],
+    "spark": "Dweck notes that a growth mindset embraces change — but partners can fear that a growing person will outgrow the relationship.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "article",
+        "label": "growing together not apart",
+        "url": "https://news.google.com/search?q=growing+together+not+apart+relationships"
+      },
+      {
+        "type": "video",
+        "label": "fear of partner changing",
+        "url": "https://www.youtube.com/results?search_query=fear+of+partner+growing+changing"
+      }
+    ]
+  },
+  {
+    "id": "growth-057",
+    "category": "Growth & Habits",
+    "title": "The Curiosity Habit",
+    "prompt": "Curiosity might be the most underrated habit of all. When did you last go down a rabbit hole of genuine fascination, and how could we feed each other's curiosity?",
+    "followups": [
+      "What are you secretly obsessed with right now?",
+      "How could we make wonder a weekly ritual?"
+    ],
+    "spark": "Studies link curiosity to greater life satisfaction, resilience, and even relationship intimacy — asking is a form of loving.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "curiosity and wellbeing",
+        "url": "https://news.google.com/search?q=curiosity+and+wellbeing+research"
+      },
+      {
+        "type": "video",
+        "label": "cultivating curiosity",
+        "url": "https://www.youtube.com/results?search_query=how+to+cultivate+curiosity"
+      },
+      {
+        "type": "instagram",
+        "label": "#staycurious",
+        "url": "https://www.instagram.com/explore/tags/staycurious/"
+      }
+    ]
+  },
+  {
+    "id": "growth-058",
+    "category": "Growth & Habits",
+    "title": "Habits Under Stress",
+    "prompt": "Under stress we default to our oldest habits, good and bad. What do each of us reach for when life gets hard, and how can we look out for each other then?",
+    "followups": [
+      "What's your stress default, healthy or not?",
+      "How can I catch you before you spiral?"
+    ],
+    "spark": "Duhigg found that habits are most fragile — and most likely to resurface — during periods of major stress and change.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "article",
+        "label": "stress and habits",
+        "url": "https://news.google.com/search?q=stress+and+habit+relapse"
+      },
+      {
+        "type": "video",
+        "label": "stress and old habits",
+        "url": "https://www.youtube.com/results?search_query=why+stress+triggers+old+habits"
+      }
+    ]
+  },
+  {
+    "id": "growth-059",
+    "category": "Growth & Habits",
+    "title": "The Environment We Build for Others",
+    "prompt": "We shape each other's environment every day. What could I put more of in your world — encouragement, quiet, order, adventure — to help you become who you want to be?",
+    "followups": [
+      "What do you need more of from our home life?",
+      "What could I remove that gets in your way?"
+    ],
+    "spark": "Clear's core lesson scales to relationships: to change a person's behavior, change the environment they live in — and partners are each other's environment.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "supportive home environment growth",
+        "url": "https://news.google.com/search?q=supportive+environment+personal+growth"
+      },
+      {
+        "type": "instagram",
+        "label": "#growthmindset",
+        "url": "https://www.instagram.com/explore/tags/growthmindset/"
+      }
+    ]
+  },
+  {
+    "id": "growth-060",
+    "category": "Growth & Habits",
+    "title": "The Long Game",
+    "prompt": "Most meaningful things — health, mastery, trust — pay off over years, not weeks. Where in our life are we too focused on quick wins over the long game?",
+    "followups": [
+      "What are we sacrificing for short-term comfort?",
+      "What would playing the long game change today?"
+    ],
+    "spark": "The famous 'marshmallow test' suggested that the ability to delay gratification in childhood predicted better outcomes decades later.",
+    "resources": [
+      {
+        "type": "wikipedia",
+        "label": "Stanford marshmallow experiment",
+        "url": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment"
+      },
+      {
+        "type": "video",
+        "label": "delayed gratification marshmallow test",
+        "url": "https://www.youtube.com/results?search_query=marshmallow+test+delayed+gratification"
+      },
+      {
+        "type": "article",
+        "label": "long term thinking life",
+        "url": "https://news.google.com/search?q=long+term+thinking+benefits"
+      }
+    ]
+  },
+  {
+    "id": "growth-061",
+    "category": "Growth & Habits",
+    "title": "The Habit of Gratitude",
+    "prompt": "What if we ended each day naming one thing we appreciated about the other? Would that change how we see each other over a year?",
+    "followups": [
+      "When did you last feel truly appreciated by me?",
+      "What do you notice about me that you rarely say?"
+    ],
+    "spark": "Research by Robert Emmons found that keeping a regular gratitude practice measurably increased happiness and strengthened relationships.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Robert A. Emmons",
+        "url": "https://en.wikipedia.org/wiki/Robert_A._Emmons"
+      },
+      {
+        "type": "video",
+        "label": "gratitude practice science",
+        "url": "https://www.youtube.com/results?search_query=gratitude+practice+science+benefits"
+      },
+      {
+        "type": "instagram",
+        "label": "#dailygratitude",
+        "url": "https://www.instagram.com/explore/tags/dailygratitude/"
+      }
+    ]
+  },
+  {
+    "id": "growth-062",
+    "category": "Growth & Habits",
+    "title": "The Version of Us at Our Best",
+    "prompt": "Think of a stretch when we were the healthiest, happiest version of us as a couple. What habits were we keeping then that we've since let slip?",
+    "followups": [
+      "What were we doing right back then?",
+      "Which of those habits could we revive this month?"
+    ],
+    "spark": "Habits, Duhigg reminds us, don't disappear — they wait, dormant, ready to be reactivated by the right cue.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "article",
+        "label": "reviving old good habits",
+        "url": "https://news.google.com/search?q=reviving+old+healthy+habits"
+      },
+      {
+        "type": "video",
+        "label": "getting back on track habits",
+        "url": "https://www.youtube.com/results?search_query=getting+back+on+track+with+habits"
+      }
+    ]
+  },
+  {
+    "id": "growth-063",
+    "category": "Growth & Habits",
+    "title": "Learning From Each Other's Discipline",
+    "prompt": "We're each disciplined about different things — maybe you about fitness, me about finances. What could we learn from how the other one already succeeds?",
+    "followups": [
+      "What are you quietly great at being consistent with?",
+      "What could I borrow from your discipline?"
+    ],
+    "spark": "Clear observes that we all already have strong habits in some domain — the trick is transferring that proven skill to a new area.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "transferring discipline across areas",
+        "url": "https://news.google.com/search?q=transferring+self+discipline"
+      },
+      {
+        "type": "video",
+        "label": "how to build self discipline",
+        "url": "https://www.youtube.com/results?search_query=how+to+build+self+discipline"
+      }
+    ]
+  },
+  {
+    "id": "growth-064",
+    "category": "Growth & Habits",
+    "title": "The Deep Life",
+    "prompt": "Newport talks about designing a 'deep life' — one focused on a few things that truly matter. If we stripped our life down to what matters most, what would stay?",
+    "followups": [
+      "What would we protect at all costs?",
+      "What are we spending time on that doesn't matter?"
+    ],
+    "spark": "Cal Newport defines the deep life as one where your time and attention are consistently invested in the small number of things that matter most.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Deep Work — Cal Newport",
+        "url": "https://www.goodreads.com/search?q=Deep+Work+Cal+Newport"
+      },
+      {
+        "type": "podcast",
+        "label": "Cal Newport the deep life",
+        "url": "https://www.google.com/search?q=Cal+Newport+the+deep+life+podcast"
+      },
+      {
+        "type": "article",
+        "label": "designing a deep life",
+        "url": "https://news.google.com/search?q=designing+a+deep+meaningful+life"
+      }
+    ]
+  },
+  {
+    "id": "growth-065",
+    "category": "Growth & Habits",
+    "title": "The Fear of Starting",
+    "prompt": "Sometimes we don't start because starting badly feels worse than not trying. What's something you'd love to begin if you gave yourself permission to be terrible at first?",
+    "followups": [
+      "What perfectionism is holding you back?",
+      "How can I cheer for your messy first attempts?"
+    ],
+    "spark": "Voltaire's warning still bites: 'the perfect is the enemy of the good' — and perfectionism is procrastination in disguise.",
+    "resources": [
+      {
+        "type": "person",
+        "label": "Voltaire",
+        "url": "https://en.wikipedia.org/wiki/Voltaire"
+      },
+      {
+        "type": "video",
+        "label": "perfectionism and procrastination",
+        "url": "https://www.youtube.com/results?search_query=perfectionism+procrastination"
+      },
+      {
+        "type": "article",
+        "label": "overcoming fear of starting",
+        "url": "https://news.google.com/search?q=overcoming+fear+of+starting"
+      }
+    ]
+  },
+  {
+    "id": "growth-066",
+    "category": "Growth & Habits",
+    "title": "Rituals That Bind Us",
+    "prompt": "Beyond habits for ourselves, what small daily or weekly ritual could belong just to us — a walk, a question, a Sunday reset — that keeps us close?",
+    "followups": [
+      "What ritual do we already have that we cherish?",
+      "What new one could we start this week?"
+    ],
+    "spark": "Family researchers find that couples and families with consistent rituals report stronger bonds and more resilience through hard times.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "couple rituals connection",
+        "url": "https://news.google.com/search?q=couple+rituals+of+connection"
+      },
+      {
+        "type": "video",
+        "label": "relationship rituals importance",
+        "url": "https://www.youtube.com/results?search_query=relationship+rituals+importance"
+      },
+      {
+        "type": "instagram",
+        "label": "#couplerituals",
+        "url": "https://www.instagram.com/explore/tags/couplegoals/"
+      }
+    ]
+  },
+  {
+    "id": "growth-067",
+    "category": "Growth & Habits",
+    "title": "The Inner Critic",
+    "prompt": "We all have an inner voice that judges us. What does yours say on a bad day, and how would you want me to answer it when you can't?",
+    "followups": [
+      "Whose voice does your inner critic sound like?",
+      "What kinder thing could I remind you of?"
+    ],
+    "spark": "Dweck's work suggests the inner critic often speaks in fixed-mindset absolutes — 'you always,' 'you never' — that a growth mindset learns to question.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "video",
+        "label": "quieting your inner critic",
+        "url": "https://www.youtube.com/results?search_query=quieting+the+inner+critic"
+      },
+      {
+        "type": "article",
+        "label": "self compassion inner critic",
+        "url": "https://news.google.com/search?q=self+compassion+and+inner+critic"
+      }
+    ]
+  },
+  {
+    "id": "growth-068",
+    "category": "Growth & Habits",
+    "title": "Money Habits",
+    "prompt": "Our daily money habits quietly shape our whole future. What one small financial habit could we build together that our future selves would celebrate?",
+    "followups": [
+      "What money habit did you learn growing up?",
+      "What would financial peace feel like for us?"
+    ],
+    "spark": "Small, automatic savings habits outperform occasional big efforts — the same compounding logic Clear applies to habits applies to money.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Psychology of Money — Morgan Housel",
+        "url": "https://www.goodreads.com/search?q=The+Psychology+of+Money+Morgan+Housel"
+      },
+      {
+        "type": "video",
+        "label": "small money habits wealth",
+        "url": "https://www.youtube.com/results?search_query=small+money+habits+build+wealth"
+      },
+      {
+        "type": "article",
+        "label": "couples money habits",
+        "url": "https://news.google.com/search?q=building+money+habits+as+a+couple"
+      }
+    ]
+  },
+  {
+    "id": "growth-069",
+    "category": "Growth & Habits",
+    "title": "The Skill of Reflection",
+    "prompt": "Growth without reflection is just motion. When do we ever stop to ask how we're actually doing — and what if we built a monthly check-in just for us?",
+    "followups": [
+      "What would a monthly 'us review' include?",
+      "When did we last honestly reflect together?"
+    ],
+    "spark": "Clear recommends periodic 'reflection and review' to keep habits aligned with identity — without it, we drift on autopilot.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "article",
+        "label": "relationship check in ritual",
+        "url": "https://news.google.com/search?q=monthly+relationship+check+in"
+      },
+      {
+        "type": "video",
+        "label": "annual review reflection",
+        "url": "https://www.youtube.com/results?search_query=annual+review+personal+reflection"
+      }
+    ]
+  },
+  {
+    "id": "growth-070",
+    "category": "Growth & Habits",
+    "title": "Play as Growth",
+    "prompt": "We often think growth has to be serious, but play teaches us too. What did play look like for you as a kid, and how could we bring more of it into our grown-up life?",
+    "followups": [
+      "When do you feel most playful now?",
+      "What would a more playful version of us do?"
+    ],
+    "spark": "Play researcher Stuart Brown argues that play is not the opposite of work but essential to creativity, resilience, and lasting bonds.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Play — Stuart Brown",
+        "url": "https://www.goodreads.com/search?q=Play+Stuart+Brown"
+      },
+      {
+        "type": "person",
+        "label": "Stuart Brown (physician)",
+        "url": "https://en.wikipedia.org/wiki/Stuart_Brown_(physician)"
+      },
+      {
+        "type": "video",
+        "label": "importance of play adults",
+        "url": "https://www.youtube.com/results?search_query=importance+of+play+for+adults"
+      }
+    ]
+  },
+  {
+    "id": "growth-071",
+    "category": "Growth & Habits",
+    "title": "The Habit of Hard Conversations",
+    "prompt": "Avoiding hard conversations is a habit too. What difficult topic have we been circling that we'd both feel lighter for finally facing?",
+    "followups": [
+      "What have we been avoiding saying?",
+      "How can we make hard talks feel safer?"
+    ],
+    "spark": "Research shows that couples who address issues early and directly avoid the slow erosion that silence causes — avoidance compounds like any habit.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Crucial Conversations — Kerry Patterson",
+        "url": "https://www.goodreads.com/search?q=Crucial+Conversations+Kerry+Patterson"
+      },
+      {
+        "type": "article",
+        "label": "hard conversations relationships",
+        "url": "https://news.google.com/search?q=having+hard+conversations+in+relationships"
+      },
+      {
+        "type": "video",
+        "label": "how to have hard conversations",
+        "url": "https://www.youtube.com/results?search_query=how+to+have+difficult+conversations"
+      }
+    ]
+  },
+  {
+    "id": "growth-072",
+    "category": "Growth & Habits",
+    "title": "The Best Version of You",
+    "prompt": "Describe the best version of yourself — not perfect, just fully alive and growing. What does that person do differently, and how can I help you meet them?",
+    "followups": [
+      "What's one thing that person does daily?",
+      "What do you need from me to get there?"
+    ],
+    "spark": "Psychologists find that vividly imagining your 'best possible self' for even a few minutes a day boosts optimism and motivation.",
+    "resources": [
+      {
+        "type": "article",
+        "label": "best possible self exercise",
+        "url": "https://news.google.com/search?q=best+possible+self+exercise+psychology"
+      },
+      {
+        "type": "video",
+        "label": "best possible self visualization",
+        "url": "https://www.youtube.com/results?search_query=best+possible+self+visualization"
+      },
+      {
+        "type": "instagram",
+        "label": "#becomingyourbestself",
+        "url": "https://www.instagram.com/explore/tags/selfimprovement/"
+      }
+    ]
+  },
+  {
+    "id": "growth-073",
+    "category": "Growth & Habits",
+    "title": "Habits We Do for Each Other",
+    "prompt": "Some of our best habits exist because of the other person. What habit have I inspired in you — for better or worse — and what have you changed in me?",
+    "followups": [
+      "What good habit did you catch from me?",
+      "What would you gently like to change in me?"
+    ],
+    "spark": "Studies of long-term couples show partners literally converge over time — on health behaviors, moods, even fitness — for better and worse.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "article",
+        "label": "couples influence each others habits",
+        "url": "https://news.google.com/search?q=couples+influence+health+habits"
+      },
+      {
+        "type": "video",
+        "label": "how couples influence each other",
+        "url": "https://www.youtube.com/results?search_query=how+couples+influence+each+others+habits"
+      }
+    ]
+  },
+  {
+    "id": "growth-074",
+    "category": "Growth & Habits",
+    "title": "The Discipline to Rest",
+    "prompt": "For some of us, resting is harder than working. Who needs permission to slow down, and how can we give each other that permission without guilt?",
+    "followups": [
+      "When do you feel guilty for resting?",
+      "How can I help you truly stop?"
+    ],
+    "spark": "Alex Pang argues that the world's most creative people treat rest as a disciplined practice, not a reward earned only after exhaustion.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Rest — Alex Soojung-Kim Pang",
+        "url": "https://www.goodreads.com/search?q=Rest+Alex+Pang"
+      },
+      {
+        "type": "article",
+        "label": "rest as discipline",
+        "url": "https://news.google.com/search?q=rest+as+a+practice+not+reward"
+      },
+      {
+        "type": "instagram",
+        "label": "#restday",
+        "url": "https://www.instagram.com/explore/tags/restday/"
+      }
+    ]
+  },
+  {
+    "id": "growth-075",
+    "category": "Growth & Habits",
+    "title": "Small Wins",
+    "prompt": "Duhigg says small wins fuel transformative change by convincing us bigger wins are possible. What small win could we chase this week to build momentum?",
+    "followups": [
+      "What tiny victory would feel great right now?",
+      "How do we celebrate wins instead of rushing past them?"
+    ],
+    "spark": "Small wins are a steady application of a small advantage — a completed to-do can convince the brain that a whole new life is within reach. — Charles Duhigg",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Power of Habit — Charles Duhigg",
+        "url": "https://www.goodreads.com/search?q=The+Power+of+Habit+Charles+Duhigg"
+      },
+      {
+        "type": "video",
+        "label": "power of small wins",
+        "url": "https://www.youtube.com/results?search_query=power+of+small+wins+motivation"
+      },
+      {
+        "type": "article",
+        "label": "small wins momentum",
+        "url": "https://news.google.com/search?q=small+wins+build+momentum"
+      }
+    ]
+  },
+  {
+    "id": "growth-076",
+    "category": "Growth & Habits",
+    "title": "Growing Old On Purpose",
+    "prompt": "Imagine us at eighty, still curious and still growing. What kind of old people do we want to become, and what habits now will get us there?",
+    "followups": [
+      "What's the worst way we could grow old?",
+      "What are we doing today that our older selves will love?"
+    ],
+    "spark": "Longevity researchers find that a sense of purpose and continued learning are among the strongest predictors of a vibrant old age.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "The Blue Zones — Dan Buettner",
+        "url": "https://www.goodreads.com/search?q=The+Blue+Zones+Dan+Buettner"
+      },
+      {
+        "type": "article",
+        "label": "purpose and longevity",
+        "url": "https://news.google.com/search?q=purpose+and+longevity+research"
+      },
+      {
+        "type": "video",
+        "label": "aging well habits",
+        "url": "https://www.youtube.com/results?search_query=habits+for+aging+well"
+      }
+    ]
+  },
+  {
+    "id": "growth-077",
+    "category": "Growth & Habits",
+    "title": "The Excuse We Believe",
+    "prompt": "We all have a favorite excuse that keeps us stuck. What's yours — no time, too tired, too late — and is it actually true?",
+    "followups": [
+      "What excuse do you reach for most?",
+      "What would change if you stopped believing it?"
+    ],
+    "spark": "Clear notes that 'I don't have time' is often really 'it's not a priority' — reframing the excuse reveals the real choice.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Atomic Habits — James Clear",
+        "url": "https://www.goodreads.com/search?q=Atomic+Habits+James+Clear"
+      },
+      {
+        "type": "video",
+        "label": "stop making excuses",
+        "url": "https://www.youtube.com/results?search_query=how+to+stop+making+excuses"
+      },
+      {
+        "type": "article",
+        "label": "common excuses that hold us back",
+        "url": "https://news.google.com/search?q=excuses+that+hold+you+back"
+      }
+    ]
+  },
+  {
+    "id": "growth-078",
+    "category": "Growth & Habits",
+    "title": "The Feedback Loop",
+    "prompt": "Honest feedback is a gift most couples avoid giving. How do you want me to tell you a hard truth about your growth — and can you handle it from me?",
+    "followups": [
+      "What's a truth you'd want me to tell you?",
+      "How do you prefer to receive tough feedback?"
+    ],
+    "spark": "Dweck's growth mindset thrives on feedback — people who see ability as changeable seek criticism, while those who see it as fixed avoid it.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Mindset — Carol Dweck",
+        "url": "https://www.goodreads.com/search?q=Mindset+Carol+Dweck"
+      },
+      {
+        "type": "video",
+        "label": "receiving feedback growth mindset",
+        "url": "https://www.youtube.com/results?search_query=how+to+receive+feedback+growth+mindset"
+      },
+      {
+        "type": "article",
+        "label": "giving feedback in relationships",
+        "url": "https://news.google.com/search?q=honest+feedback+in+relationships"
+      }
+    ]
+  },
+  {
+    "id": "growth-079",
+    "category": "Growth & Habits",
+    "title": "The Life-Giving Yes",
+    "prompt": "Saying yes to growth often means saying no to something comfortable. What would you have to say no to in order to say yes to who you want to become?",
+    "followups": [
+      "What comfortable 'yes' is costing you a bigger dream?",
+      "What 'no' would set you free?"
+    ],
+    "spark": "Essentialist Greg McKeown puts it plainly: if you don't prioritize your life, someone else will — every yes is a no to something else.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Essentialism — Greg McKeown",
+        "url": "https://www.goodreads.com/search?q=Essentialism+Greg+McKeown"
+      },
+      {
+        "type": "person",
+        "label": "Greg McKeown",
+        "url": "https://en.wikipedia.org/wiki/Greg_McKeown"
+      },
+      {
+        "type": "video",
+        "label": "the power of saying no",
+        "url": "https://www.youtube.com/results?search_query=the+power+of+saying+no+essentialism"
+      }
+    ]
+  },
+  {
+    "id": "growth-080",
+    "category": "Growth & Habits",
+    "title": "Habits Bigger Than Us",
+    "prompt": "Some growth isn't about self-improvement at all — it's about serving something beyond us. What cause, community, or purpose could we grow toward together?",
+    "followups": [
+      "What do we care about beyond ourselves?",
+      "How could giving become a habit for us?"
+    ],
+    "spark": "Viktor Frankl argued that meaning comes not from seeking happiness directly but from dedicating ourselves to something greater than the self.",
+    "resources": [
+      {
+        "type": "book",
+        "label": "Man's Search for Meaning — Viktor Frankl",
+        "url": "https://www.goodreads.com/search?q=Man%27s+Search+for+Meaning+Viktor+Frankl"
+      },
+      {
+        "type": "person",
+        "label": "Viktor Frankl",
+        "url": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      {
+        "type": "video",
+        "label": "Viktor Frankl meaning",
+        "url": "https://www.youtube.com/results?search_query=Viktor+Frankl+mans+search+for+meaning"
+      }
+    ]
+  }
+]
